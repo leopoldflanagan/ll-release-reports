@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:19:19+00:00",
+ "generated_at": "2026-11-30T19:35:02+00:00",
  "today": "2026-11-30",
  "features": [
   {
@@ -45,15 +45,6 @@
    "ted": "2026-11-23",
    "fv": "R10.01",
    "who": "Chris Rubio",
-   "tshirt": "Moderate"
-  },
-  {
-   "key": "WT-1003",
-   "name": "Define Refund Window Timeframes",
-   "status": "In Testing",
-   "ted": "2026-11-24",
-   "fv": "R9.10",
-   "who": "Mykyta Moroz",
    "tshirt": "Moderate"
   },
   {
@@ -342,17 +333,6 @@
    "tshirt": "Moderate",
    "pod": "DYN",
    "theme": "ACH"
-  },
-  {
-   "key": "WT-1003",
-   "name": "Define Refund Window Timeframes",
-   "status": "In Testing",
-   "ted": "2026-11-24",
-   "fv": "R9.10",
-   "who": "Mykyta Moroz",
-   "tshirt": "Moderate",
-   "pod": "LL",
-   "theme": "ACH-Fast Follows"
   },
   {
    "key": "WT-1044",
@@ -1424,17 +1404,6 @@
    "theme": "ACH"
   },
   {
-   "key": "WT-1003",
-   "name": "Define Refund Window Timeframes",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R9.10",
-   "ted": "2026-11-24",
-   "who": "Mykyta Moroz",
-   "theme": "ACH-Fast Follows"
-  },
-  {
    "key": "WT-1044",
    "name": "Write All Plans member communications to WFP Comms Service",
    "pod": "DYN",
@@ -2272,36 +2241,6 @@
   }
  ],
  "bugs": [
-  {
-   "key": "PLANS-25579",
-   "name": "Member Portal- Manual Refund - Past Refund Window - Refunded Transaction Not Displayed in Member Transactions",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-11-23T10:19:07.795-0600",
-   "resolved": "",
-   "due": "2026-12-01",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
   {
    "key": "PLANS-25576",
    "name": "PMP - Manual Refund - Past Refund Window - Refunded Transaction Not Displayed in PMP Member Transactions",
@@ -7108,34 +7047,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24915",
-   "name": "Member portal - Deleted members / Membership cards still visible under primary plan",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-29T13:35:56.095-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24791",
    "name": "PMP - Membership card - Missing contact number",
    "pod": "LL",
@@ -7545,6 +7456,64 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24915",
+   "name": "Member portal - Deleted members / Membership cards still visible under primary plan",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-10-29T13:35:56.095-0500",
+   "resolved": "2026-11-30T13:29:33.779-0600",
+   "due": "",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25579",
+   "name": "Member Portal- Manual Refund - Past Refund Window - Refunded Transaction Not Displayed in Member Transactions",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-11-23T10:19:07.795-0600",
+   "resolved": "2026-11-30T13:23:20.595-0600",
+   "due": "2026-12-01",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25521",
    "name": "PLANS-25521: Stage: SGDP: Home page: the three plan cards no longer fit on one row, add a size input to the shared plan card",
