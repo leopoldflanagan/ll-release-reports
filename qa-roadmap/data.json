@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:09:23+00:00",
+ "generated_at": "2026-11-30T17:19:17+00:00",
  "today": "2026-11-30",
  "features": [
   {
@@ -2546,6 +2546,34 @@
    "created": "2026-10-05T05:26:34.316-0500",
    "resolved": "",
    "due": "2026-12-04",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-22904",
+   "name": "Smile Health - \"Total Due\" Amount Displayed Within Card Information Section",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-09-14T09:41:23.866-0500",
+   "resolved": "",
+   "due": "2026-11-17",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -7202,7 +7230,7 @@
    "status": "In Stage",
    "cat": "In Progress",
    "fv": "R9.10",
-   "sprint": null,
+   "sprint": "Plans Pod 2-Sprint 27-26",
    "who": "Nazarii Polinyk",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
@@ -7260,7 +7288,7 @@
    "status": "In Stage",
    "cat": "In Progress",
    "fv": "R9.9",
-   "sprint": null,
+   "sprint": "Plans Pod 2-Sprint 27-26",
    "who": "Petro Yarish",
    "reporter": "Camille Knight",
    "prio": "3: Standard",
@@ -7269,34 +7297,6 @@
    "due": "2026-11-27",
    "labels": [
     "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-22904",
-   "name": "Smile Health - \"Total Due\" Amount Displayed Within Card Information Section",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-09-14T09:41:23.866-0500",
-   "resolved": "",
-   "due": "2026-11-17",
-   "labels": [
-    "group1_migration",
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
