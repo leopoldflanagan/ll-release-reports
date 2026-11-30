@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:11:36+00:00",
+ "generated_at": "2026-11-30T14:23:47+00:00",
  "today": "2026-11-30",
  "features": [
   {
@@ -2312,36 +2312,6 @@
     "group2_migration",
     "group3_migration",
     "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25567",
-   "name": "ACH Refund - Past Refund Window - Unable to Perform Multiple Partial Manual Refunds",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-11-23T09:34:11.289-0600",
-   "resolved": "",
-   "due": "2026-12-01",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -7792,6 +7762,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25567",
+   "name": "ACH Refund - Past Refund Window - Unable to Perform Multiple Partial Manual Refunds",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-11-23T09:34:11.289-0600",
+   "resolved": "2026-11-30T08:15:18.945-0600",
+   "due": "2026-12-01",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24797",
    "name": "Smile Health - Broken - Incorrect Legal Text Displayed When Administrator is Configured as Careington / Careington CA / Careington WA",
