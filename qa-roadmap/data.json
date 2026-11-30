@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:49:16+00:00",
+ "generated_at": "2026-11-30T15:10:25+00:00",
  "today": "2026-11-30",
  "features": [
   {
@@ -4421,7 +4421,7 @@
    "prio": "3: Standard",
    "created": "2026-11-16T15:24:00.136-0600",
    "resolved": "",
-   "due": "2026-11-30",
+   "due": "",
    "labels": [
     "group3_migration",
     "product_prioritized"
@@ -5393,7 +5393,7 @@
    "prio": "2: Important",
    "created": "2026-11-23T09:54:18.486-0600",
    "resolved": "",
-   "due": "2026-11-30",
+   "due": "2026-12-01",
    "labels": [
     "PDS",
     "group1_migration",
@@ -7364,34 +7364,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-22675",
-   "name": "Unify Font's in the Plans Widget Checkout Screen",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Camille Knight",
-   "prio": "3: Standard",
-   "created": "2026-09-09T21:23:15.953-0500",
-   "resolved": "",
-   "due": "2026-11-17",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-21670",
    "name": "ACH Refund Status Displays as \"Status Unavailable\" for Auto-Renewed PMP Plans Paid via ACH",
    "pod": "LL",
@@ -7743,6 +7715,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-22675",
+   "name": "Unify Font's in the Plans Widget Checkout Screen",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Camille Knight",
+   "prio": "3: Standard",
+   "created": "2026-09-09T21:23:15.953-0500",
+   "resolved": "2026-11-30T08:50:39.760-0600",
+   "due": "2026-11-17",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-21736",
    "name": "ACH Refund - Full/ Partial refunded ACH transaction that is more than 6 month old continues to display \"Refunded\" instead of \"Past Refund Window\".",
@@ -22987,31 +22987,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-22125",
-   "name": "PMP - Migrated users - Plan is not auto renewed with ACH or CC",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.7",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Juan Rodrigo Mejia Rivera",
-   "reporter": "Juan Rodrigo Mejia Rivera",
-   "prio": "3: Standard",
-   "created": "2026-08-31T12:11:55.749-0500",
-   "resolved": "2026-09-01T09:51:05.626-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "Yes",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
