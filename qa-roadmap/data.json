@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:19:17+00:00",
+ "generated_at": "2026-11-30T17:35:50+00:00",
  "today": "2026-11-30",
  "features": [
   {
@@ -2439,34 +2439,6 @@
    "due": "",
    "labels": [
     "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-24915",
-   "name": "Member portal - Deleted members / Membership cards still visible under primary plan",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-29T13:35:56.095-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group3_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -7194,6 +7166,34 @@
    "init": ""
   },
   {
+   "key": "PLANS-24915",
+   "name": "Member portal - Deleted members / Membership cards still visible under primary plan",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-10-29T13:35:56.095-0500",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-24905",
    "name": "Member Portal-Stage-Essential Smile- Print Membership card Not showing Office Location for Dependent",
    "pod": "LL",
@@ -7379,34 +7379,6 @@
    "created": "2026-08-19T20:10:18.244-0500",
    "resolved": "",
    "due": "2026-11-16",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "ACH",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-21472",
-   "name": "ACH<Member Portal<Stage<Change The Primary Payment Method dialog doesn't show All Bank Accounts in Member Portal",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-08-18T12:29:20.259-0500",
-   "resolved": "",
-   "due": "2026-11-27",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -7661,6 +7633,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-21472",
+   "name": "ACH<Member Portal<Stage<Change The Primary Payment Method dialog doesn't show All Bank Accounts in Member Portal",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-08-18T12:29:20.259-0500",
+   "resolved": "2026-11-30T11:35:31.895-0600",
+   "due": "2026-11-27",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "ACH",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24361",
    "name": "SGDP / SGDP CA – 'Member Savings' in the pricing table does not match the value configured in Marketing Settings",
