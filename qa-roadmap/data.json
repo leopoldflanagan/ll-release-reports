@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:19:59+00:00",
+ "generated_at": "2026-11-30T15:35:21+00:00",
  "today": "2026-11-30",
  "features": [
   {
@@ -44,7 +44,7 @@
    "status": "Architecture",
    "ted": "2026-11-23",
    "fv": "R10.01",
-   "who": "Rostyslav Masniuk",
+   "who": "Chris Rubio",
    "tshirt": "Moderate"
   },
   {
@@ -261,7 +261,7 @@
    "status": "Architecture",
    "ted": "2026-11-23",
    "fv": "R10.01",
-   "who": "Rostyslav Masniuk",
+   "who": "Chris Rubio",
    "tshirt": "Moderate",
    "pod": "LL",
    "theme": "LL-Fast Follows"
@@ -775,10 +775,10 @@
   {
    "key": "WT-1307",
    "name": "Wellfit Portion (Servicing Fee)",
-   "status": "Requirements",
+   "status": "Architecture",
    "ted": null,
    "fv": "R10.01",
-   "who": "Dmytro Tymofiienko",
+   "who": "Chris Rubio",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -1343,7 +1343,7 @@
    "status": "Architecture",
    "fv": "R10.01",
    "ted": "2026-11-23",
-   "who": "Rostyslav Masniuk",
+   "who": "Chris Rubio",
    "theme": "LL-Fast Follows"
   },
   {
@@ -1857,10 +1857,10 @@
    "name": "Wellfit Portion (Servicing Fee)",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Requirements",
+   "status": "Architecture",
    "fv": "R10.01",
    "ted": null,
-   "who": "Dmytro Tymofiienko",
+   "who": "Chris Rubio",
    "theme": ""
   },
   {
@@ -7308,34 +7308,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-23457",
-   "name": "ACH - CSP/PMP Account History Displays Incorrect Auto Renewal Records",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-09-23T17:36:22.994-0500",
-   "resolved": "",
-   "due": "2026-11-27",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "ACH",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-22904",
    "name": "Smile Health - \"Total Due\" Amount Displayed Within Card Information Section",
    "pod": "LL",
@@ -7715,6 +7687,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-23457",
+   "name": "ACH - CSP/PMP Account History Displays Incorrect Auto Renewal Records",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-09-23T17:36:22.994-0500",
+   "resolved": "2026-11-30T09:20:50.240-0600",
+   "due": "2026-11-27",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "ACH",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-22675",
    "name": "Unify Font's in the Plans Widget Checkout Screen",
@@ -22995,6 +22995,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25727",
+   "name": "CSP - Broken - Print Refund Receipt Returns 502 Bad Gateway Error",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-25446",
    "name": "Smilehealth \\ Dental Plan Enrollment Confirmation is not being received",
