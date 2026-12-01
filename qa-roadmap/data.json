@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:16:14+00:00",
+ "generated_at": "2026-12-01T18:44:38+00:00",
  "today": "2026-12-01",
  "features": [
   {
@@ -10,15 +10,6 @@
    "fv": "R10.01",
    "who": "Chris Rubio",
    "tshirt": "Small"
-  },
-  {
-   "key": "WT-1032",
-   "name": "Unify Purchase Into NPM Package",
-   "status": "In Testing",
-   "ted": "2026-12-01",
-   "fv": "R9.10",
-   "who": "Ivan Yarymovych",
-   "tshirt": "Large"
   },
   {
    "key": "WT-1036",
@@ -114,17 +105,6 @@
    "who": "Camille Knight",
    "tshirt": "Small",
    "pod": "PLANS",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-1032",
-   "name": "Unify Purchase Into NPM Package",
-   "status": "In Testing",
-   "ted": "2026-12-01",
-   "fv": "R9.10",
-   "who": "Ivan Yarymovych",
-   "tshirt": "Large",
-   "pod": "LL",
    "theme": "LL-Fast Follows"
   },
   {
@@ -1172,17 +1152,6 @@
    "fv": null,
    "ted": null,
    "who": "Camille Knight",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-1032",
-   "name": "Unify Purchase Into NPM Package",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R9.10",
-   "ted": "2026-12-01",
-   "who": "Ivan Yarymovych",
    "theme": "LL-Fast Follows"
   },
   {
@@ -6271,34 +6240,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25450",
-   "name": "PLANS-25450: Stage: SGDP: Tablet widths 768-991px: sub-header overlaps the header by 10px",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-19T02:54:18.483-0600",
-   "resolved": "",
-   "due": "2026-11-19",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25130",
-   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25449",
    "name": "Member OTP Issues",
    "pod": "LL",
@@ -6324,34 +6265,6 @@
    "triage": "",
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25440",
-   "name": "PLANS-25440: Stage: SGDP: California: header shows \"Administered by Wellfit\" instead of Careington, and the California UNOA disclaimer is missing",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-18T11:57:46.234-0600",
-   "resolved": "",
-   "due": "2026-11-19",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25130",
-   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -7247,6 +7160,62 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25440",
+   "name": "PLANS-25440: Stage: SGDP: California: header shows \"Administered by Wellfit\" instead of Careington, and the California UNOA disclaimer is missing",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 1-Sprint 27-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-18T11:57:46.234-0600",
+   "resolved": "2026-12-01T12:30:13.083-0600",
+   "due": "2026-11-19",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25130",
+   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25450",
+   "name": "PLANS-25450: Stage: SGDP: Tablet widths 768-991px: sub-header overlaps the header by 10px",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 1-Sprint 27-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-19T02:54:18.483-0600",
+   "resolved": "2026-12-01T12:22:46.706-0600",
+   "due": "2026-11-19",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25130",
+   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25583",
    "name": "CSP / PMP - Manual Refund - Past Refund Window - Refund Not Audited in Account History",
