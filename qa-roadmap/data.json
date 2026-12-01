@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:40:46+00:00",
+ "generated_at": "2026-12-01T21:49:44+00:00",
  "today": "2026-12-01",
  "features": [
   {
@@ -3211,31 +3211,6 @@
     "group4_migration",
     "product_prioritized"
    ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-24792",
-   "name": "Unable to locate Plan in CSP or WFP (Neely Dental)",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Vera King",
-   "prio": "3: Standard",
-   "created": "2026-10-26T10:07:59.805-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
@@ -7077,6 +7052,31 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24792",
+   "name": "Unable to locate Plan in CSP or WFP (Neely Dental)",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vera King",
+   "prio": "3: Standard",
+   "created": "2026-10-26T10:07:59.805-0500",
+   "resolved": "2026-12-01T15:47:55.418-0600",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25411",
    "name": "PLANS-25411: Smile Health portal: purchase widget asks for its profile without a theme id and gets 404, because the portal reads theme.id instead of themeId",
