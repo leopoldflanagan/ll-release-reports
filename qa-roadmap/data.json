@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:49:44+00:00",
+ "generated_at": "2026-12-01T22:13:09+00:00",
  "today": "2026-12-01",
  "features": [
   {
@@ -4423,6 +4423,31 @@
    "init": ""
   },
   {
+   "key": "EDW-2587",
+   "name": "Unable to Locate PT in CSP or WFP",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Carmen West",
+   "prio": "3: Standard",
+   "created": "2026-12-01T16:11:59.549-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25424",
    "name": "SmileHealth \\ Microsoft Clarity Tag Request Returns 400 Bad Request on Initial Page Load",
    "pod": "LL",
@@ -6389,34 +6414,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25408",
-   "name": "PLANS-25408: Smile Health portal: Fee Schedule page shows no procedure rows and \"X% off\" after the move to the Widget BFF",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "3: Standard",
-   "created": "2026-11-17T06:29:24.034-0600",
-   "resolved": "",
-   "due": "2026-11-17",
-   "labels": [
-    "FE",
-    "plans"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25402",
    "name": "PDS Team Plan Claim - Processed Odd",
    "pod": "PLANS",
@@ -7052,6 +7049,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25408",
+   "name": "PLANS-25408: Smile Health portal: Fee Schedule page shows no procedure rows and \"X% off\" after the move to the Widget BFF",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 1-Sprint 27-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "3: Standard",
+   "created": "2026-11-17T06:29:24.034-0600",
+   "resolved": "2026-12-01T16:05:54.392-0600",
+   "due": "2026-11-17",
+   "labels": [
+    "FE",
+    "plans"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24792",
    "name": "Unable to locate Plan in CSP or WFP (Neely Dental)",
@@ -22456,38 +22481,17 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-22287",
-   "name": "DCA Custom Website – Core Plan is not displayed for offices offering both Core and Deluxe plans",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.7",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Unassigned",
-   "reporter": "Mireya Alvarez",
-   "prio": "1: Urgent",
-   "created": "2026-09-02T10:38:13.616-0500",
-   "resolved": "2026-09-02T17:01:37.183-0500",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25776",
+   "name": "Stage/CSP/Fee Schedule for One smile Nevada Annual Plan is missing in CSP",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vivienne Chawande"
+  },
   {
    "key": "PLANS-25772",
    "name": "CSP - Preprod - Legal text menu not visible",
