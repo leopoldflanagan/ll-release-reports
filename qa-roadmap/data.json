@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:11:54+00:00",
+ "generated_at": "2026-12-01T23:24:13+00:00",
  "today": "2026-12-01",
  "features": [
   {
@@ -2626,7 +2626,10 @@
    "created": "2026-12-01T11:26:18.860-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "",
@@ -5509,34 +5512,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24812",
-   "name": "SMS \\ Activation link displays the full URL instead of a shortened TinyURL",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Chris Rubio",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-10-26T15:10:52.945-0500",
-   "resolved": "",
-   "due": "2026-11-20",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25130",
-   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24273",
    "name": "Prod/Plan Details PDF/Provider Link is not clickable",
    "pod": "LL",
@@ -6494,36 +6469,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25264",
-   "name": "Essential Smile Plan Member ID- Incorrect Location",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Brianna Hill",
-   "prio": "2: Important",
-   "created": "2026-11-11T09:53:32.392-0600",
-   "resolved": "",
-   "due": "2026-11-17",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25130",
-   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25223",
    "name": "Configuration Settings not saving",
    "pod": "LL",
@@ -6717,6 +6662,34 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-24812",
+   "name": "SMS \\ Activation link displays the full URL instead of a shortened TinyURL",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Chris Rubio",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "2: Important",
+   "created": "2026-10-26T15:10:52.945-0500",
+   "resolved": "",
+   "due": "2026-11-20",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25130",
+   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -7076,6 +7049,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25264",
+   "name": "Essential Smile Plan Member ID- Incorrect Location",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Brianna Hill",
+   "prio": "2: Important",
+   "created": "2026-11-11T09:53:32.392-0600",
+   "resolved": "2026-12-01T17:19:08.946-0600",
+   "due": "2026-11-17",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25130",
+   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25413",
    "name": "PLANS-25413: DCA portal: remove the dead /pdfapicore proxy route and the unused API_ENDPOINTS constants",
