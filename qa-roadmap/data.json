@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:53:02+00:00",
+ "generated_at": "2026-12-01T16:14:47+00:00",
  "today": "2026-12-01",
  "features": [
   {
@@ -6014,7 +6014,7 @@
    "pod": "LL",
    "status": "PR Merged",
    "cat": "In Progress",
-   "fv": "R9.10",
+   "fv": "R10.01",
    "sprint": "Plans Pod 2-Sprint 27-26",
    "who": "Mykyta Moroz",
    "reporter": "Anuradhi Wickramasinghe",
@@ -6277,34 +6277,6 @@
    "triage": "",
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25520",
-   "name": "PLANS-25520: Prod and Stage: SGDP: See what you can save today: the table headers do not line up with their columns and the table is not responsive",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-20T02:14:59.442-0600",
-   "resolved": "",
-   "due": "2026-11-20",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25130",
-   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -7456,6 +7428,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25520",
+   "name": "PLANS-25520: Prod and Stage: SGDP: See what you can save today: the table headers do not line up with their columns and the table is not responsive",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R9.10",
+   "sprint": "Plans Pod 1-Sprint 27-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-20T02:14:59.442-0600",
+   "resolved": "2026-12-01T10:07:23.634-0600",
+   "due": "2026-11-20",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25130",
+   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24915",
    "name": "Member portal - Deleted members / Membership cards still visible under primary plan",
@@ -22723,31 +22723,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-22289",
-   "name": "Preprod issue - CSP - 'restrictionsOnRenewals' & 'benefitPlanRefundSaga' Feature Flags not visible",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.7",
-   "sprint": "LL-Sprint 21-26",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-09-02T11:02:12.002-0500",
-   "resolved": "2026-09-02T11:13:19.285-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21467",
-   "parentName": "9.7 Release prep work",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
