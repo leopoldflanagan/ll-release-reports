@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated_at": "2026-12-02T15:41:47+00:00",
+ "updated_at": "2026-12-02T15:52:19+00:00",
  "teams": [
   "LL",
   "PLANS"
@@ -885,11 +885,17 @@
      "resolved": {
       "1": 0,
       "2": 0,
-      "3": 0,
+      "3": 1,
       "4": 0,
       "other": 0
      },
-     "ttr_days": {},
+     "ttr_days": {
+      "3": {
+       "n": 1,
+       "median": 33,
+       "p90": 33
+      }
+     },
      "work_items": 0,
      "features": 4,
      "sizes": {
@@ -900,7 +906,9 @@
      "sized_features": 4,
      "weeks": {
       "reported": {},
-      "resolved": {}
+      "resolved": {
+       "2026-11-30": 1
+      }
      }
     }
    }
