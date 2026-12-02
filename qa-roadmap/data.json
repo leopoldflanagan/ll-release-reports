@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:46:02+00:00",
+ "generated_at": "2026-12-02T19:11:30+00:00",
  "today": "2026-12-02",
  "features": [
   {
@@ -2492,6 +2492,31 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25790",
+   "name": "WFP is showing 2 different plans at the same time",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Carmen West",
+   "prio": "3: Standard",
+   "created": "2026-12-02T13:06:05.371-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22159,6 +22184,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25789",
+   "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
+   "status": "Ready for Development",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar"
+  },
   {
    "key": "PLANS-25788",
    "name": "PreProd Provider Portal \\ SGDP Plan Purchase Fails with SubMerchant.NotProvisioned Error When Using Tucson Office",
