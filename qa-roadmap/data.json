@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:32:12+00:00",
+ "generated_at": "2026-12-02T16:53:01+00:00",
  "today": "2026-12-02",
  "features": [
   {
@@ -434,17 +434,6 @@
    "fv": null,
    "who": "Daniel Marineni",
    "tshirt": "Large",
-   "pod": "PLANS",
-   "theme": ""
-  },
-  {
-   "key": "WT-1026",
-   "name": "Smile health replace treatment and sales api on plans api",
-   "status": "In Testing",
-   "ted": "2026-11-24",
-   "fv": "R9.10",
-   "who": "Nazarii Polinyk",
-   "tshirt": "Moderate",
    "pod": "PLANS",
    "theme": ""
   },
@@ -1493,17 +1482,6 @@
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
-   "theme": ""
-  },
-  {
-   "key": "WT-1026",
-   "name": "Smile health replace treatment and sales api on plans api",
-   "pod": "PLANS",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R9.10",
-   "ted": "2026-11-24",
-   "who": "Nazarii Polinyk",
    "theme": ""
   },
   {
@@ -4273,7 +4251,7 @@
    "cat": "To Do",
    "fv": "R9.10",
    "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Unassigned",
+   "who": "Daniel Marineni",
    "reporter": "Camille Knight",
    "prio": "1: Urgent",
    "created": "2026-12-01T11:30:00.713-0600",
@@ -5243,36 +5221,6 @@
    "init": ""
   },
   {
-   "key": "EDW-2543",
-   "name": "Auto Renewal Retry \\ Failure notification email is not sent after all retry attempts are declined",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R9.10",
-   "sprint": "Plans Pod 1-Sprint 26-26",
-   "who": "Lloyd Tokerud",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-10-29T12:16:36.875-0500",
-   "resolved": "",
-   "due": "2026-11-11",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25130",
-   "parentName": "[R9.10] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25776",
    "name": "Stage/CSP/Fee Schedule for One smile Nevada Annual Plan is missing in CSP",
    "pod": "LL",
@@ -5395,34 +5343,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25420",
-   "name": "PMP - STAGE ONLY - Essential Smile - Incorrect auto renewal legal text in plan details pdf",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-11-17T09:28:19.031-0600",
-   "resolved": "",
-   "due": "2026-12-02",
-   "labels": [
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24273",
    "name": "Prod/Plan Details PDF/Provider Link is not clickable",
    "pod": "LL",
@@ -5501,6 +5421,34 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25420",
+   "name": "PMP - STAGE ONLY - Essential Smile - Incorrect auto renewal legal text in plan details pdf",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-11-17T09:28:19.031-0600",
+   "resolved": "",
+   "due": "2026-12-02",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
