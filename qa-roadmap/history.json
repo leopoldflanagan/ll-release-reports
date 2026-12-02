@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated_at": "2026-12-01T23:49:41+00:00",
+ "updated_at": "2026-12-02T12:19:40+00:00",
  "teams": [
   "LL",
   "PLANS"
@@ -702,12 +702,12 @@
   "R9.9": {
    "start": "2026-11-04",
    "end": "2026-12-02",
-   "closed": false,
+   "closed": true,
    "teams_measured": [
     "LL",
     "PLANS"
    ],
-   "measured_at": "2026-12-01",
+   "measured_at": "2026-12-02",
    "teams": {
     "LL": {
      "reported": {
@@ -821,6 +821,78 @@
        "2026-11-23": 1,
        "2026-11-30": 7
       }
+     }
+    }
+   }
+  },
+  "R9.10": {
+   "start": "2026-12-02",
+   "end": null,
+   "closed": false,
+   "teams_measured": [
+    "LL",
+    "PLANS"
+   ],
+   "measured_at": "2026-12-02",
+   "teams": {
+    "LL": {
+     "reported": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "other": 0
+     },
+     "resolved": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "other": 0
+     },
+     "ttr_days": {},
+     "work_items": 0,
+     "features": 7,
+     "sizes": {
+      "unsized": 3,
+      "Small": 1,
+      "Large": 1,
+      "Moderate": 2
+     },
+     "size_points": 13,
+     "sized_features": 4,
+     "weeks": {
+      "reported": {},
+      "resolved": {}
+     }
+    },
+    "PLANS": {
+     "reported": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "other": 0
+     },
+     "resolved": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "other": 0
+     },
+     "ttr_days": {},
+     "work_items": 0,
+     "features": 4,
+     "sizes": {
+      "Moderate": 3,
+      "Small": 1
+     },
+     "size_points": 11,
+     "sized_features": 4,
+     "weeks": {
+      "reported": {},
+      "resolved": {}
      }
     }
    }
