@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:49:49+00:00",
+ "generated_at": "2026-12-02T20:13:40+00:00",
  "today": "2026-12-02",
  "features": [
   {
@@ -7,7 +7,7 @@
    "name": "Wellfit User - Practice Assignment Picker",
    "status": "Architecture",
    "ted": null,
-   "fv": "R10.01",
+   "fv": "R10.02",
    "who": "Chris Rubio",
    "tshirt": "Small"
   },
@@ -28,15 +28,6 @@
    "fv": null,
    "who": "Dmytro Tymofiienko",
    "tshirt": "Large"
-  },
-  {
-   "key": "WT-820",
-   "name": "Member Portal Support for Subscription Payments",
-   "status": "Architecture",
-   "ted": "2026-11-23",
-   "fv": "R10.01",
-   "who": "Chris Rubio",
-   "tshirt": "Moderate"
   },
   {
    "key": "WT-1212",
@@ -90,7 +81,7 @@
    "name": "Wellfit User - Practice Assignment Picker",
    "status": "Architecture",
    "ted": null,
-   "fv": "R10.01",
+   "fv": "R10.02",
    "who": "Chris Rubio",
    "tshirt": "Small",
    "pod": "LL",
@@ -215,17 +206,6 @@
    "who": "Daniel Marineni",
    "tshirt": "Moderate",
    "pod": "PLANS",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-820",
-   "name": "Member Portal Support for Subscription Payments",
-   "status": "Architecture",
-   "ted": "2026-11-23",
-   "fv": "R10.01",
-   "who": "Chris Rubio",
-   "tshirt": "Moderate",
-   "pod": "LL",
    "theme": "LL-Fast Follows"
   },
   {
@@ -574,7 +554,7 @@
    "name": "Auto-Renewal Report - Slack Channel Reading & Report Send",
    "status": "Architecture",
    "ted": null,
-   "fv": "R10.01",
+   "fv": "R10.02",
    "who": "Obie Khandaker",
    "tshirt": null,
    "pod": "PLANS",
@@ -695,7 +675,7 @@
    "name": "Solomon Dentistry Plans Widget & Hosted Checkout",
    "status": "Requirements",
    "ted": null,
-   "fv": null,
+   "fv": "R10.02",
    "who": "Obie Khandaker",
    "tshirt": null,
    "pod": "PLANS",
@@ -706,7 +686,7 @@
    "name": "Wellfit Portion (Servicing Fee)",
    "status": "Architecture",
    "ted": null,
-   "fv": "R10.01",
+   "fv": "R10.02",
    "who": "Chris Rubio",
    "tshirt": null,
    "pod": "PLANS",
@@ -1138,7 +1118,7 @@
    "pod": "LL",
    "proj": "WT",
    "status": "Architecture",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "ted": null,
    "who": "Chris Rubio",
    "theme": "LL-Fast Follows"
@@ -1262,17 +1242,6 @@
    "fv": "R10.02",
    "ted": null,
    "who": "Daniel Marineni",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-820",
-   "name": "Member Portal Support for Subscription Payments",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "Architecture",
-   "fv": "R10.01",
-   "ted": "2026-11-23",
-   "who": "Chris Rubio",
    "theme": "LL-Fast Follows"
   },
   {
@@ -1622,7 +1591,7 @@
    "pod": "PLANS",
    "proj": "WT",
    "status": "Architecture",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "ted": null,
    "who": "Obie Khandaker",
    "theme": ""
@@ -1743,7 +1712,7 @@
    "pod": "PLANS",
    "proj": "WT",
    "status": "Requirements",
-   "fv": null,
+   "fv": "R10.02",
    "ted": null,
    "who": "Obie Khandaker",
    "theme": ""
@@ -1754,7 +1723,7 @@
    "pod": "PLANS",
    "proj": "WT",
    "status": "Architecture",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "ted": null,
    "who": "Chris Rubio",
    "theme": ""
