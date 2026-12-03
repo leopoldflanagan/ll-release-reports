@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:51:17+00:00",
+ "generated_at": "2026-12-03T18:14:23+00:00",
  "today": "2026-12-03",
  "features": [
   {
@@ -22303,51 +22303,23 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-21178",
-   "name": "Smile Health - Responsive menu displays behind hero image",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Mariano Hernández",
-   "reporter": "Mireya Alvarez",
-   "prio": "3: Standard",
-   "created": "2026-08-13T09:11:52.332-0500",
-   "resolved": "2026-09-04T13:08:31.199-0500",
-   "due": "2026-08-27",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container"
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25846",
+   "name": "Stage-Essential Smile Portal-Plan purchasing is Failing",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
   {
    "key": "PLANS-25845",
    "name": "Stage: Plans Widget create-payment-widget-session returns 502 (pay-widget CreateSession 500, token endpoint not set)",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Aleff Morais"
-  },
-  {
-   "key": "PLANS-25842",
-   "name": "Prod/Member does not receive text SMS for Plan Purchase confirmation and Activation link",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vivienne Chawande"
   },
   {
    "key": "PLANS-25812",
