@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:27:03+00:00",
+ "generated_at": "2026-12-03T17:41:03+00:00",
  "today": "2026-12-03",
  "features": [
   {
@@ -2178,6 +2178,34 @@
    "init": ""
   },
   {
+   "key": "PLANS-25420",
+   "name": "PMP - STAGE ONLY - Essential Smile - Incorrect auto renewal legal text in plan details pdf",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-11-17T09:28:19.031-0600",
+   "resolved": "",
+   "due": "2026-12-02",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25236",
    "name": "Production issue on the Auto retry for failed claims",
    "pod": "PLANS",
@@ -2307,7 +2335,7 @@
    "prio": "3: Standard",
    "created": "2026-10-20T11:12:06.001-0500",
    "resolved": "",
-   "due": "2026-12-03",
+   "due": "2026-12-04",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -2427,33 +2455,6 @@
    "triage": "",
    "parentKey": "",
    "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25819",
-   "name": "Provider Portal - PBO Upgrade Charges Plan Fee Difference Instead of Wellfit Share Difference",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-02T15:47:21.862-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25139",
-   "parentName": "9.10 Release Prep Work",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -4293,6 +4294,33 @@
    "init": ""
   },
   {
+   "key": "PLANS-25819",
+   "name": "Provider Portal - PBO Upgrade Charges Plan Fee Difference Instead of Wellfit Share Difference",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": null,
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-02T15:47:21.862-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25139",
+   "parentName": "9.10 Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25789",
    "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
    "pod": "PLANS",
@@ -5913,34 +5941,6 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25420",
-   "name": "PMP - STAGE ONLY - Essential Smile - Incorrect auto renewal legal text in plan details pdf",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-11-17T09:28:19.031-0600",
-   "resolved": "",
-   "due": "2026-12-02",
-   "labels": [
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22359,38 +22359,17 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-21114",
-   "name": "[PMP]-Cannot close the \"Add payment method\" modal",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 21-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Juan Rodrigo Mejia Rivera",
-   "prio": "3: Standard",
-   "created": "2026-08-12T14:07:58.603-0500",
-   "resolved": "2026-09-04T12:33:29.940-0500",
-   "due": "2026-08-25",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "Yes",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25842",
+   "name": "Prod/Member does not receive text SMS for Plan Purchase confirmation and Activation link",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vivienne Chawande"
+  },
   {
    "key": "PLANS-25812",
    "name": "Provider Portal - Crosby - Getting a 400 error when upgrading 1 individual plan (\"SUBSCRIPTION_NOT_SELLABLE_HERE\")",
