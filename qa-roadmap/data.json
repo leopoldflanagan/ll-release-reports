@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:51:09+00:00",
+ "generated_at": "2026-12-03T17:12:18+00:00",
  "today": "2026-12-03",
  "features": [
   {
@@ -22387,70 +22387,10 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-21191",
-   "name": "Denticon: job re-ingests its own output reports; blank-name rows fail with exception instead of clean no-match",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.7",
-   "sprint": "LL-Sprint 20-26",
-   "who": "Petro Yarish",
-   "reporter": "Petro Yarish",
-   "prio": "2: Important",
-   "created": "2026-08-13T10:21:12.169-0500",
-   "resolved": "2026-09-04T12:06:19.197-0500",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "PLANS-21311",
-   "parentName": "[R9.7] LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-22019",
-   "name": "Stage - PMP - Dashboard - Plan Dashboard displays Plan Revenue with monetary values on first login",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.7",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Gabriel Perez Cardozo",
-   "prio": "3: Standard",
-   "created": "2026-08-28T16:36:38.476-0500",
-   "resolved": "2026-09-04T12:06:11.724-0500",
-   "due": "",
-   "labels": [],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "EDW-2199",
-   "parentName": "Develop Plans Open network dashboard",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-416",
-   "init": "LL Changes to Support DCA"
   }
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-25830",
-   "name": "PMP - Healthy Smiles of Lakeway - Payment Options Not Displayed When Adding Member from Manage Patient.",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
   {
    "key": "PLANS-25812",
    "name": "Provider Portal - Crosby - Getting a 400 error when upgrading 1 individual plan (\"SUBSCRIPTION_NOT_SELLABLE_HERE\")",
