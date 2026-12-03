@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:51:21+00:00",
+ "generated_at": "2026-12-03T14:13:48+00:00",
  "today": "2026-12-03",
  "features": [
   {
@@ -3794,34 +3794,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-21742",
-   "name": "ACH Refund - Print not downloading the recipet automatically , opens the reciprt in a new tab (not consistant with CC recipt and purchase recipts ) and a minor UI issue (showing under line)",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "4: Low",
-   "created": "2026-08-22T18:58:18.539-0500",
-   "resolved": "",
-   "due": "2026-12-03",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "ACH",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-21645",
    "name": "ACH Refund / CC Refund - Transactions Not Visible in Member Portal > Transactions",
    "pod": "LL",
@@ -5494,6 +5466,34 @@
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-21742",
+   "name": "ACH Refund - Print not downloading the recipet automatically , opens the reciprt in a new tab (not consistant with CC recipt and purchase recipts ) and a minor UI issue (showing under line)",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "4: Low",
+   "created": "2026-08-22T18:58:18.539-0500",
+   "resolved": "",
+   "due": "2026-12-03",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "ACH",
    "triage": "",
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
