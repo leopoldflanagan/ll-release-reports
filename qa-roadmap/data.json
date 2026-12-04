@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:09:23+00:00",
+ "generated_at": "2026-12-04T17:19:38+00:00",
  "today": "2026-12-04",
  "features": [
   {
@@ -695,10 +695,10 @@
   {
    "key": "WT-1314",
    "name": "Subscription Consolidated part3",
-   "status": "Backlog",
+   "status": "Architecture",
    "ted": null,
    "fv": "R10.01",
-   "who": "Obie Khandaker",
+   "who": "Chris Rubio",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -1733,10 +1733,10 @@
    "name": "Subscription Consolidated part3",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Backlog",
+   "status": "Architecture",
    "fv": "R10.01",
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Chris Rubio",
    "theme": ""
   },
   {
@@ -2584,7 +2584,7 @@
    "prio": "2: Important",
    "created": "2026-12-02T13:06:05.371-0600",
    "resolved": "",
-   "due": "",
+   "due": "2026-12-10",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -5799,36 +5799,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25459",
-   "name": "Smile Health - Footer legal text Not Visible throughout the purchase flow and other site pages. (NOT reproducible with one smile/essential smile/sgdp)",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Nazarii Polinyk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-11-19T09:08:12.135-0600",
-   "resolved": "",
-   "due": "2026-12-04",
-   "labels": [
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25223",
    "name": "Configuration Settings not saving",
    "pod": "LL",
@@ -5883,36 +5853,6 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-24979",
-   "name": "PMP - Responsible Party Details Requested Again During Minor Plan Upgrade Flow",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-11-02T09:52:28.707-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -6336,6 +6276,66 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25459",
+   "name": "Smile Health - Footer legal text Not Visible throughout the purchase flow and other site pages. (NOT reproducible with one smile/essential smile/sgdp)",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 27-26",
+   "who": "Nazarii Polinyk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-11-19T09:08:12.135-0600",
+   "resolved": "2026-12-04T11:17:33.540-0600",
+   "due": "2026-12-04",
+   "labels": [
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-24979",
+   "name": "PMP - Responsible Party Details Requested Again During Minor Plan Upgrade Flow",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": null,
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-11-02T09:52:28.707-0600",
+   "resolved": "2026-12-04T11:11:42.650-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-22929",
    "name": "Fee Schedule - Essential Smile - Effective Date is populated based on the previously saved record instead of the user added date when adding new CDPS records",
