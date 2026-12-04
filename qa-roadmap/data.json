@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:49:15+00:00",
+ "generated_at": "2026-12-04T19:07:37+00:00",
  "today": "2026-12-04",
  "features": [
   {
@@ -2165,7 +2165,8 @@
    "labels": [
     "SGDP",
     "documents",
-    "plans-widget"
+    "plans-widget",
+    "product_prioritized"
    ],
    "theme": "",
    "triage": "",
@@ -2518,6 +2519,121 @@
    "init": ""
   },
   {
+   "key": "PLANS-25902",
+   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-04T11:33:07.284-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25853",
+   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-03T14:07:30.089-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25846",
+   "name": "Stage-Essential Smile Portal-Plan purchasing is Failing",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-03T12:08:21.749-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25845",
+   "name": "Stage: Plans Widget create-payment-widget-session returns 502 (pay-widget CreateSession 500, token endpoint not set)",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Aleff Morais",
+   "prio": "2: Important",
+   "created": "2026-12-03T11:48:06.704-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25826",
    "name": "STG & Pre-Prod SMS \\ Activation link displays the full URL instead of a shortened TinyURL when purchased via CSP",
    "pod": "PLANS",
@@ -2637,11 +2753,17 @@
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-02T11:05:40.383-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "",
@@ -22361,57 +22483,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-25902",
-   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-25853",
-   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-25846",
-   "name": "Stage-Essential Smile Portal-Plan purchasing is Failing",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-25845",
-   "name": "Stage: Plans Widget create-payment-widget-session returns 502 (pay-widget CreateSession 500, token endpoint not set)",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Aleff Morais"
-  },
-  {
-   "key": "PLANS-25812",
-   "name": "Provider Portal - Crosby - Getting a 400 error when upgrading 1 individual plan (\"SUBSCRIPTION_NOT_SELLABLE_HERE\")",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
-   "key": "PLANS-25772",
-   "name": "CSP - Preprod - Legal text menu not visible",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
-   "key": "PLANS-25762",
-   "name": "PMP - ACH option not visible in the purchase flow (ACH is configured for Org)",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Nov 30–Dec 6",
