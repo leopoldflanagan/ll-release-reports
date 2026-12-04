@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:14:21+00:00",
+ "generated_at": "2026-12-04T12:30:02+00:00",
  "today": "2026-12-04",
  "features": [
   {
@@ -2205,37 +2205,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25776",
-   "name": "Stage/CSP/Fee Schedule for One smile Nevada Annual Plan is missing in CSP",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Vivienne Chawande",
-   "prio": "2: Important",
-   "created": "2026-12-01T15:55:42.480-0600",
-   "resolved": "",
-   "due": "2026-12-03",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25420",
    "name": "PMP - STAGE ONLY - Essential Smile - Incorrect auto renewal legal text in plan details pdf",
    "pod": "LL",
@@ -2334,7 +2303,7 @@
    "prio": "2: Important",
    "created": "2026-11-02T14:56:11.906-0600",
    "resolved": "",
-   "due": "2026-12-04",
+   "due": "2026-12-07",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -2505,7 +2474,7 @@
    "prio": "3: Standard",
    "created": "2026-07-29T12:11:02.632-0500",
    "resolved": "",
-   "due": "2026-12-04",
+   "due": "2026-12-07",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -5882,6 +5851,37 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25776",
+   "name": "Stage/CSP/Fee Schedule for One smile Nevada Annual Plan is missing in CSP",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Vivienne Chawande",
+   "prio": "2: Important",
+   "created": "2026-12-01T15:55:42.480-0600",
+   "resolved": "",
+   "due": "2026-12-07",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
