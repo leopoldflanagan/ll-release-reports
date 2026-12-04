@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:19:38+00:00",
+ "generated_at": "2026-12-04T17:35:50+00:00",
  "today": "2026-12-04",
  "features": [
   {
@@ -5859,36 +5859,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24976",
-   "name": "PMP - Account Status Displays \"Not Activated\" for Minor Members After Account Activation via Welcome Email",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-11-02T09:30:04.135-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24943",
    "name": "Member Portal \\ Cardholder name is missing from Manage Payments after adding a new card through CSP during renewal",
    "pod": "LL",
@@ -6276,6 +6246,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24976",
+   "name": "PMP - Account Status Displays \"Not Activated\" for Minor Members After Account Activation via Welcome Email",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-11-02T09:30:04.135-0600",
+   "resolved": "2026-12-04T11:22:23.326-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25459",
    "name": "Smile Health - Footer legal text Not Visible throughout the purchase flow and other site pages. (NOT reproducible with one smile/essential smile/sgdp)",
@@ -22362,6 +22362,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25902",
+   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
   {
    "key": "PLANS-25853",
    "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
