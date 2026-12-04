@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:35:13+00:00",
+ "generated_at": "2026-12-04T22:48:52+00:00",
  "today": "2026-12-04",
  "features": [
   {
@@ -2206,6 +2206,34 @@
    "init": ""
   },
   {
+   "key": "PLANS-25789",
+   "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 27-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-12-02T12:57:07.422-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25653",
    "name": "PMP - Manage Payment Methods - Error Message Displays Behind Add Payment Method Modal and Is Not Visible to Users",
    "pod": "PLANS",
@@ -4378,34 +4406,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25789",
-   "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar",
-   "prio": "2: Important",
-   "created": "2026-12-02T12:57:07.422-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
