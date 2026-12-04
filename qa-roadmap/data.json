@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:34:56+00:00",
+ "generated_at": "2026-12-04T16:49:10+00:00",
  "today": "2026-12-04",
  "features": [
   {
@@ -6150,34 +6150,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-20838",
-   "name": "CSP - Renewal Restriction Banner Not Visible and Restriction Value Lost When Configured from Group Management/ Plan template [broken]",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-08-06T12:03:40.953-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24108",
    "name": "Member portal - Coverage Level Ranking is not honoured when displaying plans (feature)",
    "pod": "LL",
@@ -6392,6 +6364,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-20838",
+   "name": "CSP - Renewal Restriction Banner Not Visible and Restriction Value Lost When Configured from Group Management/ Plan template [broken]",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-08-06T12:03:40.953-0500",
+   "resolved": "2026-12-04T10:45:37.837-0600",
+   "due": "",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-20969",
    "name": "Member Portal - Office Phone Number Missing in Restriction Dialog When Member Has Only One Deleted Plan / Resctriction not visible [broken]",
