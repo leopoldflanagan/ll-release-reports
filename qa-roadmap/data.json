@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:48:44+00:00",
+ "generated_at": "2026-12-07T16:10:49+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -2183,13 +2183,13 @@
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": null,
+   "sprint": "Plans Pod 1-Sprint 27-26",
    "who": "Nazarii Polinyk",
    "reporter": "Chris Rubio",
    "prio": "2: Important",
    "created": "2026-12-02T23:13:08.997-0600",
    "resolved": "",
-   "due": "2026-12-04",
+   "due": "",
    "labels": [
     "SGDP",
     "documents",
@@ -2198,8 +2198,8 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "",
-   "parentName": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -22425,34 +22425,6 @@
    "linkedLP": false,
    "initKey": "WT-416",
    "init": "LL Changes to Support DCA"
-  },
-  {
-   "key": "PLANS-20956",
-   "name": "Smile Health - AD PMP - Plans in infinite loading state when \"Is Administered By\" is set to \"Careington CA\"",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.9",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Mariano Hernández",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "4: Low",
-   "created": "2026-08-11T09:11:03.953-0500",
-   "resolved": "2026-09-08T10:57:26.092-0500",
-   "due": "2026-08-31",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container"
   }
  ],
  "closed_days": 90,
