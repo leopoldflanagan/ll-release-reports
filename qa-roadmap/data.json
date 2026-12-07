@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:35:15+00:00",
+ "generated_at": "2026-12-07T17:49:12+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -730,7 +730,7 @@
    "name": "Migrate Remaining Purchase Portals Off Legacy Treatment & Sales",
    "status": "In Development",
    "ted": "2026-12-25",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "who": "Ivan Yarymovych",
    "tshirt": null,
    "pod": "PLANS",
@@ -1767,7 +1767,7 @@
    "pod": "PLANS",
    "proj": "WT",
    "status": "In Development",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "ted": "2026-12-25",
    "who": "Ivan Yarymovych",
    "theme": ""
@@ -22438,7 +22438,7 @@
   },
   {
    "key": "PLANS-25909",
-   "name": "delete",
+   "name": "Same orgs",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
