@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:11:55+00:00",
+ "generated_at": "2026-12-07T18:25:14+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -5645,7 +5645,7 @@
    "status": "In Stage",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": null,
+   "sprint": "Plans Pod 1-Sprint 27-26",
    "who": "Petro Yarish",
    "reporter": "Ivan Yarymovych",
    "prio": "2: Important",
@@ -7282,7 +7282,7 @@
    "status": "Closed",
    "cat": "Done",
    "fv": "R9.10",
-   "sprint": null,
+   "sprint": "Plans Pod 1-Sprint 27-26",
    "who": "Petro Yarish",
    "reporter": "Michael Joe",
    "prio": "2: Important",
@@ -22445,7 +22445,7 @@
   },
   {
    "key": "PLANS-25909",
-   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name",
+   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
