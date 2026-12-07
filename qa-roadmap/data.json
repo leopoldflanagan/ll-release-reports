@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:35:31+00:00",
+ "generated_at": "2026-12-07T20:48:54+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -64,15 +64,6 @@
    "fv": "R10.01",
    "who": "Valentyna Tenus",
    "tshirt": "Large"
-  },
-  {
-   "key": "WT-1286",
-   "name": "Upgrade Plans services to .NET 10",
-   "status": "In Testing",
-   "ted": "2026-12-04",
-   "fv": "R10.01",
-   "who": "Denys Kernychnyi",
-   "tshirt": null
   }
  ],
  "features_all": [
@@ -256,7 +247,7 @@
    "key": "WT-981",
    "name": "Subscription - Consolidated Feature",
    "status": "In Testing",
-   "ted": "2026-11-20",
+   "ted": "2026-11-27",
    "fv": "R10.01",
    "who": "Daniel Marineni",
    "tshirt": "Large",
@@ -638,21 +629,10 @@
    "theme": ""
   },
   {
-   "key": "WT-1286",
-   "name": "Upgrade Plans services to .NET 10",
-   "status": "In Testing",
-   "ted": "2026-12-04",
-   "fv": "R10.01",
-   "who": "Denys Kernychnyi",
-   "tshirt": null,
-   "pod": "LL",
-   "theme": ""
-  },
-  {
    "key": "WT-1292",
    "name": "Angular Upgrade (20 → 21)",
    "status": "In Testing",
-   "ted": "2026-12-11",
+   "ted": "2026-12-09",
    "fv": "R10.01",
    "who": "Ivan Yarymovych",
    "tshirt": null,
@@ -1295,7 +1275,7 @@
    "proj": "WT",
    "status": "In Testing",
    "fv": "R10.01",
-   "ted": "2026-11-20",
+   "ted": "2026-11-27",
    "who": "Daniel Marineni",
    "theme": "LL-Fast Follows"
   },
@@ -1674,24 +1654,13 @@
    "theme": ""
   },
   {
-   "key": "WT-1286",
-   "name": "Upgrade Plans services to .NET 10",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R10.01",
-   "ted": "2026-12-04",
-   "who": "Denys Kernychnyi",
-   "theme": ""
-  },
-  {
    "key": "WT-1292",
    "name": "Angular Upgrade (20 → 21)",
    "pod": "PLANS",
    "proj": "WT",
    "status": "In Testing",
    "fv": "R10.01",
-   "ted": "2026-12-11",
+   "ted": "2026-12-09",
    "who": "Ivan Yarymovych",
    "theme": ""
   },
@@ -2427,6 +2396,33 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25967",
+   "name": "WellfitPay PMP – Search Patient shows \"Active\" for a member whose plan is Delinquent",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Jesse Santamaria",
+   "prio": "3: Standard",
+   "created": "2026-12-07T14:39:53.537-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "JSM"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
