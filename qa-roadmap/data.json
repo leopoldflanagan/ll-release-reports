@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:48:53+00:00",
+ "generated_at": "2026-12-07T23:09:29+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -2403,7 +2403,7 @@
   },
   {
    "key": "PLANS-25972",
-   "name": "Smile Helath - Blocker - Purchase failed.",
+   "name": "Blocker - Stage - Smile Health - Unable to Purchase plans",
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
@@ -2418,13 +2418,13 @@
    "labels": [],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25139",
-   "parentName": "9.10 Release Prep Work",
+   "parentKey": "PLANS-25472",
+   "parentName": "[9] Angular Upgrade (20 → 21) - SmileHealth on Angular 21",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "",
-   "init": ""
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments"
   },
   {
    "key": "PLANS-25968",
