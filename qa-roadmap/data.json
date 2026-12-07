@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:35:14+00:00",
+ "generated_at": "2026-12-07T14:49:03+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -2445,34 +2445,6 @@
    "created": "2026-10-05T05:26:34.316-0500",
    "resolved": "",
    "due": "2026-12-04",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-22904",
-   "name": "Smile Health - \"Total Due\" Amount Displayed Within Card Information Section",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-09-14T09:41:23.866-0500",
-   "resolved": "",
-   "due": "2026-11-17",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -6281,6 +6253,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-22904",
+   "name": "Smile Health - \"Total Due\" Amount Displayed Within Card Information Section",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-09-14T09:41:23.866-0500",
+   "resolved": "2026-12-07T08:46:30.229-0600",
+   "due": "2026-11-17",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-21619",
    "name": "CSP - Renew restrictions are not being applied",
@@ -22453,33 +22453,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-22112",
-   "name": "UI - User no access to Organization Dashboard via menu can access with URL",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Hunter Redhead",
-   "reporter": "Hazel Loya",
-   "prio": "4: Low",
-   "created": "2026-08-31T10:22:31.138-0500",
-   "resolved": "2026-09-08T09:37:21.813-0500",
-   "due": "2026-09-04",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
