@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:09:20+00:00",
+ "generated_at": "2026-12-07T20:19:43+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -5811,36 +5811,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24943",
-   "name": "Member Portal \\ Cardholder name is missing from Manage Payments after adding a new card through CSP during renewal",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-10-30T11:44:55.872-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24072",
    "name": "Member Portal \\ Treatment Summaries are not available for adult dependent",
    "pod": "LL",
@@ -6253,6 +6223,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24943",
+   "name": "Member Portal \\ Cardholder name is missing from Manage Payments after adding a new card through CSP during renewal",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-10-30T11:44:55.872-0500",
+   "resolved": "2026-12-07T14:13:33.049-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24685",
    "name": "PMP \\ Opt-Out Reason displays as an ID instead of text in Account History",
