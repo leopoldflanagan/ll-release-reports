@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:37:00+00:00",
+ "generated_at": "2026-12-07T18:49:19+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -5185,6 +5185,37 @@
    "init": ""
   },
   {
+   "key": "PLANS-25656",
+   "name": "Stage-Member Portal-Legacy West Dental-Plan details is missing office Logo, its showing Wellfit.",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-11-24T09:51:06.657-0600",
+   "resolved": "",
+   "due": "2026-12-07",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-24113",
    "name": "CSP - Rank is not retained in the CSP > Plan Template UI after saving",
    "pod": "LL",
@@ -5235,37 +5266,6 @@
    "parentKey": "",
    "parentName": "",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25656",
-   "name": "Stage-Member Portal-Legacy West Dental-Plan details is missing office Logo, its showing Wellfit.",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-11-24T09:51:06.657-0600",
-   "resolved": "",
-   "due": "2026-12-07",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
