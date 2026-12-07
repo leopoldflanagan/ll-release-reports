@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:08:48+00:00",
+ "generated_at": "2026-12-07T21:19:29+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -2400,6 +2400,31 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-25968",
+   "name": "Smile Health - Broken - Purchase Flow - Plan Name Not Displayed in Plan Summary on Initial Join Now Selection",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-07T14:49:22.539-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25330",
+   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-25967",
@@ -22396,13 +22421,6 @@
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-25968",
-   "name": "Smile Health - Broken - Purchase Flow - Plan Name Not Displayed in Plan Summary on Initial Join Now Selection",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
   {
    "key": "PLANS-25910",
    "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
