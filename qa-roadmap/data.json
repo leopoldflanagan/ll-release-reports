@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:49:12+00:00",
+ "generated_at": "2026-12-07T18:11:55+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -2343,6 +2343,34 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-24273",
+   "name": "Prod/Plan Details PDF/Provider Link is not clickable",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Dima Shtympel",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-10-08T09:59:32.733-0500",
+   "resolved": "",
+   "due": "2026-12-08",
+   "labels": [
+    "group2_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -5757,62 +5785,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24685",
-   "name": "PMP \\ Opt-Out Reason displays as an ID instead of text in Account History",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-10-21T22:27:00.078-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-24273",
-   "name": "Prod/Plan Details PDF/Provider Link is not clickable",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Dima Shtympel",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-10-08T09:59:32.733-0500",
-   "resolved": "",
-   "due": "2026-12-08",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24072",
    "name": "Member Portal \\ Treatment Summaries are not available for adult dependent",
    "pod": "LL",
@@ -6225,6 +6197,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24685",
+   "name": "PMP \\ Opt-Out Reason displays as an ID instead of text in Account History",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-10-21T22:27:00.078-0500",
+   "resolved": "2026-12-07T12:10:10.339-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25846",
    "name": "Stage-Essential Smile Portal-Plan purchasing is Failing",
@@ -22430,6 +22430,13 @@
  "closed_days": 90,
  "nopod": [
   {
+   "key": "PLANS-25959",
+   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
+  {
    "key": "PLANS-25910",
    "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
    "status": "Backlog",
@@ -22438,7 +22445,7 @@
   },
   {
    "key": "PLANS-25909",
-   "name": "Same orgs",
+   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
