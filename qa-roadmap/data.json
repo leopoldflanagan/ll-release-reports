@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:30:57+00:00",
+ "generated_at": "2026-12-07T12:49:14+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -6011,34 +6011,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-21619",
-   "name": "CSP - Renew restrictions are not being applied",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-08-20T08:35:11.624-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-21295",
    "name": "Stage - Member Portal - Treatment Summary dates are displayed without proper spacing",
    "pod": "LL",
@@ -6309,6 +6281,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-21619",
+   "name": "CSP - Renew restrictions are not being applied",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-08-20T08:35:11.624-0500",
+   "resolved": "2026-12-07T06:32:13.990-0600",
+   "due": "",
+   "labels": [
+    "group2_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-MVP",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-15280",
    "name": "Member Portal \\ Dates overlap in Procedures section of Treatment Summaries",
