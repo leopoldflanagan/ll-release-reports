@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:49:03+00:00",
+ "generated_at": "2026-12-07T15:09:37+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -2302,7 +2302,7 @@
    "prio": "3: Standard",
    "created": "2026-11-17T09:28:19.031-0600",
    "resolved": "",
-   "due": "2026-12-02",
+   "due": "2026-12-10",
    "labels": [
     "group3_migration",
     "product_prioritized"
@@ -2389,34 +2389,6 @@
    "created": "2026-11-02T14:56:11.906-0600",
    "resolved": "",
    "due": "2026-12-07",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-24659",
-   "name": "Joint ACH Language",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Camille Knight",
-   "prio": "2: Important",
-   "created": "2026-10-21T09:08:03.611-0500",
-   "resolved": "",
-   "due": "2026-12-11",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -2631,8 +2603,8 @@
    "pod": "PLANS",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 27-26",
    "who": "Petro Yarish",
    "reporter": "Luis Moreno Soberón",
    "prio": "2: Important",
@@ -4085,7 +4057,7 @@
    "prio": "4: Low",
    "created": "2026-07-01T15:40:41.771-0500",
    "resolved": "",
-   "due": "2026-11-27",
+   "due": "",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -4113,7 +4085,7 @@
    "prio": "4: Low",
    "created": "2026-07-01T15:38:17.116-0500",
    "resolved": "",
-   "due": "2026-11-27",
+   "due": "",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -4141,7 +4113,7 @@
    "prio": "4: Low",
    "created": "2026-07-01T15:35:36.232-0500",
    "resolved": "",
-   "due": "2026-11-27",
+   "due": "",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -5417,36 +5389,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25756",
-   "name": "PMP - AD hoc plans - Plan Details PDF Displays Incorrect Initial Member Fee (AB PMP Plan)",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-01T10:47:55.140-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25654",
    "name": "Stage-Smile Health-San Dimas Dental-Logo is missing in Membership Agreement",
    "pod": "LL",
@@ -5465,34 +5407,6 @@
     "product_prioritized"
    ],
    "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-24273",
-   "name": "Prod/Plan Details PDF/Provider Link is not clickable",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 27-26",
-   "who": "Dima Shtympel",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-10-08T09:59:32.733-0500",
-   "resolved": "",
-   "due": "2026-12-03",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
    "triage": "",
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
@@ -5695,6 +5609,34 @@
    "init": ""
   },
   {
+   "key": "PLANS-24659",
+   "name": "Joint ACH Language",
+   "pod": "LL",
+   "status": "On Hold",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Camille Knight",
+   "prio": "2: Important",
+   "created": "2026-10-21T09:08:03.611-0500",
+   "resolved": "",
+   "due": "2026-12-11",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-12464",
    "name": "WFP Plans Fee Pricing > New Effective Date Plan Price not reflected > still charging old plan price",
    "pod": "PLANS",
@@ -5802,6 +5744,36 @@
    "triage": "",
    "parentKey": "",
    "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25756",
+   "name": "PMP - AD hoc plans - Plan Details PDF Displays Incorrect Initial Member Fee (AB PMP Plan)",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-01T10:47:55.140-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -5942,6 +5914,34 @@
    "due": "",
    "labels": [
     "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-24273",
+   "name": "Prod/Plan Details PDF/Provider Link is not clickable",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 27-26",
+   "who": "Dima Shtympel",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-10-08T09:59:32.733-0500",
+   "resolved": "",
+   "due": "2026-12-08",
+   "labels": [
+    "group2_migration",
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
