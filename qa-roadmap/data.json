@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:49:19+00:00",
+ "generated_at": "2026-12-07T19:08:12+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -2431,6 +2431,62 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-25959",
+   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-07T11:58:52.606-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25909",
+   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-07T08:21:14.730-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25329",
+   "parentName": "[1] Agent Org Plan Selling - QA: Set up core plans across client offices in CSP",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-25902",
@@ -22430,25 +22486,11 @@
  "closed_days": 90,
  "nopod": [
   {
-   "key": "PLANS-25959",
-   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
    "key": "PLANS-25910",
    "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-25909",
-   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
   }
  ],
  "weeks": [
