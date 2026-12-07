@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:52:35+00:00",
+ "generated_at": "2026-12-07T20:09:20+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -244,10 +244,10 @@
   {
    "key": "WT-980",
    "name": "TN/CA Capabilities for Care Pay + Clients",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
-   "who": "Chris Rubio",
+   "who": "Daniel Marineni",
    "tshirt": "Moderate",
    "pod": "PLANS",
    "theme": "LL-Fast Follows"
@@ -420,10 +420,10 @@
   {
    "key": "WT-1047",
    "name": "Membership Card from Web Member and Provider Portal",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
-   "who": "Sailaja Yanamandra",
+   "who": "Daniel Marineni",
    "tshirt": "Moderate",
    "pod": "PLANS",
    "theme": ""
@@ -849,7 +849,7 @@
   {
    "key": "WT-772",
    "name": "PMP Plans Presentation ADA Codes",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
    "who": "Daniel Marineni",
@@ -860,7 +860,7 @@
   {
    "key": "WT-773",
    "name": "WEB Analytics FOR Smile Health",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
    "who": "Daniel Marineni",
@@ -904,7 +904,7 @@
   {
    "key": "WT-780",
    "name": "Disabled Practices - Hide from \"Find Dentists\"",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
    "who": "Daniel Marineni",
@@ -959,7 +959,7 @@
   {
    "key": "WT-827",
    "name": "Link Back to Client Website from SmileHealth",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
    "who": "Daniel Marineni",
@@ -981,7 +981,7 @@
   {
    "key": "WT-830",
    "name": "Underpayment due to Taxes - CSP",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
    "who": "Daniel Marineni",
@@ -1014,7 +1014,7 @@
   {
    "key": "WT-837",
    "name": "PMP DSO Goal Settings",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": null,
    "who": "Daniel Marineni",
@@ -1282,10 +1282,10 @@
    "name": "TN/CA Capabilities for Care Pay + Clients",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
-   "who": "Chris Rubio",
+   "who": "Daniel Marineni",
    "theme": "LL-Fast Follows"
   },
   {
@@ -1458,10 +1458,10 @@
    "name": "Membership Card from Web Member and Provider Portal",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
-   "who": "Sailaja Yanamandra",
+   "who": "Daniel Marineni",
    "theme": ""
   },
   {
@@ -1887,7 +1887,7 @@
    "name": "PMP Plans Presentation ADA Codes",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
@@ -1898,7 +1898,7 @@
    "name": "WEB Analytics FOR Smile Health",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
@@ -1942,7 +1942,7 @@
    "name": "Disabled Practices - Hide from \"Find Dentists\"",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
@@ -1997,7 +1997,7 @@
    "name": "Link Back to Client Website from SmileHealth",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
@@ -2019,7 +2019,7 @@
    "name": "Underpayment due to Taxes - CSP",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
@@ -2052,7 +2052,7 @@
    "name": "PMP DSO Goal Settings",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "Epics & Stories",
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
@@ -22453,34 +22453,6 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-21682",
-   "name": "Tie Plan Multi Practice View Upgrade| Disabled offices shown on search",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Hunter Redhead",
-   "reporter": "Hazel Loya",
-   "prio": "3: Standard",
-   "created": "2026-08-21T10:08:24.886-0500",
-   "resolved": "2026-09-08T14:54:33.872-0500",
-   "due": "2026-08-26",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21192",
-   "parentName": "[1] Tie Plan Upgrade to Practice - Backend Upgrade Office Resolution & Attribution",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-416",
-   "init": "LL Changes to Support DCA"
   }
  ],
  "closed_days": 90,
