@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:11:24+00:00",
+ "generated_at": "2026-12-07T14:23:02+00:00",
  "today": "2026-12-07",
  "features": [
   {
@@ -22483,7 +22483,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-25909",
+   "name": "delete",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 7–13",
