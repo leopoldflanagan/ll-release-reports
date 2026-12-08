@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:35:18+00:00",
+ "generated_at": "2026-12-08T15:48:57+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -2118,6 +2118,35 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-25972",
+   "name": "Blocker - Stage - Smile Health - Unable to Purchase plans",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-07T16:41:04.113-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25968",
    "name": "Smile Health - Broken - Purchase Flow - Plan Name/Price points Not Displayed in Plan Summary on Initial Join Now Selection",
    "pod": "LL",
@@ -2553,35 +2582,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
-   "key": "PLANS-25972",
-   "name": "Blocker - Stage - Smile Health - Unable to Purchase plans",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-07T16:41:04.113-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25472",
-   "parentName": "[9] Angular Upgrade (20 → 21) - SmileHealth on Angular 21",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments"
   },
   {
    "key": "PLANS-25967",
