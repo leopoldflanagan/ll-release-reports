@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:23:20+00:00",
+ "generated_at": "2026-12-08T16:35:20+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -22270,34 +22270,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-21254",
-   "name": "ACH<PMP<Deleting Credit Card shows wrong message \"Bank account deleted\"",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 21-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-08-14T09:02:33.931-0500",
-   "resolved": "2026-09-09T11:33:34.284-0500",
-   "due": "2026-08-26",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "ACH",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
