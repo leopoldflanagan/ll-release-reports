@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:20:26+00:00",
+ "generated_at": "2026-12-08T15:35:18+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -2617,6 +2617,33 @@
    "init": ""
   },
   {
+   "key": "PLANS-25910",
+   "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-07T10:57:00.548-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25902",
    "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
    "pod": "LL",
@@ -4399,7 +4426,7 @@
    "cat": "To Do",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Daniel Marineni",
+   "who": "Chris Rubio",
    "reporter": "Camille Knight",
    "prio": "1: Urgent",
    "created": "2026-12-01T11:30:00.713-0600",
