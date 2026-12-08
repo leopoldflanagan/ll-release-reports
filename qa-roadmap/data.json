@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:34:50+00:00",
+ "generated_at": "2026-12-08T19:48:52+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -148,7 +148,7 @@
    "key": "WT-721",
    "name": "LL - Expired Plans Winback Journey",
    "status": "In Testing",
-   "ted": "2026-11-20",
+   "ted": "2026-12-17",
    "fv": "R10.01",
    "who": "Karey Crump",
    "tshirt": "Small",
@@ -1176,7 +1176,7 @@
    "proj": "WT",
    "status": "In Testing",
    "fv": "R10.01",
-   "ted": "2026-11-20",
+   "ted": "2026-12-17",
    "who": "Karey Crump",
    "theme": "LL-Fast Follows"
   },
@@ -2221,34 +2221,6 @@
    "due": "2026-12-10",
    "labels": [
     "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25236",
-   "name": "Production issue on the Auto retry for failed claims",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar",
-   "prio": "2: Important",
-   "created": "2026-11-10T14:59:11.427-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
     "product_prioritized"
    ],
    "theme": "",
@@ -5446,6 +5418,34 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25236",
+   "name": "Production issue on the Auto retry for failed claims",
+   "pod": "PLANS",
+   "status": "On Hold",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-11-10T14:59:11.427-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
