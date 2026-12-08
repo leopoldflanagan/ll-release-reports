@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:19:25+00:00",
+ "generated_at": "2026-12-08T19:34:50+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -14,7 +14,7 @@
   {
    "key": "WT-1036",
    "name": "Payment Term: ID on overview",
-   "status": "On Hold",
+   "status": "In Testing",
    "ted": null,
    "fv": "R10.01",
    "who": "Valentyna Tenus",
@@ -103,7 +103,7 @@
   {
    "key": "WT-1036",
    "name": "Payment Term: ID on overview",
-   "status": "On Hold",
+   "status": "In Testing",
    "ted": null,
    "fv": "R10.01",
    "who": "Valentyna Tenus",
@@ -1130,7 +1130,7 @@
    "name": "Payment Term: ID on overview",
    "pod": "LL",
    "proj": "WT",
-   "status": "On Hold",
+   "status": "In Testing",
    "fv": "R10.01",
    "ted": null,
    "who": "Valentyna Tenus",
@@ -2441,11 +2441,18 @@
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-08T13:02:29.163-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25330",
