@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:48:52+00:00",
+ "generated_at": "2026-12-08T19:08:08+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -513,7 +513,7 @@
    "status": "Requirements",
    "ted": null,
    "fv": "R10.02",
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -524,7 +524,7 @@
    "status": "Architecture",
    "ted": null,
    "fv": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -535,7 +535,7 @@
    "status": "Architecture",
    "ted": null,
    "fv": "R10.02",
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -546,7 +546,7 @@
    "status": "Architecture",
    "ted": null,
    "fv": "R10.02",
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -623,7 +623,7 @@
    "status": "Architecture",
    "ted": null,
    "fv": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -656,7 +656,7 @@
    "status": "Requirements",
    "ted": null,
    "fv": "R10.02",
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -1540,7 +1540,7 @@
    "status": "Requirements",
    "fv": "R10.02",
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "theme": ""
   },
   {
@@ -1551,7 +1551,7 @@
    "status": "Architecture",
    "fv": null,
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "theme": ""
   },
   {
@@ -1562,7 +1562,7 @@
    "status": "Architecture",
    "fv": "R10.02",
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "theme": ""
   },
   {
@@ -1573,7 +1573,7 @@
    "status": "Architecture",
    "fv": "R10.02",
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "theme": ""
   },
   {
@@ -1650,7 +1650,7 @@
    "status": "Architecture",
    "fv": null,
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "theme": ""
   },
   {
@@ -1683,7 +1683,7 @@
    "status": "Requirements",
    "fv": "R10.02",
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Daniel Marineni",
    "theme": ""
   },
   {
@@ -22071,94 +22071,17 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-22421",
-   "name": "PMP - Select a plan - broken - Overlapped text",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Mariano Hernández",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-09-03T12:06:43.544-0500",
-   "resolved": "2026-09-09T14:02:22.674-0500",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-22150",
-   "name": "Stage - PMP - Manage Patients - Unable to add a member using a DSO admin user",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Mariano Hernández",
-   "reporter": "Gabriel Perez Cardozo",
-   "prio": "2: Important",
-   "created": "2026-08-31T19:10:31.448-0500",
-   "resolved": "2026-09-09T13:53:26.345-0500",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-21822",
-   "name": "KOS Purchase Portal<Stage<Can not purchase plan, getting error-\"Payment Failed\"",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 21-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-08-25T12:55:24.852-0500",
-   "resolved": "2026-09-09T13:50:59.964-0500",
-   "due": "2026-09-01",
-   "labels": [
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26005",
+   "name": "PMP - Unable to Add member - getting a 400 error / Auto renewal turned off",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26003",
    "name": "PMP - payment options not visible for Agent Org new orgs (TOM Ad hoc Dental Practice) [Blocker PLANS-25332]",
