@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T23:49:03+00:00",
- "today": "2026-12-07",
+ "generated_at": "2026-12-08T12:14:15+00:00",
+ "today": "2026-12-08",
  "features": [
   {
    "key": "WT-1021",
@@ -2118,34 +2118,6 @@
  ],
  "bugs": [
   {
-   "key": "PLANS-25853",
-   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-03T14:07:30.089-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25828",
    "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
    "pod": "PLANS",
@@ -2302,7 +2274,7 @@
    "prio": "2: Important",
    "created": "2026-11-02T14:56:11.906-0600",
    "resolved": "",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -2358,7 +2330,7 @@
    "prio": "3: Standard",
    "created": "2026-10-05T05:26:34.316-0500",
    "resolved": "",
-   "due": "2026-12-04",
+   "due": "2026-12-11",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -2414,7 +2386,7 @@
    "prio": "3: Standard",
    "created": "2026-07-29T12:11:02.632-0500",
    "resolved": "",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -2428,6 +2400,31 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-25983",
+   "name": "PMP - Practice Closed - User Can Access Same-Org Different-Practice Member via Direct URL",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-07T17:40:28.109-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25330",
+   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-25972",
@@ -4816,35 +4813,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24536",
-   "name": "Member Portal \\ Configured Theme Colors Revert to Default Colors on Payments Page Refresh",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-10-15T13:47:02.730-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24519",
    "name": "Production - Android User/Edge Search Browser for One Smile",
    "pod": "LL",
@@ -5395,12 +5363,40 @@
    "prio": "3: Standard",
    "created": "2026-10-05T10:23:22.128-0500",
    "resolved": "",
-   "due": "2026-12-04",
+   "due": "2026-12-11",
    "labels": [
     "group2_migration",
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25853",
+   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-03T14:07:30.089-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
@@ -5710,6 +5706,35 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-24536",
+   "name": "Member Portal \\ Configured Theme Colors Revert to Default Colors on Payments Page Refresh",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-10-15T13:47:02.730-0500",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22259,13 +22284,6 @@
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-25983",
-   "name": "PMP - Practice Closed - User Can Access Same-Org Different-Practice Member via Direct URL",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
   {
    "key": "PLANS-25910",
    "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
