@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:49:04+00:00",
+ "generated_at": "2026-12-08T23:09:06+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -21930,62 +21930,6 @@
    "linkedLP": false,
    "initKey": "WT-266",
    "init": "Plans Tech Debt"
-  },
-  {
-   "key": "PLANS-22310",
-   "name": "Preprod \\ Member Portal is not showing a warning message for members with ACH payment method",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": null,
-   "who": "Vasyl Skochko",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-09-02T14:38:40.914-0500",
-   "resolved": "2026-09-09T18:02:57.511-0500",
-   "due": "2026-09-09",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-22307",
-   "name": "Preprod \\ Member Portal is not showing the ACH Payment method as it does in STG",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": null,
-   "who": "Vasyl Skochko",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-09-02T14:25:09.298-0500",
-   "resolved": "2026-09-09T17:57:50.412-0500",
-   "due": "2026-09-09",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
