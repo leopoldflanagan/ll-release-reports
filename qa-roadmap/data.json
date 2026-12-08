@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:11:26+00:00",
+ "generated_at": "2026-12-08T16:23:20+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -5365,34 +5365,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25853",
-   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-03T14:07:30.089-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25790",
    "name": "WFP is showing 2 different plans at the same time",
    "pod": "PLANS",
@@ -5628,6 +5600,34 @@
    "resolved": "",
    "due": "",
    "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25853",
+   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-03T14:07:30.089-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
@@ -22302,6 +22302,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26001",
+   "name": "Stage-Member Portal-Set DevTools Network to Offline and reload page not showing Offline page",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
   {
    "key": "PLANS-25999",
    "name": "PMP - Displays Offices from Unrelated Organization in Office Assignment [Closed Org/Practice Network]",
