@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:49:05+00:00",
+ "generated_at": "2026-12-08T14:10:07+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -599,7 +599,7 @@
    "key": "WT-1277",
    "name": "Subscription Consolidated Part2",
    "status": "In Development",
-   "ted": "2026-12-09",
+   "ted": "2026-12-11",
    "fv": "R10.01",
    "who": "Daniel Marineni",
    "tshirt": null,
@@ -1627,7 +1627,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.01",
-   "ted": "2026-12-09",
+   "ted": "2026-12-11",
    "who": "Daniel Marineni",
    "theme": ""
   },
@@ -2175,6 +2175,37 @@
    "init": ""
   },
   {
+   "key": "PLANS-25786",
+   "name": "PreProd \\ Auto Renew Job was not triggered",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "2: Important",
+   "created": "2026-12-02T11:05:40.383-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25420",
    "name": "PMP - STAGE ONLY - Essential Smile - Incorrect auto renewal legal text in plan details pdf",
    "pod": "LL",
@@ -2508,35 +2539,6 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-25909",
-   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-07T08:21:14.730-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25329",
-   "parentName": "[1] Agent Org Plan Selling - QA: Set up core plans across client offices in CSP",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-25902",
@@ -4258,35 +4260,33 @@
    "init": ""
   },
   {
-   "key": "PLANS-25786",
-   "name": "PreProd \\ Auto Renew Job was not triggered",
+   "key": "PLANS-25909",
+   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
    "pod": "PLANS",
    "status": "Ready for Development",
    "cat": "To Do",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
+   "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
-   "created": "2026-12-02T11:05:40.383-0600",
+   "created": "2026-12-07T08:21:14.730-0600",
    "resolved": "",
    "due": "",
    "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
+    "UNITAS",
+    "group5-migration",
     "product_prioritized"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "parentKey": "PLANS-25329",
+   "parentName": "[1] Agent Org Plan Selling - QA: Set up core plans across client offices in CSP",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "",
-   "init": ""
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-25763",
@@ -5235,33 +5235,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25819",
-   "name": "Provider Portal - PBO Upgrade Charges Plan Fee Difference Instead of Wellfit Share Difference",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-02T15:47:21.862-0600",
-   "resolved": "",
-   "due": "2026-12-08",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25656",
    "name": "Stage-Member Portal-Legacy West Dental-Plan details is missing office Logo, its showing Wellfit.",
    "pod": "LL",
@@ -5377,6 +5350,33 @@
    "init": ""
   },
   {
+   "key": "PLANS-25819",
+   "name": "Provider Portal - PBO Upgrade Charges Plan Fee Difference Instead of Wellfit Share Difference",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-02T15:47:21.862-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25790",
    "name": "WFP is showing 2 different plans at the same time",
    "pod": "PLANS",
@@ -5392,37 +5392,6 @@
    "due": "2026-12-10",
    "labels": [
     "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25653",
-   "name": "PMP - Manage Payment Methods - Error Message Displays Behind Add Payment Method Modal and Is Not Visible to Users",
-   "pod": "PLANS",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-11-24T09:33:10.223-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -6097,6 +6066,37 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25653",
+   "name": "PMP - Manage Payment Methods - Error Message Displays Behind Add Payment Method Modal and Is Not Visible to Users",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-11-24T09:33:10.223-0600",
+   "resolved": "2026-12-08T07:58:34.022-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25396",
    "name": "Smile Health Portal-Stage-Logo missing for Practice-Legacy West Dental Plan",
@@ -22196,38 +22196,17 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-21749",
-   "name": "Auth form - Recurring Payment Date Displayed Incorrectly Compared to Plan Start Date(message says payment will debit beginning of 23rd however plan starts on 24th and payment process at 12.15 UTC 24th)",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 21-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-08-24T07:51:08.046-0500",
-   "resolved": "2026-09-09T08:49:16.658-0500",
-   "due": "2026-08-25",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "ACH",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25991",
+   "name": "Welcome Email - Broken - Wellfit logo visible in welcome email (no logo configurd fro plan)",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-25910",
    "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
