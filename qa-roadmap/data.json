@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:14:15+00:00",
+ "generated_at": "2026-12-08T12:29:46+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -2118,6 +2118,35 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-25968",
+   "name": "Smile Health - Broken - Purchase Flow - Plan Name Not Displayed in Plan Summary on Initial Join Now Selection",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-07T14:49:22.539-0600",
+   "resolved": "",
+   "due": "2026-12-09",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25330",
+   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
    "key": "PLANS-25828",
    "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
    "pod": "PLANS",
@@ -2450,35 +2479,6 @@
    "linkedLP": false,
    "initKey": "WT-378",
    "init": "Tech Accelerants & Resilience Investments"
-  },
-  {
-   "key": "PLANS-25968",
-   "name": "Smile Health - Broken - Purchase Flow - Plan Name Not Displayed in Plan Summary on Initial Join Now Selection",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-07T14:49:22.539-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25330",
-   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-25967",
