@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:08:08+00:00",
+ "generated_at": "2026-12-08T19:19:25+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -2430,6 +2430,31 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-26005",
+   "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-08T13:02:29.163-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25330",
+   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-26004",
@@ -22043,45 +22068,10 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-15036",
-   "name": "Member portal - Responsible party's Expired plans are not showing in member portal",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 21-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-04-09T13:23:36.419-0500",
-   "resolved": "2026-09-09T14:12:58.143-0500",
-   "due": "2026-08-26",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-26005",
-   "name": "PMP - Unable to Add member - getting a 400 error / Auto renewal turned off",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
   {
    "key": "PLANS-26003",
    "name": "PMP - payment options not visible for Agent Org new orgs (TOM Ad hoc Dental Practice) [Blocker PLANS-25332]",
@@ -22093,7 +22083,7 @@
    "key": "PLANS-26001",
    "name": "Stage-Member Portal-Set DevTools Network to Offline and reload page not showing Offline page",
    "status": "Backlog",
-   "who": "Unassigned",
+   "who": "Ivan Yarymovych",
    "reporter": "Vinita Thankur"
   },
   {
