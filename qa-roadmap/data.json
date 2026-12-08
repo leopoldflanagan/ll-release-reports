@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:50:06+00:00",
+ "generated_at": "2026-12-08T13:10:08+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -2145,36 +2145,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
-   "key": "PLANS-25828",
-   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Nazarii Polinyk",
-   "reporter": "Chris Rubio",
-   "prio": "2: Important",
-   "created": "2026-12-02T23:13:08.997-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "SGDP",
-    "documents",
-    "plans-widget",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   },
   {
    "key": "PLANS-25789",
@@ -5453,6 +5423,36 @@
     "group2_migration",
     "group3_migration",
     "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25828",
+   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
+   "pod": "PLANS",
+   "status": "On Hold",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Nazarii Polinyk",
+   "reporter": "Chris Rubio",
+   "prio": "2: Important",
+   "created": "2026-12-02T23:13:08.997-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "SGDP",
+    "documents",
+    "plans-widget",
     "product_prioritized"
    ],
    "theme": "",
@@ -22286,7 +22286,7 @@
  "nopod": [
   {
    "key": "PLANS-25987",
-   "name": "PMP - Broken - ACH option not visible in purchase flows",
+   "name": "PMP - Broken - ACH Option Not Visible in Purchase Flow",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
