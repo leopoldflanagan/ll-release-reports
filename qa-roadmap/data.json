@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:10:07+00:00",
+ "generated_at": "2026-12-08T14:20:44+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -2487,7 +2487,7 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.01",
    "sprint": "Plans Pod 2-Sprint 28-26",
    "who": "Unassigned",
    "reporter": "Jesse Santamaria",
@@ -2505,36 +2505,9 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "",
-   "parentName": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25959",
-   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-07T11:58:52.606-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -4244,6 +4217,33 @@
    "reporter": "Mercedes Hung",
    "prio": "4: Low",
    "created": "2024-09-18T22:57:34.016-0500",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25959",
+   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-07T11:58:52.606-0600",
    "resolved": "",
    "due": "",
    "labels": [
@@ -22202,7 +22202,7 @@
  "nopod": [
   {
    "key": "PLANS-25991",
-   "name": "Welcome Email - Broken - Wellfit logo visible in welcome email (no logo configurd fro plan)",
+   "name": "Welcome Email - Broken - Wellfit Logo Displayed in Welcome Email When No Logo Is Configured for Plan",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
