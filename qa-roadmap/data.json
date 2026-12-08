@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:49:02+00:00",
+ "generated_at": "2026-12-08T15:09:48+00:00",
  "today": "2026-12-08",
  "features": [
   {
@@ -676,7 +676,7 @@
    "key": "WT-1314",
    "name": "Subscription Consolidated part3",
    "status": "Ready for Development",
-   "ted": null,
+   "ted": "2026-12-18",
    "fv": "R10.01",
    "who": "Daniel Marineni",
    "tshirt": null,
@@ -1704,7 +1704,7 @@
    "proj": "WT",
    "status": "Ready for Development",
    "fv": "R10.01",
-   "ted": null,
+   "ted": "2026-12-18",
    "who": "Daniel Marineni",
    "theme": ""
   },
@@ -2119,7 +2119,7 @@
  "bugs": [
   {
    "key": "PLANS-25968",
-   "name": "Smile Health - Broken - Purchase Flow - Plan Name Not Displayed in Plan Summary on Initial Join Now Selection",
+   "name": "Smile Health - Broken - Purchase Flow - Plan Name/Price points Not Displayed in Plan Summary on Initial Join Now Selection",
    "pod": "LL",
    "status": "In Development",
    "cat": "In Progress",
@@ -2127,7 +2127,7 @@
    "sprint": "Plans Pod 2-Sprint 28-26",
    "who": "Rostyslav Masniuk",
    "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-07T14:49:22.539-0600",
    "resolved": "",
    "due": "2026-12-09",
@@ -2494,11 +2494,15 @@
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-07T16:41:04.113-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25472",
@@ -22201,6 +22205,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-25999",
+   "name": "PMP - Manage Patient - Office Assignment - Showing Offices in a different Org",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-25996",
    "name": "Stage-Member Portal-Add Payment card giving error-'Invalid captcha issue', card not added",
