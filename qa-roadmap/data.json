@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:49:33+00:00",
+ "generated_at": "2026-12-09T21:10:50+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2477,6 +2477,31 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26029",
+   "name": "Member Portal \\ Overview Treatment Savings matrix is not working as expected.",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-09T14:42:02.720-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22063,15 +22088,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26029",
-   "name": "Member Portal \\ Overview Treatment Savings matrix is not working as expected.",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Luis Moreno Soberón"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 7–13",
