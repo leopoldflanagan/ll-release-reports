@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:17:07+00:00",
+ "generated_at": "2026-12-09T12:43:12+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2229,6 +2229,33 @@
    "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
+   "key": "PLANS-25910",
+   "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-07T10:57:00.548-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25789",
    "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
    "pod": "PLANS",
@@ -2282,34 +2309,6 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25761",
-   "name": "PLANS-25761: SGDP Portal: Incorrect color for unselected radio button for primary member selection",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-12-01T11:26:18.860-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -2566,13 +2565,13 @@
   },
   {
    "key": "PLANS-25996",
-   "name": "Stage-Member Portal-Add Payment card giving error-'Invalid captcha issue', card not added",
-   "pod": "PLANS",
+   "name": "PLANS-25996: Stage: Member Portal: Add Payment card giving error-'Invalid captcha issue', card not added",
+   "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
    "fv": null,
    "sprint": null,
-   "who": "Ivan Yarymovych",
+   "who": "Denys Kernychnyi",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
    "created": "2026-12-08T08:42:58.487-0600",
@@ -2626,33 +2625,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
-   "key": "PLANS-25910",
-   "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Denys Kernychnyi",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-07T10:57:00.548-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   },
   {
    "key": "PLANS-25826",
@@ -4379,34 +4351,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25519",
-   "name": "PLANS-25519: Stage: SGDP: Purchase step 3: the embedded payment widget fields do not match the SGDP form styling",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-20T02:05:12.500-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25424",
    "name": "SmileHealth \\ Microsoft Clarity Tag Request Returns 400 Bad Request on Initial Page Load",
    "pod": "LL",
@@ -5357,6 +5301,34 @@
    "init": ""
   },
   {
+   "key": "PLANS-25761",
+   "name": "PLANS-25761: SGDP Portal: Incorrect color for unselected radio button for primary member selection",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-01T11:26:18.860-0600",
+   "resolved": "",
+   "due": "2026-12-09",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25452",
    "name": "PLANS-25452: Stage: SGDP: Plan card: Price is rendered lighter than on prod",
    "pod": "PLANS",
@@ -5872,6 +5844,34 @@
    "due": "",
    "labels": [
     "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25519",
+   "name": "PLANS-25519: Stage: SGDP: Purchase step 3: the embedded payment widget fields do not match the SGDP form styling",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-20T02:05:12.500-0600",
+   "resolved": "",
+   "due": "2026-12-09",
+   "labels": [
+    "PDS",
     "product_prioritized"
    ],
    "theme": "",
