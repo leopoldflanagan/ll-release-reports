@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:20:59+00:00",
+ "generated_at": "2026-12-09T17:36:13+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -43,7 +43,7 @@
    "name": "Ambetter Plan Design",
    "status": "On Hold",
    "ted": null,
-   "fv": "R10.01",
+   "fv": null,
    "who": "Daniel Marineni",
    "tshirt": null
   },
@@ -52,8 +52,8 @@
    "name": "Ambetter Site",
    "status": "On Hold",
    "ted": null,
-   "fv": "R10.01",
-   "who": "Dmytro Tymofiienko",
+   "fv": null,
+   "who": "Camille Knight",
    "tshirt": null
   },
   {
@@ -585,7 +585,7 @@
    "name": "Ambetter Plan Design",
    "status": "On Hold",
    "ted": null,
-   "fv": "R10.01",
+   "fv": null,
    "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "LL",
@@ -596,8 +596,8 @@
    "name": "Ambetter Site",
    "status": "On Hold",
    "ted": null,
-   "fv": "R10.01",
-   "who": "Dmytro Tymofiienko",
+   "fv": null,
+   "who": "Camille Knight",
    "tshirt": null,
    "pod": "LL",
    "theme": ""
@@ -1622,7 +1622,7 @@
    "pod": "LL",
    "proj": "WT",
    "status": "On Hold",
-   "fv": "R10.01",
+   "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
    "theme": ""
@@ -1633,9 +1633,9 @@
    "pod": "LL",
    "proj": "WT",
    "status": "On Hold",
-   "fv": "R10.01",
+   "fv": null,
    "ted": null,
-   "who": "Dmytro Tymofiienko",
+   "who": "Camille Knight",
    "theme": ""
   },
   {
@@ -2157,34 +2157,6 @@
   }
  ],
  "bugs": [
-  {
-   "key": "PLANS-26011",
-   "name": "Plans w/Promo Code waiving Admin Fee - flagging as Renewal",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Camille Knight",
-   "prio": "2: Important",
-   "created": "2026-12-08T17:18:25.172-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
   {
    "key": "PLANS-26005",
    "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
@@ -5122,6 +5094,34 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26011",
+   "name": "Plans w/Promo Code waiving Admin Fee - flagging as Renewal",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Camille Knight",
+   "prio": "2: Important",
+   "created": "2026-12-08T17:18:25.172-0600",
+   "resolved": "",
+   "due": "2026-12-09",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
