@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:36:13+00:00",
+ "generated_at": "2026-12-09T17:49:08+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2549,7 +2549,7 @@
    "cat": "To Do",
    "fv": "R10.01",
    "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Unassigned",
+   "who": "Petro Yarish",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-08T09:08:56.442-0600",
@@ -5112,7 +5112,7 @@
    "prio": "2: Important",
    "created": "2026-12-08T17:18:25.172-0600",
    "resolved": "",
-   "due": "2026-12-09",
+   "due": "2026-12-10",
    "labels": [
     "PDS",
     "product_prioritized"
@@ -22035,7 +22035,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26019",
+   "name": "Member portal - Payment Method Not visible in Transactions for Plans purchased thorugh smile health",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 7–13",
