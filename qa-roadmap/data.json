@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:49:08+00:00",
+ "generated_at": "2026-12-09T18:12:42+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -241,7 +241,7 @@
   },
   {
    "key": "WT-973",
-   "name": "consolidate smile health portal to access plans widget api",
+   "name": "Consolidate smile health portal to access plans widget api",
    "status": "Architecture",
    "ted": null,
    "fv": "R10.01",
@@ -1277,7 +1277,7 @@
   },
   {
    "key": "WT-973",
-   "name": "consolidate smile health portal to access plans widget api",
+   "name": "Consolidate smile health portal to access plans widget api",
    "pod": "PLANS",
    "proj": "WT",
    "status": "Architecture",
@@ -2477,6 +2477,31 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26019",
+   "name": "Member Portal - Transactions - Payment Method Not Displayed for Plans Purchased Through Smile Health",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-09T11:48:04.940-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -5994,34 +6019,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-21295",
-   "name": "Stage - Member Portal - Treatment Summary dates are displayed without proper spacing",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Gabriel Perez Cardozo",
-   "prio": "4: Low",
-   "created": "2026-08-14T12:59:39.856-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-20866",
    "name": "Stage - Member Portal - The member-context-banner is not rendered on the Benefit Summaries page",
    "pod": "LL",
@@ -6264,6 +6261,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-21295",
+   "name": "Stage - Member Portal - Treatment Summary dates are displayed without proper spacing",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Gabriel Perez Cardozo",
+   "prio": "4: Low",
+   "created": "2026-08-14T12:59:39.856-0500",
+   "resolved": "2026-12-09T11:50:08.213-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-26004",
    "name": "Dependent shows inactive on plan and shows Expired in CSP and wellfit pay but under primary plan dependent show active",
@@ -22007,38 +22032,13 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-22818",
-   "name": "Broken-ACH-PMP-Add Payment Method-adding ACH account not showing Authorization form and after clicking ADD button, it directly add bank account for Member",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-09-10T12:32:49.750-0500",
-   "resolved": "2026-09-10T12:50:06.431-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
  "nopod": [
   {
-   "key": "PLANS-26019",
-   "name": "Member portal - Payment Method Not visible in Transactions for Plans purchased thorugh smile health",
+   "key": "PLANS-26022",
+   "name": "PMP - Transactions - Payment Method Incorrectly Displayed as \"Purchase\" for Smile Health Purchases",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
