@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:29:13+00:00",
+ "generated_at": "2026-12-09T16:41:22+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -28,6 +28,15 @@
    "fv": null,
    "who": "Dmytro Tymofiienko",
    "tshirt": "Large"
+  },
+  {
+   "key": "WT-1176",
+   "name": "Waive Admin Fee when changing plan types",
+   "status": "Architecture",
+   "ted": null,
+   "fv": null,
+   "who": "Obie Khandaker",
+   "tshirt": "Moderate"
   },
   {
    "key": "WT-1212",
@@ -64,6 +73,15 @@
    "fv": "R10.01",
    "who": "Valentyna Tenus",
    "tshirt": "Large"
+  },
+  {
+   "key": "WT-1295",
+   "name": "Portal restrictions: Smile Health Portal and SGDP Portal",
+   "status": "Architecture",
+   "ted": null,
+   "fv": "R10.02",
+   "who": "Obie Khandaker",
+   "tshirt": null
   }
  ],
  "features_all": [
@@ -488,12 +506,12 @@
   {
    "key": "WT-1176",
    "name": "Waive Admin Fee when changing plan types",
-   "status": "Backlog",
+   "status": "Architecture",
    "ted": null,
    "fv": null,
    "who": "Obie Khandaker",
    "tshirt": "Moderate",
-   "pod": "PLANS",
+   "pod": "LL",
    "theme": ""
   },
   {
@@ -642,12 +660,12 @@
   {
    "key": "WT-1295",
    "name": "Portal restrictions: Smile Health Portal and SGDP Portal",
-   "status": "Backlog",
+   "status": "Architecture",
    "ted": null,
-   "fv": null,
+   "fv": "R10.02",
    "who": "Obie Khandaker",
    "tshirt": null,
-   "pod": "PLANS",
+   "pod": "LL",
    "theme": ""
   },
   {
@@ -1524,9 +1542,9 @@
   {
    "key": "WT-1176",
    "name": "Waive Admin Fee when changing plan types",
-   "pod": "PLANS",
+   "pod": "LL",
    "proj": "WT",
-   "status": "Backlog",
+   "status": "Architecture",
    "fv": null,
    "ted": null,
    "who": "Obie Khandaker",
@@ -1678,10 +1696,10 @@
   {
    "key": "WT-1295",
    "name": "Portal restrictions: Smile Health Portal and SGDP Portal",
-   "pod": "PLANS",
+   "pod": "LL",
    "proj": "WT",
-   "status": "Backlog",
-   "fv": null,
+   "status": "Architecture",
+   "fv": "R10.02",
    "ted": null,
    "who": "Obie Khandaker",
    "theme": ""
@@ -2537,7 +2555,10 @@
    "created": "2026-12-08T21:44:52.350-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25552",
@@ -22043,15 +22064,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26018",
-   "name": "delete.",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 7–13",
