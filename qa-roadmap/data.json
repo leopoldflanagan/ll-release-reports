@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:27:05+00:00",
+ "generated_at": "2026-12-09T18:37:54+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2477,6 +2477,31 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26025",
+   "name": "PDS offices are not able to add the email or phone number to purchase a plan for a patient that has an existing profile in Wellfit",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vera King",
+   "prio": "3: Standard",
+   "created": "2026-12-09T12:35:43.370-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
