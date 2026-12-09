@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:26:30+00:00",
+ "generated_at": "2026-12-09T14:39:38+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2463,6 +2463,56 @@
    "init": ""
   },
   {
+   "key": "PLANS-26014",
+   "name": "PMP - Plan Renewal Allowed When \"Renewed By\" Is Set to Off in CSP Organization Policy",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-09T08:26:54.877-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25330",
+   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
+   "key": "PLANS-26013",
+   "name": "Subscription/CSP/Values already saved are not displayed on switching between Billing Mode",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Dima Shtympel",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-08T21:44:52.350-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
    "key": "PLANS-26012",
    "name": "Subscription/CSP/Org and coverage is not displayed in the plan purchase dropdown for Billing Model type subscription",
    "pod": "PLANS",
@@ -2518,8 +2568,8 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
@@ -2533,13 +2583,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25330",
-   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-25983",
@@ -21984,73 +22034,10 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-21163",
-   "name": "Plan Deails - legacy - Minor Improvement UI - full page taken for footer",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans Pod 1-Sprint 27-26",
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-08-13T06:31:45.587-0500",
-   "resolved": "2026-09-10T09:39:24.645-0500",
-   "due": "2026-09-10",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-20955",
-   "name": "Duplicate Plan Charge",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Clint Tredway",
-   "reporter": "Jasmin Martin",
-   "prio": "3: Standard",
-   "created": "2026-08-11T09:09:09.925-0500",
-   "resolved": "2026-09-10T09:38:24.910-0500",
-   "due": "2026-08-24",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "PLANS-11431",
-   "parentName": "2026 Production Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-266",
-   "init": "Plans Tech Debt"
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26013",
-   "name": "Subscription/CSP/Values already saved are not displayed on switching between Billing Mode",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vivienne Chawande"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 7–13",
