@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:41:22+00:00",
+ "generated_at": "2026-12-09T16:50:43+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2568,31 +2568,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
-   "key": "PLANS-26004",
-   "name": "Dependent shows inactive on plan and shows Expired in CSP and wellfit pay but under primary plan dependent show active",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Cecilia Lewis",
-   "prio": "3: Standard",
-   "created": "2026-12-08T12:12:52.018-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   },
   {
    "key": "PLANS-25999",
@@ -6318,6 +6293,31 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26004",
+   "name": "Dependent shows inactive on plan and shows Expired in CSP and wellfit pay but under primary plan dependent show active",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Cecilia Lewis",
+   "prio": "3: Standard",
+   "created": "2026-12-08T12:12:52.018-0600",
+   "resolved": "2026-12-09T10:45:45.354-0600",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24536",
    "name": "Member Portal \\ Configured Theme Colors Revert to Default Colors on Payments Page Refresh",
