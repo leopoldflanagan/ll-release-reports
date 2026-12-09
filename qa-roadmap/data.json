@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:13:25+00:00",
+ "generated_at": "2026-12-09T16:29:13+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -5971,35 +5971,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24536",
-   "name": "Member Portal \\ Configured Theme Colors Revert to Default Colors on Payments Page Refresh",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-10-15T13:47:02.730-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-23564",
    "name": "ACH Refund - Refund Receipt Opens Blank Page for ~20 Seconds Before Loading in member portal",
    "pod": "LL",
@@ -6326,6 +6297,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24536",
+   "name": "Member Portal \\ Configured Theme Colors Revert to Default Colors on Payments Page Refresh",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-10-15T13:47:02.730-0500",
+   "resolved": "2026-12-09T10:20:14.098-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25763",
    "name": "Auto-Renewal Run - 1600 of the 2200 failures - no pymt acct configured for A/R",
