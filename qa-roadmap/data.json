@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:24:46+00:00",
+ "generated_at": "2026-12-09T15:38:15+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2230,6 +2230,36 @@
    "linkedLP": false,
    "initKey": "WT-378",
    "init": "Tech Accelerants & Resilience Investments"
+  },
+  {
+   "key": "PLANS-25828",
+   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Nazarii Polinyk",
+   "reporter": "Chris Rubio",
+   "prio": "2: Important",
+   "created": "2026-12-02T23:13:08.997-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "SGDP",
+    "documents",
+    "plans-widget",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-25789",
@@ -5127,6 +5157,36 @@
    "init": ""
   },
   {
+   "key": "PLANS-11512",
+   "name": "WFP > System Maintenance Job \\ Child Plan \\ Auto-Renew toggle not disabled when Kids turn 13",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno",
+   "prio": "3: Standard",
+   "created": "2026-01-05T15:51:28.276-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-26001",
    "name": "PLANS-26001: Member Portal: maintenance page is never shown when Identity reports the portal as down",
    "pod": "PLANS",
@@ -5519,36 +5579,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25828",
-   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
-   "pod": "PLANS",
-   "status": "On Hold",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Nazarii Polinyk",
-   "reporter": "Chris Rubio",
-   "prio": "2: Important",
-   "created": "2026-12-02T23:13:08.997-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "SGDP",
-    "documents",
-    "plans-widget",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -6099,36 +6129,6 @@
    "due": "",
    "labels": [
     "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-11512",
-   "name": "WFP > System Maintenance Job \\ Child Plan \\ Auto-Renew toggle not disabled when Kids turn 13",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Unassigned",
-   "reporter": "Luis Moreno",
-   "prio": "3: Standard",
-   "created": "2026-01-05T15:51:28.276-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -22043,7 +22043,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26018",
+   "name": "PMP - practice network OPEN -",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 7–13",
