@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:49:22+00:00",
+ "generated_at": "2026-12-09T22:10:44+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2496,7 +2496,9 @@
    "created": "2026-12-09T14:42:02.720-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "",
@@ -6100,34 +6102,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-21742",
-   "name": "ACH Refund - Print not downloading the recipet automatically , opens the reciprt in a new tab (not consistant with CC recipt and purchase recipts ) and a minor UI issue (showing under line)",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "4: Low",
-   "created": "2026-08-22T18:58:18.539-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "ACH",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-20866",
    "name": "Stage - Member Portal - The member-context-banner is not rendered on the Benefit Summaries page",
    "pod": "LL",
@@ -6370,6 +6344,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-21742",
+   "name": "ACH Refund - Print not downloading the recipet automatically , opens the reciprt in a new tab (not consistant with CC recipt and purchase recipts ) and a minor UI issue (showing under line)",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "4: Low",
+   "created": "2026-08-22T18:58:18.539-0500",
+   "resolved": "2026-12-09T16:06:53.471-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "ACH",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-21295",
    "name": "Stage - Member Portal - Treatment Summary dates are displayed without proper spacing",
