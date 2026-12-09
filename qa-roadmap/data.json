@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:49:39+00:00",
+ "generated_at": "2026-12-09T16:13:25+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2549,31 +2549,6 @@
    "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
-   "key": "PLANS-26012",
-   "name": "Subscription/CSP/Org and coverage is not displayed in the plan purchase dropdown for Billing Model type subscription",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-12-08T21:13:46.909-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
    "key": "PLANS-26004",
    "name": "Dependent shows inactive on plan and shows Expired in CSP and wellfit pay but under primary plan dependent show active",
    "pod": "PLANS",
@@ -4323,36 +4298,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25763",
-   "name": "Auto-Renewal Run - 1600 of the 2200 failures - no pymt acct configured for A/R",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Daniel Marineni",
-   "reporter": "Camille Knight",
-   "prio": "1: Urgent",
-   "created": "2026-12-01T11:30:00.713-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25424",
    "name": "SmileHealth \\ Microsoft Clarity Tag Request Returns 400 Bad Request on Initial Page Load",
    "pod": "LL",
@@ -5801,6 +5746,31 @@
    "init": ""
   },
   {
+   "key": "PLANS-26012",
+   "name": "Subscription/CSP/Org and coverage is not displayed in the plan purchase dropdown for Billing Model type subscription",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-08T21:13:46.909-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
    "key": "PLANS-25853",
    "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
    "pod": "LL",
@@ -6356,6 +6326,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25763",
+   "name": "Auto-Renewal Run - 1600 of the 2200 failures - no pymt acct configured for A/R",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Daniel Marineni",
+   "reporter": "Camille Knight",
+   "prio": "1: Urgent",
+   "created": "2026-12-01T11:30:00.713-0600",
+   "resolved": "2026-12-09T10:08:56.674-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24072",
    "name": "Member Portal \\ Treatment Summaries are not available for adult dependent",
@@ -22046,7 +22046,7 @@
  "nopod": [
   {
    "key": "PLANS-26018",
-   "name": "PMP - practice network OPEN -",
+   "name": "delete.",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
