@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:37:10+00:00",
+ "generated_at": "2026-12-09T20:49:33+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2496,7 +2496,9 @@
    "created": "2026-12-09T14:20:15.481-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "",
@@ -2536,6 +2538,33 @@
    "init": ""
   },
   {
+   "key": "PLANS-26022",
+   "name": "PMP - Transactions - Payment Method Incorrectly Displayed as \"Purchase\" for Smile Health Purchases",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-09T12:09:28.401-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-26019",
    "name": "Member Portal - Transactions - Payment Method Not Displayed for Plans Purchased Through Smile Health",
    "pod": "LL",
@@ -2549,7 +2578,9 @@
    "created": "2026-12-09T11:48:04.940-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25843",
@@ -22034,11 +22065,11 @@
  "closed_days": 90,
  "nopod": [
   {
-   "key": "PLANS-26022",
-   "name": "PMP - Transactions - Payment Method Incorrectly Displayed as \"Purchase\" for Smile Health Purchases",
+   "key": "PLANS-26029",
+   "name": "Member Portal \\ Overview Treatment Savings matrix is not working as expected.",
    "status": "Backlog",
    "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
+   "reporter": "Luis Moreno Soberón"
   }
  ],
  "weeks": [
