@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:08:57+00:00",
+ "generated_at": "2026-12-09T19:19:38+00:00",
  "today": "2026-12-09",
  "features": [
   {
@@ -2488,7 +2488,7 @@
    "pod": "PLANS",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.01",
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Vera King",
@@ -2496,7 +2496,10 @@
    "created": "2026-12-09T12:35:43.370-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "",
