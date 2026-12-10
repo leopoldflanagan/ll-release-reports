@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:24:34+00:00",
+ "generated_at": "2026-12-10T16:38:10+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -5614,34 +5614,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25853",
-   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-03T14:07:30.089-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25819",
    "name": "Provider Portal - PBO Upgrade Charges Plan Fee Difference Instead of Wellfit Share Difference",
    "pod": "PLANS",
@@ -5680,34 +5652,6 @@
    "reporter": "Vivienne Chawande",
    "prio": "3: Standard",
    "created": "2026-12-02T11:05:37.065-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25761",
-   "name": "PLANS-25761: SGDP Portal: Incorrect color for unselected radio button for primary member selection",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-12-01T11:26:18.860-0600",
    "resolved": "",
    "due": "2026-12-09",
    "labels": [
@@ -6171,6 +6115,62 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25853",
+   "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-03T14:07:30.089-0600",
+   "resolved": "2026-12-10T10:32:51.746-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25761",
+   "name": "PLANS-25761: SGDP Portal: Incorrect color for unselected radio button for primary member selection",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-01T11:26:18.860-0600",
+   "resolved": "2026-12-10T10:30:48.601-0600",
+   "due": "2026-12-09",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25519",
    "name": "PLANS-25519: Stage: SGDP: Purchase step 3: the embedded payment widget fields do not match the SGDP form styling",
