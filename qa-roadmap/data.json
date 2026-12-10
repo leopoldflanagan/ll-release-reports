@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:11:40+00:00",
+ "generated_at": "2026-12-10T16:24:34+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -5756,34 +5756,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25519",
-   "name": "PLANS-25519: Stage: SGDP: Purchase step 3: the embedded payment widget fields do not match the SGDP form styling",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-20T02:05:12.500-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25460",
    "name": "PLANS-25460: CSP: Plan Management: Marketing Settings: computed savings are saved with two decimals, so the SGDP site prints values like $382.00",
    "pod": "PLANS",
@@ -6199,6 +6171,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25519",
+   "name": "PLANS-25519: Stage: SGDP: Purchase step 3: the embedded payment widget fields do not match the SGDP form styling",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-20T02:05:12.500-0600",
+   "resolved": "2026-12-10T10:20:15.500-0600",
+   "due": "2026-12-09",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25909",
    "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
