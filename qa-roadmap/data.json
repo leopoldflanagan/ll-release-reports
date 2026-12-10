@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:13:27+00:00",
+ "generated_at": "2026-12-10T18:31:16+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -2392,6 +2392,34 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-26055",
+   "name": "PMP - Purchase Monthly Plan - Page UI Breaks and Becomes Unscrollable After Selecting Payment Date",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-10T11:48:31.358-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-26040",
@@ -22012,22 +22040,8 @@
  "closed_days": 90,
  "nopod": [
   {
-   "key": "PLANS-26056",
-   "name": "delete",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
-   "key": "PLANS-26055",
-   "name": "PMP - Purchase Monthly Plan - Page UI Breaks and Becomes Unscrollable After Selecting Payment Date",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
    "key": "PLANS-26054",
-   "name": "Subscription-PMP-ADD Member is not recorded in Account History in PMP having subscription type-Monthly",
+   "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
