@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:50:14+00:00",
+ "generated_at": "2026-12-10T19:10:09+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -22007,38 +22007,17 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-18083",
-   "name": "Member portal - ADD PLAN - add member ; giving 500 error",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 21-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-06-16T15:54:54.335-0500",
-   "resolved": "2026-09-11T13:50:18.190-0500",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "PLANS-22410",
-   "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26060",
+   "name": "delete",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26054",
    "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
