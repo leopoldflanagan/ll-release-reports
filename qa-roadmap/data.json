@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:45:21+00:00",
+ "generated_at": "2026-12-10T13:12:11+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -22115,7 +22115,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26038",
+   "name": "Checkout fails with 500 when a person in the cart has no plan",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Dima Shtympel"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 7–13",
