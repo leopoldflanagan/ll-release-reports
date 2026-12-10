@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:12:56+00:00",
+ "generated_at": "2026-12-10T14:27:28+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -5182,38 +5182,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-26005",
-   "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-08T13:02:29.163-0600",
-   "resolved": "",
-   "due": "2026-12-11",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25967",
    "name": "WellfitPay PMP – Search Patient shows \"Active\" for a member whose plan is Delinquent",
    "pod": "LL",
@@ -5262,6 +5230,38 @@
    "due": "",
    "labels": [
     "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26005",
+   "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-08T13:02:29.163-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -5426,7 +5426,7 @@
    "prio": "3: Standard",
    "created": "2026-10-05T10:23:22.128-0500",
    "resolved": "",
-   "due": "2026-12-11",
+   "due": "",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -5454,7 +5454,7 @@
    "prio": "3: Standard",
    "created": "2026-10-05T05:26:34.316-0500",
    "resolved": "",
-   "due": "2026-12-11",
+   "due": "",
    "labels": [
     "group1_migration",
     "product_prioritized"
