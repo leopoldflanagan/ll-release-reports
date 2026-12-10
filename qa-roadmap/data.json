@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:36:27+00:00",
+ "generated_at": "2026-12-10T15:52:49+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -293,17 +293,6 @@
    "theme": "LL-Fast Follows"
   },
   {
-   "key": "WT-713",
-   "name": "Plans Journey - ACH Email Updates",
-   "status": "In Development",
-   "ted": "2026-11-13",
-   "fv": "R10.01",
-   "who": "Karey Crump",
-   "tshirt": "Moderate",
-   "pod": "DYN",
-   "theme": "ACH"
-  },
-  {
    "key": "WT-1044",
    "name": "Write All Plans member communications to WFP Comms Service",
    "status": "Blocked",
@@ -573,17 +562,6 @@
    "status": "Architecture",
    "ted": null,
    "fv": "R10.02",
-   "who": "Daniel Marineni",
-   "tshirt": null,
-   "pod": "PLANS",
-   "theme": ""
-  },
-  {
-   "key": "WT-1208",
-   "name": "Agent Org plan selling",
-   "status": "In Testing",
-   "ted": "2026-12-09",
-   "fv": "R10.01",
    "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
@@ -1329,17 +1307,6 @@
    "theme": "LL-Fast Follows"
   },
   {
-   "key": "WT-713",
-   "name": "Plans Journey - ACH Email Updates",
-   "pod": "DYN",
-   "proj": "WT",
-   "status": "In Development",
-   "fv": "R10.01",
-   "ted": "2026-11-13",
-   "who": "Karey Crump",
-   "theme": "ACH"
-  },
-  {
    "key": "WT-1044",
    "name": "Write All Plans member communications to WFP Comms Service",
    "pod": "DYN",
@@ -1611,17 +1578,6 @@
    "status": "Architecture",
    "fv": "R10.02",
    "ted": null,
-   "who": "Daniel Marineni",
-   "theme": ""
-  },
-  {
-   "key": "WT-1208",
-   "name": "Agent Org plan selling",
-   "pod": "PLANS",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R10.01",
-   "ted": "2026-12-09",
    "who": "Daniel Marineni",
    "theme": ""
   },
@@ -5631,35 +5587,6 @@
    "init": "Tech Accelerants & Resilience Investments"
   },
   {
-   "key": "PLANS-25972",
-   "name": "PLANS-25972: Blocker: Stage: Smile Health: Unable to purchase plans",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-07T16:41:04.113-0600",
-   "resolved": "",
-   "due": "2026-12-08",
-   "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25910",
    "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
    "pod": "LL",
@@ -5899,34 +5826,6 @@
    "created": "2026-11-19T10:33:15.322-0600",
    "resolved": "",
    "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25452",
-   "name": "PLANS-25452: Stage: SGDP: Plan card: Price is rendered lighter than on prod",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-19T03:06:02.055-0600",
-   "resolved": "",
-   "due": "2026-12-09",
    "labels": [
     "PDS",
     "product_prioritized"
@@ -6329,6 +6228,63 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25452",
+   "name": "PLANS-25452: Stage: SGDP: Plan card: Price is rendered lighter than on prod",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-19T03:06:02.055-0600",
+   "resolved": "2026-12-10T09:51:52.487-0600",
+   "due": "2026-12-09",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25972",
+   "name": "PLANS-25972: Blocker: Stage: Smile Health: Unable to purchase plans",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-07T16:41:04.113-0600",
+   "resolved": "2026-12-10T09:44:54.898-0600",
+   "due": "2026-12-08",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-23564",
    "name": "ACH Refund - Refund Receipt Opens Blank Page for ~20 Seconds Before Loading in member portal",
