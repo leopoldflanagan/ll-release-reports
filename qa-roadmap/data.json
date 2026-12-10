@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:52:49+00:00",
+ "generated_at": "2026-12-10T16:11:40+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -4200,12 +4200,12 @@
    "cat": "To Do",
    "fv": "R10.01",
    "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Unassigned",
+   "who": "Rostyslav Masniuk",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-09T08:26:54.877-0600",
    "resolved": "",
-   "due": "",
+   "due": "2026-12-11",
    "labels": [
     "group2_migration",
     "group3_migration",
@@ -5614,35 +5614,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25909",
-   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-07T08:21:14.730-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25853",
    "name": "Stage- DCA Portal- Footer Legal Text not showing on pages after selecting plan",
    "pod": "LL",
@@ -6228,6 +6199,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25909",
+   "name": "CSP – Organization Policy Tab Only Displays One Organization When Multiple Organizations Share the Same Name [Blocker for PLANS-25332]",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-07T08:21:14.730-0600",
+   "resolved": "2026-12-10T10:07:37.182-0600",
+   "due": "",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25452",
    "name": "PLANS-25452: Stage: SGDP: Plan card: Price is rendered lighter than on prod",
