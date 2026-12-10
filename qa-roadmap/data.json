@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:49:44+00:00",
+ "generated_at": "2026-12-10T18:13:27+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -629,17 +629,6 @@
    "ted": null,
    "fv": null,
    "who": "Daniel Marineni",
-   "tshirt": null,
-   "pod": "PLANS",
-   "theme": ""
-  },
-  {
-   "key": "WT-1292",
-   "name": "Angular Upgrade (20 → 21)",
-   "status": "In Testing",
-   "ted": "2026-12-09",
-   "fv": "R10.01",
-   "who": "Ivan Yarymovych",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -1645,17 +1634,6 @@
    "fv": null,
    "ted": null,
    "who": "Daniel Marineni",
-   "theme": ""
-  },
-  {
-   "key": "WT-1292",
-   "name": "Angular Upgrade (20 → 21)",
-   "pod": "PLANS",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R10.01",
-   "ted": "2026-12-09",
-   "who": "Ivan Yarymovych",
    "theme": ""
   },
   {
@@ -5561,34 +5539,6 @@
    "init": "Tech Accelerants & Resilience Investments"
   },
   {
-   "key": "PLANS-25460",
-   "name": "PLANS-25460: CSP: Plan Management: Marketing Settings: computed savings are saved with two decimals, so the SGDP site prints values like $382.00",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-19T10:33:15.322-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25133",
    "name": "PLANS-25133: Plans Purchase: The card wallet rate limit may count every buyer as one source and fail purchases after five a day",
    "pod": "LL",
@@ -5920,6 +5870,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25460",
+   "name": "PLANS-25460: CSP: Plan Management: Marketing Settings: computed savings are saved with two decimals, so the SGDP site prints values like $382.00",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-19T10:33:15.322-0600",
+   "resolved": "2026-12-10T11:49:48.879-0600",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-24637",
    "name": "PMP - Plan Details - Last Modified Date Is Not Updated After Changes Made in CSP",
@@ -22029,45 +22007,27 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-22862",
-   "name": "Prod- Delux plan page is not showing pricing",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 21-26",
-   "who": "Mariano Hernández",
-   "reporter": "Sushma Bankar",
-   "prio": "1: Urgent",
-   "created": "2026-09-11T11:20:39.965-0500",
-   "resolved": "2026-09-11T13:09:56.889-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container"
   }
  ],
  "closed_days": 90,
  "nopod": [
   {
+   "key": "PLANS-26056",
+   "name": "delete",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
+  {
    "key": "PLANS-26055",
-   "name": "PMP - UI getting changed/cropped when purchasing a monthly plan",
+   "name": "PMP - Purchase Monthly Plan - Page UI Breaks and Becomes Unscrollable After Selecting Payment Date",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
   },
   {
    "key": "PLANS-26054",
-   "name": "Subscription-PMP-ADD Member is not recorded in Account History in PMP having",
+   "name": "Subscription-PMP-ADD Member is not recorded in Account History in PMP having subscription type-Monthly",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
