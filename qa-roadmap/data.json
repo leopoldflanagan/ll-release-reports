@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:37:16+00:00",
+ "generated_at": "2026-12-10T17:49:44+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -5647,34 +5647,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-24637",
-   "name": "PMP - Plan Details - Last Modified Date Is Not Updated After Changes Made in CSP",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-20T11:12:06.001-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-20866",
    "name": "Stage - Member Portal - The member-context-banner is not rendered on the Benefit Summaries page",
    "pod": "LL",
@@ -5948,6 +5920,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24637",
+   "name": "PMP - Plan Details - Last Modified Date Is Not Updated After Changes Made in CSP",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-10-20T11:12:06.001-0500",
+   "resolved": "2026-12-10T11:37:49.826-0600",
+   "due": "",
+   "labels": [
+    "group2_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-25656",
    "name": "Stage-Member Portal-Legacy West Dental-Plan details is missing office Logo, its showing Wellfit.",
@@ -22057,7 +22057,22 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26055",
+   "name": "PMP - UI getting changed/cropped when purchasing a monthly plan",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
+  {
+   "key": "PLANS-26054",
+   "name": "Subscription-PMP-ADD Member is not recorded in Account History in PMP having",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 7–13",
