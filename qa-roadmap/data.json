@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:49:25+00:00",
+ "generated_at": "2026-12-10T23:10:57+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -2361,6 +2361,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26067",
+   "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Claro Briones",
+   "prio": "2: Important",
+   "created": "2026-12-10T17:10:36.563-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "performance",
+    "rca",
+    "release-9.10"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -5380,34 +5409,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25902",
-   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-04T11:33:07.284-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25790",
    "name": "WFP is showing 2 different plans at the same time",
    "pod": "PLANS",
@@ -5620,6 +5621,34 @@
    "linkedLP": false,
    "initKey": "WT-378",
    "init": "Tech Accelerants & Resilience Investments"
+  },
+  {
+   "key": "PLANS-25902",
+   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-04T11:33:07.284-0600",
+   "resolved": "",
+   "due": "2026-12-09",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-25133",
