@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:12:11+00:00",
+ "generated_at": "2026-12-10T13:26:24+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -34,7 +34,7 @@
    "name": "Waive Admin Fee when changing plan types",
    "status": "Architecture",
    "ted": null,
-   "fv": null,
+   "fv": "R10.02",
    "who": "Obie Khandaker",
    "tshirt": "Moderate"
   },
@@ -81,6 +81,15 @@
    "ted": null,
    "fv": "R10.02",
    "who": "Obie Khandaker",
+   "tshirt": null
+  },
+  {
+   "key": "WT-1307",
+   "name": "Wellfit Portion (Servicing Fee)",
+   "status": "Architecture",
+   "ted": null,
+   "fv": "R10.02",
+   "who": "Chris Rubio",
    "tshirt": null
   }
  ],
@@ -508,7 +517,7 @@
    "name": "Waive Admin Fee when changing plan types",
    "status": "Architecture",
    "ted": null,
-   "fv": null,
+   "fv": "R10.02",
    "who": "Obie Khandaker",
    "tshirt": "Moderate",
    "pod": "LL",
@@ -687,7 +696,7 @@
    "fv": "R10.02",
    "who": "Chris Rubio",
    "tshirt": null,
-   "pod": "PLANS",
+   "pod": "LL",
    "theme": ""
   },
   {
@@ -1545,7 +1554,7 @@
    "pod": "LL",
    "proj": "WT",
    "status": "Architecture",
-   "fv": null,
+   "fv": "R10.02",
    "ted": null,
    "who": "Obie Khandaker",
    "theme": ""
@@ -1718,7 +1727,7 @@
   {
    "key": "WT-1307",
    "name": "Wellfit Portion (Servicing Fee)",
-   "pod": "PLANS",
+   "pod": "LL",
    "proj": "WT",
    "status": "Architecture",
    "fv": "R10.02",
@@ -2158,38 +2167,6 @@
  ],
  "bugs": [
   {
-   "key": "PLANS-26005",
-   "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-08T13:02:29.163-0600",
-   "resolved": "",
-   "due": "2026-12-11",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25996",
    "name": "PLANS-25996: Stage: Member Portal: Add Payment card giving error-'Invalid captcha issue', card not added",
    "pod": "LL",
@@ -2299,37 +2276,6 @@
    "due": "",
    "labels": [
     "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-25786",
-   "name": "PreProd \\ Auto Renew Job was not triggered",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-12-02T11:05:40.383-0600",
-   "resolved": "",
-   "due": "2026-12-10",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -5236,6 +5182,38 @@
    "init": ""
   },
   {
+   "key": "PLANS-26005",
+   "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-08T13:02:29.163-0600",
+   "resolved": "",
+   "due": "2026-12-11",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-25967",
    "name": "WellfitPay PMP – Search Patient shows \"Active\" for a member whose plan is Delinquent",
    "pod": "LL",
@@ -6337,6 +6315,37 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25786",
+   "name": "PreProd \\ Auto Renew Job was not triggered",
+   "pod": "PLANS",
+   "status": "In PreProd",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "2: Important",
+   "created": "2026-12-02T11:05:40.383-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22115,15 +22124,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26038",
-   "name": "Checkout fails with 500 when a person in the cart has no plan",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Dima Shtympel"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 7–13",
