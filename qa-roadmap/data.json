@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:10:09+00:00",
+ "generated_at": "2026-12-10T19:21:28+00:00",
  "today": "2026-12-10",
  "features": [
   {
@@ -2165,33 +2165,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25910",
-   "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-07T10:57:00.548-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-25828",
    "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
    "pod": "PLANS",
@@ -2415,6 +2388,34 @@
    "triage": "",
    "parentKey": "PLANS-24173",
    "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
+   "key": "PLANS-26054",
+   "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-10T11:48:03.573-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -5195,6 +5196,33 @@
     "group2_migration",
     "group3_migration",
     "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25910",
+   "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-07T10:57:00.548-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
     "product_prioritized"
    ],
    "theme": "",
@@ -22017,13 +22045,6 @@
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
-   "key": "PLANS-26054",
-   "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
   }
  ],
  "weeks": [
