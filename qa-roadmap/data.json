@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:30:25+00:00",
+ "generated_at": "2026-12-11T18:49:11+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -249,17 +249,6 @@
    "theme": "LL-Fast Follows"
   },
   {
-   "key": "WT-973",
-   "name": "Consolidate smile health portal to access plans widget api",
-   "status": "Architecture",
-   "ted": null,
-   "fv": "R10.01",
-   "who": "Ivan Yarymovych",
-   "tshirt": "Moderate",
-   "pod": "PLANS",
-   "theme": "LL-Fast Follows"
-  },
-  {
    "key": "WT-980",
    "name": "TN/CA Capabilities for Care Pay + Clients",
    "status": "Epics & Stories",
@@ -454,17 +443,6 @@
    "fv": null,
    "who": "Daniel Marineni",
    "tshirt": "Large",
-   "pod": "PLANS",
-   "theme": ""
-  },
-  {
-   "key": "WT-1063",
-   "name": "CREG Report",
-   "status": "On Hold",
-   "ted": "2026-11-20",
-   "fv": "R10.01",
-   "who": "Daniel Marineni",
-   "tshirt": "Moderate",
    "pod": "PLANS",
    "theme": ""
   },
@@ -1252,17 +1230,6 @@
    "theme": "LL-Fast Follows"
   },
   {
-   "key": "WT-973",
-   "name": "Consolidate smile health portal to access plans widget api",
-   "pod": "PLANS",
-   "proj": "WT",
-   "status": "Architecture",
-   "fv": "R10.01",
-   "ted": null,
-   "who": "Ivan Yarymovych",
-   "theme": "LL-Fast Follows"
-  },
-  {
    "key": "WT-980",
    "name": "TN/CA Capabilities for Care Pay + Clients",
    "pod": "PLANS",
@@ -1457,17 +1424,6 @@
    "status": "Architecture",
    "fv": null,
    "ted": null,
-   "who": "Daniel Marineni",
-   "theme": ""
-  },
-  {
-   "key": "WT-1063",
-   "name": "CREG Report",
-   "pod": "PLANS",
-   "proj": "WT",
-   "status": "On Hold",
-   "fv": "R10.01",
-   "ted": "2026-11-20",
    "who": "Daniel Marineni",
    "theme": ""
   },
@@ -2329,6 +2285,31 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-26105",
+   "name": "PMP - ADD ANOTHER PLAN- Additional Plan Discount Does Not Included for Subscription plans",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-11T12:37:46.263-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-26098",
@@ -22520,6 +22501,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26102",
+   "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26100",
    "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
