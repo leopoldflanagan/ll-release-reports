@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:43:43+00:00",
+ "generated_at": "2026-12-11T12:55:04+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -2358,6 +2358,31 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-26088",
+   "name": "Member Portal - Add Plan Does Not Display Subscription Plans[Quarterly]",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-11T06:45:49.571-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-26085",
