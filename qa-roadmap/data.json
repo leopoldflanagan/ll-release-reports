@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:41:30+00:00",
+ "generated_at": "2026-12-11T16:50:48+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -2545,7 +2545,9 @@
    "created": "2026-12-10T18:45:09.134-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25552",
