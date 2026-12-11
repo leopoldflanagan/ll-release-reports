@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:49:17+00:00",
+ "generated_at": "2026-12-11T16:13:07+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -517,7 +517,7 @@
    "name": "Enhancement Receipts & WF Emails to carry logo of plan or Name of Office",
    "status": "Ready for Development",
    "ted": "2026-12-18",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
@@ -713,10 +713,10 @@
   {
    "key": "WT-1337",
    "name": "creg-map-personalprofessional-email",
-   "status": "Backlog",
+   "status": "In Development",
    "ted": null,
-   "fv": null,
-   "who": "Obie Khandaker",
+   "fv": "R10.01",
+   "who": "Sailaja Yanamandra",
    "tshirt": null,
    "pod": "PLANS",
    "theme": ""
@@ -1521,7 +1521,7 @@
    "pod": "PLANS",
    "proj": "WT",
    "status": "Ready for Development",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "ted": "2026-12-18",
    "who": "Daniel Marineni",
    "theme": ""
@@ -1718,10 +1718,10 @@
    "name": "creg-map-personalprofessional-email",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Backlog",
-   "fv": null,
+   "status": "In Development",
+   "fv": "R10.01",
    "ted": null,
-   "who": "Obie Khandaker",
+   "who": "Sailaja Yanamandra",
    "theme": ""
   },
   {
@@ -2101,21 +2101,20 @@
  ],
  "bugs": [
   {
-   "key": "PLANS-25999",
-   "name": "PMP - Displays Offices from Unrelated Organization in Office Assignment [Closed Org/Practice Network]",
+   "key": "PLANS-26078",
+   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
    "pod": "PLANS",
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
+   "who": "Oleksandr Terletskyy",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
-   "created": "2026-12-08T09:08:56.442-0600",
+   "created": "2026-12-11T05:17:46.172-0600",
    "resolved": "",
-   "due": "2026-12-11",
+   "due": "2026-12-14",
    "labels": [
-    "UNITAS",
     "group5-migration",
     "product_prioritized"
    ],
@@ -2505,34 +2504,6 @@
    "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
-   "key": "PLANS-26078",
-   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T05:17:46.172-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-26075",
    "name": "Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
    "pod": "PLANS",
@@ -2554,6 +2525,31 @@
    "triage": "",
    "parentKey": "PLANS-24173",
    "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
+   "key": "PLANS-26071",
+   "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan Paid Through till next month, show Cancelled in PMP and CSP showing no plan for that member",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-10T18:45:09.134-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -5470,6 +5466,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25999",
+   "name": "PMP - Displays Offices from Unrelated Organization in Office Assignment [Closed Org/Practice Network]",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-08T09:08:56.442-0600",
+   "resolved": "",
+   "due": "2026-12-11",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22440,13 +22465,6 @@
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Mykyta Moroz"
-  },
-  {
-   "key": "PLANS-26071",
-   "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan, show Cancelled in PMP and CSP showing no plan for that member",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
   }
  ],
  "weeks": [
