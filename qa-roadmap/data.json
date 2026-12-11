@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:49:31+00:00",
+ "generated_at": "2026-12-11T15:11:07+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -22433,6 +22433,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26098",
+   "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Mykyta Moroz"
+  },
   {
    "key": "PLANS-26071",
    "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan, show Cancelled in PMP and CSP showing no plan for that member",
