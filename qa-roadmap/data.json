@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:10:16+00:00",
+ "generated_at": "2026-12-11T17:21:52+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -2331,6 +2331,33 @@
    "init": ""
   },
   {
+   "key": "PLANS-26098",
+   "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Mykyta Moroz",
+   "prio": "3: Standard",
+   "created": "2026-12-11T08:52:43.113-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-26095",
    "name": "Smile Health UI - Legal consent section - Link colours changed to green",
    "pod": "LL",
@@ -2559,62 +2586,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-26065",
-   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-10T15:40:51.388-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
-   "key": "PLANS-26054",
-   "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-10T11:48:03.573-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
    "key": "PLANS-26040",
    "name": "Member Portal - Purchase receipts (ACH) opened a blank page for plans purchased via PMP",
    "pod": "LL",
@@ -2652,8 +2623,8 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
+   "fv": null,
+   "sprint": null,
    "who": "Dima Shtympel",
    "reporter": "Vivienne Chawande",
    "prio": "3: Standard",
@@ -2662,17 +2633,18 @@
    "due": "",
    "labels": [
     "group5-migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-25983",
@@ -4394,6 +4366,35 @@
    "init": ""
   },
   {
+   "key": "PLANS-26065",
+   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T15:40:51.388-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-26062",
    "name": "Update the members that are ACH that expired 11/30",
    "pod": "PLANS",
@@ -4415,6 +4416,35 @@
    "parentKey": "",
    "parentName": "",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26054",
+   "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-10T11:48:03.573-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -5486,7 +5516,7 @@
    "prio": "2: Important",
    "created": "2026-12-08T09:08:56.442-0600",
    "resolved": "",
-   "due": "2026-12-11",
+   "due": "2026-12-14",
    "labels": [
     "UNITAS",
     "group5-migration",
@@ -6560,7 +6590,9 @@
    "created": "2026-12-08T21:13:46.909-0600",
    "resolved": "2026-12-10T11:08:22.275-0600",
    "due": "",
-   "labels": [],
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25552",
@@ -7444,6 +7476,33 @@
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25812",
+   "name": "Provider Portal - Crosby - Getting a 400 error when upgrading 1 individual plan (\"SUBSCRIPTION_NOT_SELLABLE_HERE\")",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-02T15:11:10.137-0600",
+   "resolved": "2026-12-04T13:00:21.512-0600",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
@@ -22463,17 +22522,10 @@
  "nopod": [
   {
    "key": "PLANS-26099",
-   "name": "PMP - After ending subscription and Renew it as a new Plan status shows as Cancelled in Sarch results",
+   "name": "PMP - Member Status Still Shows 'Cancelled' in Search Patient After Subscription Cancellation and Renew again.",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
-   "key": "PLANS-26098",
-   "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Mykyta Moroz"
   }
  ],
  "weeks": [
