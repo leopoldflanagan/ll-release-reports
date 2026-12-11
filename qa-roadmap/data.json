@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:11:30+00:00",
+ "generated_at": "2026-12-11T13:25:23+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -2360,31 +2360,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-26088",
-   "name": "Member Portal - Add Plan Does Not Display Subscription Plans[Quarterly]",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-11T06:45:49.571-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
    "key": "PLANS-26085",
    "name": "Member Portal Mobile (iPhone) - Email Field Is Cropped and Cannot Be Accessed via Scrolling",
    "pod": "LL",
@@ -2436,7 +2411,7 @@
   },
   {
    "key": "PLANS-26078",
-   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error",
+   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
@@ -6132,6 +6107,31 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26088",
+   "name": "Subscription plans not visible When using the Add Plan functionality",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-11T06:45:49.571-0600",
+   "resolved": "2026-12-11T07:22:27.959-0600",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
   {
    "key": "PLANS-25460",
    "name": "PLANS-25460: CSP: Plan Management: Marketing Settings: computed savings are saved with two decimals, so the SGDP site prints values like $382.00",
@@ -22242,7 +22242,7 @@
    "key": "PLANS-26065",
    "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
    "status": "Backlog",
-   "who": "Unassigned",
+   "who": "Petro Yarish",
    "reporter": "Vinita Thankur"
   },
   {
