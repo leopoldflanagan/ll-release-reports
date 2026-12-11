@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:50:48+00:00",
+ "generated_at": "2026-12-11T17:10:16+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -714,7 +714,7 @@
    "key": "WT-1337",
    "name": "creg-map-personalprofessional-email",
    "status": "In Development",
-   "ted": null,
+   "ted": "2026-12-14",
    "fv": "R10.01",
    "who": "Sailaja Yanamandra",
    "tshirt": null,
@@ -725,7 +725,7 @@
    "key": "WT-609",
    "name": "Tech Debt: 2026",
    "status": "In Development",
-   "ted": null,
+   "ted": "2026-12-18",
    "fv": null,
    "who": "Obie Khandaker",
    "tshirt": null,
@@ -1720,7 +1720,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.01",
-   "ted": null,
+   "ted": "2026-12-14",
    "who": "Sailaja Yanamandra",
    "theme": ""
   },
@@ -1731,7 +1731,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": null,
-   "ted": null,
+   "ted": "2026-12-18",
    "who": "Obie Khandaker",
    "theme": ""
   },
@@ -2550,13 +2550,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-26065",
@@ -5503,21 +5503,21 @@
    "init": ""
   },
   {
-   "key": "PLANS-25995",
-   "name": "PMP - Closed Practice Network Does Not Restrict Office Selection in Assign Patient ID and Office Modal",
-   "pod": "PLANS",
-   "status": "PR Created",
+   "key": "PLANS-26005",
+   "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
+   "pod": "LL",
+   "status": "PR Merged",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
-   "created": "2026-12-08T08:40:27.118-0600",
+   "created": "2026-12-08T13:02:29.163-0600",
    "resolved": "",
-   "due": "2026-12-11",
+   "due": "",
    "labels": [
-    "UNITAS",
+    "group1_migration",
     "group2_migration",
     "group3_migration",
     "group4_migration",
@@ -5535,21 +5535,21 @@
    "init": ""
   },
   {
-   "key": "PLANS-26005",
-   "name": "PMP - Unable to Add Member - 400 Error / Auto renewal turned off after adding.",
-   "pod": "LL",
+   "key": "PLANS-25995",
+   "name": "PMP - Closed Practice Network Does Not Restrict Office Selection in Assign Patient ID and Office Modal",
+   "pod": "PLANS",
    "status": "PR Merged",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Oleksandr Terletskyy",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
-   "created": "2026-12-08T13:02:29.163-0600",
+   "created": "2026-12-08T08:40:27.118-0600",
    "resolved": "",
    "due": "",
    "labels": [
-    "group1_migration",
+    "UNITAS",
     "group2_migration",
     "group3_migration",
     "group4_migration",
@@ -22461,6 +22461,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26099",
+   "name": "PMP - After ending subscription and Renew it as a new Plan status shows as Cancelled in Sarch results",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26098",
    "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
