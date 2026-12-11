@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:27:35+00:00",
+ "generated_at": "2026-12-11T14:39:58+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -2564,6 +2564,62 @@
    "init": ""
   },
   {
+   "key": "PLANS-26065",
+   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T15:40:51.388-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
+   "key": "PLANS-26060",
+   "name": "Member Portal - Payment Term Not Displayed in Plan Overview for Monthly Plans(Visible in PMP)",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-10T13:07:19.291-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
    "key": "PLANS-26054",
    "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
    "pod": "PLANS",
@@ -4260,6 +4316,62 @@
    "init": ""
   },
   {
+   "key": "PLANS-26070",
+   "name": "Claims silently left in \"received\" with no adjudication, no 835, and no alert",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-12-10T17:35:03.215-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26069",
+   "name": "One failed save poisons the request, a later healthy claim is paid but gets no 835",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Camille Knight",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-12-10T17:30:42.018-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-26068",
    "name": "MRN move to a family member fails to save, claim rejected with 9500",
    "pod": "PLANS",
@@ -4388,37 +4500,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-26014",
-   "name": "PMP - Plan Renewal Allowed When \"Renewed By\" Is Set to Off in CSP Organization Policy",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-09T08:26:54.877-0600",
-   "resolved": "",
-   "due": "2026-12-11",
-   "labels": [
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -5640,6 +5721,37 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26014",
+   "name": "PMP - Plan Renewal Allowed When \"Renewed By\" Is Set to Off in CSP Organization Policy",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-09T08:26:54.877-0600",
+   "resolved": "",
+   "due": "2026-12-11",
+   "labels": [
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22298,34 +22410,6 @@
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-26070",
-   "name": "Claims silently left in \"received\" with no adjudication, no 835, and no alert",
-   "status": "Ready for Development",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar"
-  },
-  {
-   "key": "PLANS-26069",
-   "name": "One failed save poisons the request, a later healthy claim is paid but gets no 835",
-   "status": "Ready for Development",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar"
-  },
-  {
-   "key": "PLANS-26065",
-   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
-   "status": "Backlog",
-   "who": "Petro Yarish",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-26060",
-   "name": "Member Portal - Payment Term Not Displayed in Plan Overview for Monthly Plans(Visible in PMP)",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
   }
  ],
  "weeks": [
