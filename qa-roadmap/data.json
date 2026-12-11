@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:25:23+00:00",
+ "generated_at": "2026-12-11T13:38:29+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -6109,7 +6109,7 @@
  "bugs_closed": [
   {
    "key": "PLANS-26088",
-   "name": "Subscription plans not visible When using the Add Plan functionality",
+   "name": "Member Portal - Subscription plans not visible When using the Add Plan functionality",
    "pod": "LL",
    "status": "Closed",
    "cat": "Done",
@@ -22217,6 +22217,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26091",
+   "name": "Plan Details PDF - Subscription plans period always show as 12 in legal text / not Dynamic",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26071",
    "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan, show Cancelled in PMP and CSP showing no plan for that member",
