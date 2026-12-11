@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:13:42+00:00",
+ "generated_at": "2026-12-11T18:30:25+00:00",
  "today": "2026-12-11",
  "features": [
   {
@@ -5811,33 +5811,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-26001",
-   "name": "PLANS-26001: Member Portal: maintenance page is never shown when Identity reports the portal as down",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-08T10:22:53.615-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25470",
-   "parentName": "[7] Angular Upgrade (20 → 21) - Member Portal on Angular 21",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments"
-  },
-  {
    "key": "PLANS-25996",
    "name": "PLANS-25996: Stage: Member Portal: Add Payment card giving error-'Invalid captcha issue', card not added",
    "pod": "LL",
@@ -6378,6 +6351,33 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26001",
+   "name": "PLANS-26001: Member Portal: maintenance page is never shown when Identity reports the portal as down",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-08T10:22:53.615-0600",
+   "resolved": "2026-12-11T12:26:41.645-0600",
+   "due": "2026-12-09",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25470",
+   "parentName": "[7] Angular Upgrade (20 → 21) - Member Portal on Angular 21",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments"
+  },
   {
    "key": "PLANS-26060",
    "name": "Member Portal - Payment Term Not Displayed in Plan Overview for Monthly Plans(Visible in PMP)",
@@ -22522,7 +22522,7 @@
  "nopod": [
   {
    "key": "PLANS-26100",
-   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member giving Error",
+   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
