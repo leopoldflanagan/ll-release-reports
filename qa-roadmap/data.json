@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:36:04+00:00",
+ "generated_at": "2026-12-14T20:49:24+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2135,7 +2135,8 @@
    "due": "2026-12-15",
    "labels": [
     "group5-migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
@@ -2340,7 +2341,9 @@
    "created": "2026-12-14T13:55:23.081-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-24173",
@@ -5834,38 +5837,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26014",
-   "name": "PMP - Plan Renewal Allowed When \"Renewed By\" Is Set to Off in CSP Organization Policy",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-09T08:26:54.877-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26011",
    "name": "Plans w/Promo Code waiving Admin Fee - flagging as Renewal",
    "pod": "PLANS",
@@ -6451,6 +6422,38 @@
  ],
  "bugs_closed": [
   {
+   "key": "PLANS-26014",
+   "name": "PMP - Plan Renewal Allowed When \"Renewed By\" Is Set to Off in CSP Organization Policy",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-09T08:26:54.877-0600",
+   "resolved": "2026-12-14T14:36:13.685-0600",
+   "due": "",
+   "labels": [
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-25999",
    "name": "PMP - Displays Offices from Unrelated Organization in Office Assignment [Closed Org/Practice Network]",
    "pod": "PLANS",
@@ -6592,7 +6595,8 @@
    "due": "",
    "labels": [
     "group5-migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
@@ -6707,7 +6711,8 @@
    "due": "",
    "labels": [
     "group5-migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
@@ -22982,35 +22987,6 @@
    "triage": "",
    "parentKey": "PLANS-22410",
    "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-22516",
-   "name": "Marketing Details - Misspelling",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 22-26",
-   "who": "Santiago Kirk Cabrera",
-   "reporter": "Camille Knight",
-   "prio": "3: Standard",
-   "created": "2026-09-04T16:05:01.268-0500",
-   "resolved": "2026-09-15T15:48:38.033-0500",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
