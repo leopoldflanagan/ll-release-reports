@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:12:19+00:00",
+ "generated_at": "2026-12-14T15:26:46+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2314,12 +2314,12 @@
   {
    "key": "PLANS-26105",
    "name": "PMP - ADD ANOTHER PLAN- Additional Plan Discount Does Not Included for Subscription plans",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "David Jones",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-11T12:37:46.263-0600",
@@ -2370,29 +2370,30 @@
   {
    "key": "PLANS-26100",
    "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
    "created": "2026-12-11T12:04:34.533-0600",
    "resolved": "",
    "due": "",
    "labels": [
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-26099",
@@ -2400,9 +2401,9 @@
    "pod": "PLANS",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-11T11:01:58.758-0600",
@@ -2415,13 +2416,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-26091",
@@ -2429,8 +2430,8 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
    "who": "Denys Kernychnyi",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
@@ -2439,7 +2440,8 @@
    "due": "",
    "labels": [
     "group5-migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
@@ -5482,17 +5484,18 @@
    "due": "",
    "labels": [
     "group5-migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-26055",
@@ -22424,31 +22427,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container"
-  },
-  {
-   "key": "PLANS-22720",
-   "name": "Fee Schedule - Most recent effective-dated record not visible at the top of the fee scedule.",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 22-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-09-10T08:11:42.475-0500",
-   "resolved": "2026-09-15T10:19:33.311-0500",
-   "due": "2026-09-16",
-   "labels": [],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
   }
  ],
  "closed_days": 90,
