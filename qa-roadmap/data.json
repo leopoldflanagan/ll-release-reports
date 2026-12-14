@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:29:37+00:00",
+ "generated_at": "2026-12-14T14:42:22+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2059,11 +2059,11 @@
   {
    "key": "PLANS-26078",
    "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
-   "pod": "PLANS",
+   "pod": "LL",
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
+   "sprint": "Plans Pod 2-Sprint 29-26",
    "who": "Oleksandr Terletskyy",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
@@ -2256,34 +2256,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-25008",
-   "name": "PT is Unable to Log into Member Portal",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Carmen West",
-   "prio": "2: Important",
-   "created": "2026-11-02T14:56:11.906-0600",
-   "resolved": "",
-   "due": "2026-12-14",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-24273",
    "name": "Prod/Plan Details PDF/Provider Link is not clickable",
    "pod": "LL",
@@ -2349,11 +2321,98 @@
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-11T12:37:46.263-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
+   "key": "PLANS-26102",
+   "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:32:41.917-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-26100",
+   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:04:34.533-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+  },
+  {
+   "key": "PLANS-26099",
+   "name": "PMP - Member Status Still Shows 'Cancelled' in Search Patient After Subscription Cancellation and Renew again.",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T11:01:58.758-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-24173",
@@ -2487,11 +2546,14 @@
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-10T18:45:09.134-0600",
    "resolved": "",
    "due": "",
    "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized",
     "subscription"
    ],
    "theme": "",
@@ -6045,6 +6107,34 @@
     "group1_migration",
     "group2_migration",
     "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25008",
+   "name": "PT is Unable to Log into Member Portal",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Carmen West",
+   "prio": "2: Important",
+   "created": "2026-11-02T14:56:11.906-0600",
+   "resolved": "",
+   "due": "2026-12-14",
+   "labels": [
+    "group1_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -22385,60 +22475,10 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
-  },
-  {
-   "key": "PLANS-22832",
-   "name": "Purchase widget enforces a hard-coded age 13 that disagrees with the configured MaximumAge",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 22-26",
-   "who": "David Jones",
-   "reporter": "David Jones",
-   "prio": "3: Standard",
-   "created": "2026-09-10T17:27:31.059-0500",
-   "resolved": "2026-09-15T09:39:24.197-0500",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-22726",
-   "parentName": "[2] Age Restrictions on Sales - Enforce Age Eligibility at Enrollment and Manual Renewal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26102",
-   "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
-   "key": "PLANS-26100",
-   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-26099",
-   "name": "PMP - Member Status Still Shows 'Cancelled' in Search Patient After Subscription Cancellation and Renew again.",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 14–20",
