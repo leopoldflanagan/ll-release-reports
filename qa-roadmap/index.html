@@ -3644,7 +3644,7 @@ function applyFreshData(d, histURL){
   if(tab==="bugs"){ if(typeof refreshBugUI==="function") refreshBugUI(); else if(typeof renderBugs==="function") renderBugs(); }
   else if(tab==="stats" && typeof renderStats==="function"){
     // history.json moves on the same commit as data.json, so refresh both
-    fetch(histURL||("history.json?_="+Date.now()),histURL?{headers:{Accept:"application/vnd.github.raw+json"}}:undefined).then(function(r){return r.ok?r.json():null;})
+    fetch(histURL||("history.json?_="+Date.now())).then(function(r){return r.ok?r.json():null;})
       .then(function(h){ if(h) QHIST=h; }).catch(function(){}).then(function(){ renderStats(); });
   }
   else if(tab==="insights" && typeof renderInsights==="function") renderInsights();
@@ -3662,14 +3662,14 @@ document.addEventListener("visibilitychange", function(){ if(!document.hidden) a
 
 // ---- Refresh button ----
 // The page cannot start a GitHub run by itself (that needs a token), so it asks a
-// small Cloudflare Worker that keeps the token server-side. Progress is read from
-// the public Actions API. When the run is done the new data.json is read straight
-// from the repo, so nobody waits ~40s for GitHub Pages to republish the site.
+// small Cloudflare Worker that keeps the token server-side. The Worker also does
+// the progress checks, so viewers never hit GitHub's limit for anonymous API
+// calls (60 an hour per network - a whole office shares one). When the bot's
+// commit lands, the new data.json is read from raw.githubusercontent.com by that
+// commit, which is instant and has no such limit.
 (function(){
-  var WORKER="https://ll-roadmap-refresh.lflanagan.workers.dev/";
-  var API="https://api.github.com/repos/leopoldflanagan/ll-release-reports";
-  var RUNS=API+"/actions/workflows/refresh.yml/runs?per_page=10";
-  var RAW={headers:{Accept:"application/vnd.github.raw+json"}};
+  var WORKER="https://ll-roadmap-refresh.lflanagan.workers.dev";
+  var RAW="https://raw.githubusercontent.com/leopoldflanagan/ll-release-reports/";
   var btn=document.getElementById("refreshbtn"), pill=document.getElementById("freshpill");
   if(!btn||!pill) return;
   var txt=btn.querySelector(".rtxt"), timer=null, tick=null, busy=false;
@@ -3682,31 +3682,21 @@ document.addEventListener("visibilitychange", function(){ if(!document.hidden) a
     show("bad",msg+(logURL?" <a class='freshsub' href='"+logURL+"' target='_blank' rel='noopener' style='color:inherit'>· open log</a>":""),tip);
     later(restore,180000);
   }
-  function getRuns(){ return fetch(RUNS+"&_="+Date.now()).then(function(r){ if(!r.ok) throw r.status; return r.json(); }).then(function(j){ return j.workflow_runs||[]; }); }
+  function slow(tip){ done(); show("stale","No new data yet",tip); later(restore,120000); }
   btn.addEventListener("click",function(){
     if(busy) return;
     busy=true; btn.disabled=true; txt.textContent="Refreshing";
-    var t0=Date.now(), before=null, target=null, viaSite=false;
+    var t0=Date.now(), sha0=null, stage="Starting";
     function elapsed(){ return Math.round((Date.now()-t0)/1000)+"s"; }
-    var stage="Starting";
-    tick=setInterval(function(){ show("busy",stage+"… <span class='freshsub'>"+elapsed()+"</span>","Pulling fresh data from Jira"); },1000);
-    show("busy","Starting… <span class='freshsub'>0s</span>","Pulling fresh data from Jira");
-    // Before starting, note the newest data.json commit and the runs that exist.
-    // The bot's own commit is the earliest sign the data is ready (GitHub marks
-    // the run done ~3s later), so that is what we watch; the run is checked only
-    // to catch a failure.
-    var COMMITS=API+"/commits?path=qa-roadmap/data.json&per_page=1";
-    var sha0=null, polls=0;
-    function lastCommit(){ return fetch(COMMITS+"&_="+Date.now()).then(function(r){ if(!r.ok) throw r.status; return r.json(); }).then(function(j){ return j[0]||null; }); }
-    Promise.all([getRuns(), lastCommit()])
-      .then(function(a){ before={}; a[0].forEach(function(x){ before[x.id]=1; }); sha0=a[1]?a[1].sha:""; }, function(){ viaSite=true; })
-      .then(function(){ return fetch(WORKER,{method:"POST"}); })
+    function paint(){ show("busy",stage+"… <span class='freshsub'>"+elapsed()+"</span>","Pulling fresh data from Jira"); }
+    tick=setInterval(paint,1000); paint();
+    fetch(WORKER+"/",{method:"POST"})
       .then(function(r){ return r.json().catch(function(){ return {ok:false,status:r.status}; }); })
       .then(function(j){
         if(j.ok || j.reason==="cooldown"){
           // cooldown: someone started a run in the last 2 minutes - follow that one
-          if(j.reason==="cooldown") before=null;
-          stage="Pulling from Jira"; later(viaSite?pollSite:watch,2000); return;
+          sha0 = j.sha0 || null;
+          stage="Pulling from Jira"; later(sha0===null?pollSite:watch,3000); return;
         }
         var why = j.status===401 ? "The refresh token expired and needs renewing" : j.status===403 ? "The refresh token is missing a permission" : "Could not start the refresh"+(j.status?" (error "+j.status+")":"");
         fail("Refresh failed",why);
@@ -3714,36 +3704,31 @@ document.addEventListener("visibilitychange", function(){ if(!document.hidden) a
       .catch(function(){ fail("Refresh failed","Could not reach the refresh service"); });
     function tooLong(){ return Date.now()-t0>6*60000; }
     function watch(){
-      if(tooLong()){ done(); show("stale","No new data yet","Nothing came back in 6 minutes. That is not a failure - the regular refresh still runs every 15 minutes."); later(restore,120000); return; }
-      polls++;
-      var checkRun = polls%3===0;          // every ~6s, look for a failed run
-      Promise.all([lastCommit(), checkRun?getRuns():Promise.resolve(null)])
-        .then(function(a){
-          var c=a[0];
-          if(c && c.sha!==sha0){ stage="Loading new data"; loadFromRepo(c.sha,0); return; }
-          var runs=a[1];
-          if(runs){
-            var run = target ? runs.filter(function(x){ return x.id===target; })[0]
-                    : before ? runs.filter(function(x){ return !before[x.id]; }).pop()
-                    : runs.filter(function(x){ return Date.parse(x.created_at)>=t0-150000; }).pop();
-            if(run){ target=run.id;
-              if(run.status==="completed" && run.conclusion!=="success"){ fail("Refresh failed","The refresh ran and failed. Open its log in GitHub.",run.html_url); return; } }
+      if(tooLong()){ slow("Nothing came back in 6 minutes. That is not a failure - the regular refresh still runs every 15 minutes."); return; }
+      fetch(WORKER+"/status?_="+Date.now())
+        .then(function(r){ if(!r.ok) throw r.status; return r.json(); })
+        .then(function(st){
+          if(st.sha && st.sha!==sha0){ stage="Loading new data"; load(st.sha); return; }
+          var run=st.run;
+          if(run && run.status==="completed" && run.conclusion!=="success" && Date.parse(run.created_at)>=t0-30000){
+            fail("Refresh failed","The refresh ran and failed. Open its log in GitHub.",run.html_url); return;
           }
           later(watch,2000);
         })
-        .catch(function(){ viaSite=true; pollSite(); });   // API limit reached: fall back to the published site
+        .catch(function(){ pollSite(); });
     }
-    function loadFromRepo(ref,n){
-      fetch(API+"/contents/qa-roadmap/data.json?ref="+ref+"&_="+Date.now(),RAW)
+    function load(sha){
+      // a commit's files never change, so this cannot return stale data
+      fetch(RAW+sha+"/qa-roadmap/data.json")
         .then(function(r){ if(!r.ok) throw r.status; return r.json(); })
         .then(function(d){
-          if(d && d.generated_at && d.generated_at!==_lastGen){ finish(d, API+"/contents/qa-roadmap/history.json?ref="+ref+"&_="+Date.now()); return; }
-          if(n<3) later(function(){ loadFromRepo(ref,n+1); },1500); else pollSite();
+          if(d && d.generated_at){ finish(d, RAW+sha+"/qa-roadmap/history.json"); return; }
+          pollSite();
         })
         .catch(function(){ pollSite(); });
     }
     function pollSite(){
-      if(tooLong()){ done(); show("stale","No new data yet","The refresh finished but the site has not published it yet. Try reloading in a minute."); later(restore,120000); return; }
+      if(tooLong()){ slow("The refresh finished but the site has not published it yet. Try reloading in a minute."); return; }
       fetch("data.json?_="+Date.now()).then(function(r){ return r.ok?r.json():null; })
         .then(function(d){ if(d && d.generated_at && d.generated_at!==_lastGen){ finish(d); return; } later(pollSite,5000); })
         .catch(function(){ later(pollSite,5000); });
