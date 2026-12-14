@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:12:59+00:00",
+ "generated_at": "2026-12-14T14:29:37+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -5374,34 +5374,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-26094",
-   "name": "Smile Health - Subscription Plans (monthly/Quaterly) Display Incorrect \"Annual Plan\" Label on Plan Selection Card",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T07:59:03.189-0600",
-   "resolved": "",
-   "due": "2026-12-15",
-   "labels": [
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
-  },
-  {
    "key": "PLANS-25999",
    "name": "PMP - Displays Offices from Unrelated Organization in Office Assignment [Closed Org/Practice Network]",
    "pod": "PLANS",
@@ -5429,6 +5401,34 @@
    "linkedLP": false,
    "initKey": "",
    "init": ""
+  },
+  {
+   "key": "PLANS-26094",
+   "name": "Smile Health - Subscription Plans (monthly/Quaterly) Display Incorrect \"Annual Plan\" Label on Plan Selection Card",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T07:59:03.189-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)"
   },
   {
    "key": "PLANS-26055",
