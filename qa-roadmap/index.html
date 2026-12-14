@@ -21,7 +21,7 @@
     --p1:#F2645A; --p2:#E8897F; --p3:#F0B64A; --p4:#5AA0EC;
     --p1bg:#3a2220; --p2bg:#33231f; --p3bg:#332a1a; --p4bg:#1c2a3d;
   }
-  .themebtn{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px;width:38px;height:38px;border-radius:10px;cursor:pointer;line-height:1}
+  .themebtn{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:15px;width:36px;height:36px;border-radius:18px;cursor:pointer;line-height:1;flex:none}
   .themebtn:hover{border-color:var(--blue)}
   *{box-sizing:border-box;margin:0;padding:0}
   body{
@@ -29,7 +29,8 @@
     color:var(--ink); background:var(--bg); line-height:1.45; padding:32px 24px 64px;
   }
   .wrap{max-width:1180px;margin:0 auto}
-  header{margin-bottom:8px}
+  header{display:contents}   /* lets .hdrow stick across the whole page, not just inside <header> */
+  header>.sub{margin-bottom:8px}
   .hdrow{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
   .hdactions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
   .snapstamp{font-size:11.5px;color:var(--muted)}
@@ -39,16 +40,28 @@
   .freshpill.fresh::before{background:var(--green);box-shadow:0 0 0 3px rgba(76,175,46,.18)}
   .freshpill.stale{background:rgba(232,163,23,.14);color:var(--amber)}
   .freshpill.stale::before{background:var(--amber)}
-  .refreshbtn{appearance:none;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:12.5px;font-weight:700;padding:7px 14px;border-radius:20px;cursor:pointer;white-space:nowrap;text-decoration:none;font-family:inherit}
-  .refreshbtn:hover{border-color:var(--blue)}
-  .refreshbtn[disabled]{cursor:default}
-  .refreshbtn .rico{display:inline-block;line-height:1}
-  .refreshbtn.running{background:rgba(232,163,23,.14);color:var(--amber);border-color:transparent}
-  .refreshbtn.running .rico{animation:rspin 1s linear infinite}
-  .refreshbtn.ok{background:rgba(76,175,46,.12);color:var(--green);border-color:transparent}
-  .refreshbtn.fail{background:rgba(217,48,37,.10);color:var(--red);border-color:transparent}
-  .refreshbtn.wait{background:rgba(232,163,23,.14);color:var(--amber);border-color:transparent}
+  /* status + refresh: one control, so state and action read together */
+  .statusgrp{display:inline-flex;align-items:center;height:36px;border:1px solid var(--line);background:var(--surface);border-radius:18px;padding:3px;gap:2px}
+  .statusgrp .freshpill{height:28px;padding:0 12px;border-radius:14px}
+  .freshpill.busy{background:rgba(232,163,23,.14);color:var(--amber)}
+  .freshpill.busy::before{background:transparent;border:2px solid var(--amber);border-right-color:transparent;width:7px;height:7px;animation:rspin .8s linear infinite}
+  .freshpill.bad{background:rgba(214,69,69,.12);color:var(--red)}
+  .freshpill.bad::before{background:var(--red)}
+  .freshpill.flash{animation:rflash 1.6s ease-out}
+  .refreshbtn{appearance:none;display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border:0;border-radius:14px;background:transparent;color:var(--blue);font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+  .refreshbtn:hover{background:var(--track)}
+  .refreshbtn:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+  .refreshbtn[disabled]{color:var(--muted);cursor:default;background:transparent}
+  .refreshbtn .rico{display:inline-block;font-size:14px;line-height:1}
   @keyframes rspin{to{transform:rotate(360deg)}}
+  @keyframes rflash{0%{box-shadow:0 0 0 0 rgba(76,175,46,.55)}100%{box-shadow:0 0 0 10px rgba(76,175,46,0)}}
+  /* sticky header: full size at the top, a slim bar once you scroll */
+  .hdrow{position:sticky;top:0;z-index:30;background:var(--bg);padding:6px 0;
+    box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax -1px)}
+  .hdrow.scrolled{align-items:center;padding:8px 0;box-shadow:0 0 0 100vmax var(--bg),0 1px 0 100vmax var(--line)}
+  .hdrow.scrolled .eyebrow{display:none}
+  .hdrow.scrolled h1{font-size:16px;margin:0}
+  .hdrow h1{transition:font-size .15s}
   .freshsub{font-size:11px;font-weight:500;opacity:.75;margin-left:2px}
   .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:700}
   h1{font-size:26px;color:var(--navy);margin:4px 0 6px;font-weight:800;letter-spacing:-.01em}
@@ -553,7 +566,7 @@
 #panel-insights h1 .draft{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--amber);padding:3px 9px;border-radius:20px;vertical-align:middle;margin-left:10px}
 #panel-insights .sub{color:var(--muted);font-size:14px;max-width:700px}
 #panel-insights .stamp{font-size:11.5px;color:var(--muted);margin-top:8px}
-#panel-insights nav{position:sticky;top:0;z-index:20;background:var(--bg);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:18px -22px 0;padding:10px 22px;display:flex;gap:6px;flex-wrap:wrap}
+#panel-insights nav{position:sticky;top:var(--hdh,0px);z-index:20;background:var(--bg);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:18px -22px 0;padding:10px 22px;display:flex;gap:6px;flex-wrap:wrap}
 #panel-insights nav a{font-size:12px;font-weight:700;color:var(--muted);text-decoration:none;padding:5px 11px;border-radius:20px;border:1px solid transparent;white-space:nowrap}
 #panel-insights nav a:hover{color:var(--blue);border-color:var(--line);background:var(--surface)}
 #panel-insights section{margin-top:34px;scroll-margin-top:60px}
@@ -644,8 +657,7 @@
         <h1>QA Roadmap — Features Inbound to Testing</h1>
       </div>
       <div class="hdactions"><button class="themebtn" id="themebtn" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
-        <button class="refreshbtn" id="refreshbtn" type="button" title="Pull fresh data from Jira now (takes 2-4 minutes)"><span class="rico">&#x21bb;</span><span class="rtxt">Refresh now</span></button>
-        <span class="freshpill" id="freshpill" title="Data auto-refreshes from Jira every 15 minutes on weekdays"></span>
+        <div class="statusgrp"><span class="freshpill" id="freshpill" title="Data auto-refreshes from Jira every 15 minutes on weekdays"></span><button class="refreshbtn" id="refreshbtn" type="button" title="Pull fresh data from Jira now (about 30 seconds)"><span class="rico">&#x21bb;</span><span class="rtxt">Refresh</span></button></div>
       </div>
     </div>
     <div id="relwarn" style="display:none"></div>
@@ -3623,86 +3635,122 @@ window.renderInsights=renderInsights;
 // ---- Auto-refresh: re-fetch data.json every 5 min while the page is open, so an open
 // dashboard updates itself the moment the bot commits new data — no manual reload needed.
 // Skips the re-render when generated_at hasn't changed (no disruption to filters/scroll).
+// Apply a freshly fetched data.json. histURL says where to read the matching
+// history.json (the published site, or the repo right after a manual refresh).
+function applyFreshData(d, histURL){
+  if(!d || d.generated_at===_lastGen){ if(typeof updateFreshpill==="function") updateFreshpill(); return false; }
+  _lastGen=d.generated_at||null;
+  applyData(d);   // updates globals + freshpill + Insights
+  var act=document.querySelector(".tab.active"), tab=act?act.dataset.tab:"";
+  if(tab==="bugs"){ if(typeof refreshBugUI==="function") refreshBugUI(); else if(typeof renderBugs==="function") renderBugs(); }
+  else if(tab==="stats" && typeof renderStats==="function"){
+    // history.json moves on the same commit as data.json, so refresh both
+    fetch(histURL||("history.json?_="+Date.now()),histURL?{headers:{Accept:"application/vnd.github.raw+json"}}:undefined).then(function(r){return r.ok?r.json():null;})
+      .then(function(h){ if(h) QHIST=h; }).catch(function(){}).then(function(){ renderStats(); });
+  }
+  else if(tab==="insights" && typeof renderInsights==="function") renderInsights();
+  return true;
+}
 function autoRefreshData(){
   fetch("data.json?_="+Date.now())
     .then(function(r){ return r.ok ? r.json() : Promise.reject(new Error("HTTP "+r.status)); })
-    .then(function(d){
-      if(!d || d.generated_at===_lastGen){ if(typeof updateFreshpill==="function") updateFreshpill(); return; }
-      _lastGen=d.generated_at||null;
-      applyData(d);   // updates globals + freshpill + Insights
-      var act=document.querySelector(".tab.active"), tab=act?act.dataset.tab:"";
-      if(tab==="bugs"){ if(typeof refreshBugUI==="function") refreshBugUI(); else if(typeof renderBugs==="function") renderBugs(); }
-      else if(tab==="stats" && typeof renderStats==="function"){
-        // history.json moves on the same commit as data.json, so refresh both
-        fetch("history.json?_="+Date.now()).then(function(r){return r.ok?r.json():null;})
-          .then(function(h){ if(h) QHIST=h; }).catch(function(){}).then(function(){ renderStats(); });
-      }
-      else if(tab==="insights" && typeof renderInsights==="function") renderInsights();
-    })
+    .then(function(d){ applyFreshData(d); })
     .catch(function(err){ console.warn("auto-refresh skipped:", err); });
 }
 setInterval(autoRefreshData, 5*60*1000);   // every 5 minutes
 // also refresh when the tab regains focus (someone comes back to it)
 document.addEventListener("visibilitychange", function(){ if(!document.hidden) autoRefreshData(); });
 
-// ---- Refresh now button ----
+// ---- Refresh button ----
 // The page cannot start a GitHub run by itself (that needs a token), so it asks a
-// small Cloudflare Worker that keeps the token server-side. The run's progress is
-// then read straight from the public Actions API, so the button can say "failed"
-// instead of only "no new data". Steps: run starts -> run finishes -> GitHub Pages
-// publishes the new data.json -> the page reloads its data.
+// small Cloudflare Worker that keeps the token server-side. Progress is read from
+// the public Actions API. When the run is done the new data.json is read straight
+// from the repo, so nobody waits ~40s for GitHub Pages to republish the site.
 (function(){
   var WORKER="https://ll-roadmap-refresh.lflanagan.workers.dev/";
-  var RUNS="https://api.github.com/repos/leopoldflanagan/ll-release-reports/actions/workflows/refresh.yml/runs?event=workflow_dispatch&per_page=5";
-  var btn=document.getElementById("refreshbtn"); if(!btn) return;
-  var txt=btn.querySelector(".rtxt"), timer=null, busy=false;
-  function set(cls,label,tip,disabled){
-    btn.className="refreshbtn"+(cls?" "+cls:""); txt.textContent=label;
-    if(tip) btn.title=tip; btn.disabled=!!disabled;
-  }
-  function idle(){ busy=false; set("","Refresh now","Pull fresh data from Jira now (takes 2-4 minutes)",false); }
+  var API="https://api.github.com/repos/leopoldflanagan/ll-release-reports";
+  var RUNS=API+"/actions/workflows/refresh.yml/runs?per_page=10";
+  var RAW={headers:{Accept:"application/vnd.github.raw+json"}};
+  var btn=document.getElementById("refreshbtn"), pill=document.getElementById("freshpill");
+  if(!btn||!pill) return;
+  var txt=btn.querySelector(".rtxt"), timer=null, tick=null, busy=false;
   function later(fn,ms){ clearTimeout(timer); timer=setTimeout(fn,ms); }
-  function hhmm(){ return new Date().toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"}); }
-  function finish(cls,label,tip,ms){ busy=false; set(cls,label,tip,false); later(idle,ms||60000); }
+  function show(cls,html,tip){ pill.className="freshpill "+cls; pill.innerHTML=html; if(tip) pill.title=tip; }
+  function done(){ busy=false; clearInterval(tick); btn.disabled=false; txt.textContent="Refresh"; }
+  function restore(){ pill.title="Data auto-refreshes from Jira every 15 minutes on weekdays"; if(typeof updateFreshpill==="function") updateFreshpill(); }
+  function fail(msg,tip,logURL){
+    done();
+    show("bad",msg+(logURL?" <a class='freshsub' href='"+logURL+"' target='_blank' rel='noopener' style='color:inherit'>· open log</a>":""),tip);
+    later(restore,180000);
+  }
+  function getRuns(){ return fetch(RUNS+"&_="+Date.now()).then(function(r){ if(!r.ok) throw r.status; return r.json(); }).then(function(j){ return j.workflow_runs||[]; }); }
   btn.addEventListener("click",function(){
     if(busy) return;
-    if(btn.classList.contains("fail") && btn.dataset.log){ window.open(btn.dataset.log,"_blank","noopener"); idle(); return; }
-    busy=true; btn.dataset.log="";
-    var t0=Date.now(), gen0=_lastGen;
-    set("running","Starting…","Asking GitHub to start a refresh",true);
-    fetch(WORKER,{method:"POST"})
-      .then(function(r){ return r.json().catch(function(){ return {ok:false,status:r.status}; }).then(function(j){ j._http=r.status; return j; }); })
+    busy=true; btn.disabled=true; txt.textContent="Refreshing";
+    var t0=Date.now(), before=null, target=null, viaSite=false;
+    function elapsed(){ return Math.round((Date.now()-t0)/1000)+"s"; }
+    var stage="Starting";
+    tick=setInterval(function(){ show("busy",stage+"… <span class='freshsub'>"+elapsed()+"</span>","Pulling fresh data from Jira"); },1000);
+    show("busy","Starting… <span class='freshsub'>0s</span>","Pulling fresh data from Jira");
+    // remember which runs already exist, so the run we follow is the one we started
+    getRuns().then(function(r){ before={}; r.forEach(function(x){ before[x.id]=1; }); }, function(){ viaSite=true; })
+      .then(function(){ return fetch(WORKER,{method:"POST"}); })
+      .then(function(r){ return r.json().catch(function(){ return {ok:false,status:r.status}; }); })
       .then(function(j){
-        if(j.ok){ set("running","Refreshing…","GitHub is pulling fresh data from Jira",true); later(pollRun,15000); return; }
-        if(j.reason==="cooldown"){ var s=Math.ceil((j.retryInMs||0)/1000); set("running","Refreshing…","Someone just started a refresh - following that one",true); later(pollRun,5000); return; }
-        var why = j.status===401 ? "The refresh token expired - it needs renewing" : j.status===403 ? "The refresh token is missing a permission" : "Could not start the refresh"+(j.status?" (error "+j.status+")":"");
-        finish("fail","Refresh failed",why,120000);
+        if(j.ok || j.reason==="cooldown"){
+          // cooldown: someone started a run in the last 2 minutes - follow that one
+          if(j.reason==="cooldown") before=null;
+          stage="Pulling from Jira"; later(viaSite?pollSite:pollRun,4000); return;
+        }
+        var why = j.status===401 ? "The refresh token expired and needs renewing" : j.status===403 ? "The refresh token is missing a permission" : "Could not start the refresh"+(j.status?" (error "+j.status+")":"");
+        fail("Refresh failed",why);
       })
-      .catch(function(){ finish("fail","Refresh failed","Could not reach the refresh service",120000); });
+      .catch(function(){ fail("Refresh failed","Could not reach the refresh service"); });
+    function tooLong(){ return Date.now()-t0>6*60000; }
     function pollRun(){
-      if(Date.now()-t0>8*60000){ finish("wait","No new data yet","Nothing came back in 8 minutes. That is not the same as a failure - the regular refresh still runs every 15 minutes.",120000); return; }
-      fetch(RUNS+"&_="+Date.now())
-        .then(function(r){ return r.ok?r.json():Promise.reject(r.status); })
-        .then(function(j){
-          var run=(j.workflow_runs||[]).filter(function(x){ return Date.parse(x.created_at)>=t0-180000; })[0];
-          if(!run || run.status!=="completed"){ later(pollRun,10000); return; }
-          if(run.conclusion==="success"){ set("running","Publishing…","Refresh done - waiting for the site to publish it",true); pollData(); return; }
-          btn.dataset.log=run.html_url||"";
-          finish("fail","Run failed - see log","The refresh ran and failed. Click to open its log in GitHub.",300000);
-        })
-        .catch(function(){ later(pollRun,15000); });
+      if(tooLong()){ done(); show("stale","No new data yet","Nothing came back in 6 minutes. That is not a failure - the regular refresh still runs every 15 minutes."); later(restore,120000); return; }
+      getRuns().then(function(runs){
+        var run = target ? runs.filter(function(x){ return x.id===target; })[0]
+                : before ? runs.filter(function(x){ return !before[x.id]; }).pop()
+                : runs.filter(function(x){ return Date.parse(x.created_at)>=t0-150000; }).pop();
+        if(!run){ later(pollRun,3000); return; }
+        target=run.id;
+        if(run.status!=="completed"){ later(pollRun,3000); return; }
+        if(run.conclusion!=="success"){ fail("Refresh failed","The refresh ran and failed. Open its log in GitHub.",run.html_url); return; }
+        stage="Loading new data"; loadFromRepo(0);
+      }).catch(function(){ viaSite=true; pollSite(); });   // API limit reached: fall back to the published site
     }
-    function pollData(){
-      if(Date.now()-t0>8*60000){ finish("wait","No new data yet","The refresh finished but the site has not published it yet. Try reloading in a minute.",120000); return; }
-      fetch("data.json?_="+Date.now())
-        .then(function(r){ return r.ok?r.json():null; })
+    function loadFromRepo(n){
+      fetch(API+"/contents/qa-roadmap/data.json?ref=main&_="+Date.now(),RAW)
+        .then(function(r){ if(!r.ok) throw r.status; return r.json(); })
         .then(function(d){
-          if(d && d.generated_at && d.generated_at!==gen0){ autoRefreshData(); finish("ok","Updated "+hhmm(),"Fresh data loaded",60000); return; }
-          later(pollData,10000);
+          if(d && d.generated_at && d.generated_at!==_lastGen){ finish(d, API+"/contents/qa-roadmap/history.json?ref=main&_="+Date.now()); return; }
+          if(n<5) later(function(){ loadFromRepo(n+1); },2000); else pollSite();
         })
-        .catch(function(){ later(pollData,10000); });
+        .catch(function(){ pollSite(); });
+    }
+    function pollSite(){
+      if(tooLong()){ done(); show("stale","No new data yet","The refresh finished but the site has not published it yet. Try reloading in a minute."); later(restore,120000); return; }
+      fetch("data.json?_="+Date.now()).then(function(r){ return r.ok?r.json():null; })
+        .then(function(d){ if(d && d.generated_at && d.generated_at!==_lastGen){ finish(d); return; } later(pollSite,5000); })
+        .catch(function(){ later(pollSite,5000); });
+    }
+    function finish(d,histURL){
+      done(); applyFreshData(d,histURL); restore();
+      pill.classList.remove("flash"); void pill.offsetWidth; pill.classList.add("flash");
     }
   });
+})();
+
+// ---- Sticky header: slim once the page scrolls ----
+(function(){
+  var hd=document.querySelector(".hdrow"); if(!hd) return;
+  var root=document.documentElement, on=false;
+  function sync(){ root.style.setProperty("--hdh", hd.offsetHeight+"px"); }
+  function onScroll(){ var s=window.scrollY>60; if(s!==on){ on=s; hd.classList.toggle("scrolled",s); sync(); } }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  window.addEventListener("resize",sync);
+  onScroll(); sync();
 })();
 
 // ---- Tab switching ----
