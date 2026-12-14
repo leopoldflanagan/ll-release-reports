@@ -27,6 +27,8 @@ import datetime as dt
 import urllib.request
 import urllib.parse
 import urllib.error
+import time
+from concurrent.futures import ThreadPoolExecutor
 
 # ---- Jira field constants (verified for this instance) --------------------
 CLOUD_FIELDS = {
@@ -86,12 +88,23 @@ def jira_search(jql, fields=FIELDS, max_total=500):
             headers={"Authorization": f"Basic {AUTH}",
                      "Content-Type": "application/json",
                      "Accept": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                res = json.loads(r.read().decode())
-        except urllib.error.HTTPError as e:
-            body = e.read().decode(errors="replace")
-            sys.exit(f"ERROR: Jira HTTP {e.code} for JQL [{jql}]\n{body}")
+        for attempt in range(5):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    res = json.loads(r.read().decode())
+                break
+            except urllib.error.HTTPError as e:
+                # Queries run a few at a time (see pmap), so Jira may ask us to slow
+                # down. Wait as told and try again; any other error stops the run.
+                if e.code in (429, 503) and attempt < 4:
+                    wait = float(e.headers.get("Retry-After") or 0) or 2 ** attempt
+                    print(f"  Jira asked to slow down (HTTP {e.code}), waiting {wait:.0f}s")
+                    time.sleep(min(wait, 30))
+                    req = urllib.request.Request(req.full_url, data=data, method="POST",
+                                                 headers=dict(req.header_items()))
+                    continue
+                body = e.read().decode(errors="replace")
+                sys.exit(f"ERROR: Jira HTTP {e.code} for JQL [{jql}]\n{body}")
         issues += res.get("issues", [])
         if res.get("isLast", True) or not res.get("nextPageToken"):
             break
@@ -99,6 +112,28 @@ def jira_search(jql, fields=FIELDS, max_total=500):
         if len(issues) >= max_total:
             break
     return issues
+
+
+# ---- Parallel queries ------------------------------------------------------
+# Jira answers one query in a second or two; most of a run used to be spent
+# waiting on queries one after another. Independent queries now run a few at a
+# time. PARALLEL stays small so Jira's rate limit is not hit; jira_search also
+# backs off if it is. Each call makes its own pool, so pools never nest.
+PARALLEL = 4
+
+def pmap(fn, items):
+    """fn over items, PARALLEL at a time, results in the same order as items."""
+    items = list(items)
+    if len(items) <= 1:
+        return [fn(x) for x in items]
+    with ThreadPoolExecutor(max_workers=min(PARALLEL, len(items))) as ex:
+        return list(ex.map(fn, items))
+
+
+def run_parallel(**jobs):
+    """Run named no-argument functions in parallel; returns {name: result}."""
+    names = list(jobs)
+    return dict(zip(names, pmap(lambda n: jobs[n](), names)))
 
 
 def clean(s):
@@ -319,10 +354,10 @@ CLOSED_DAYS = 90  # rolling window for closed bugs
 def _parent_map(keys, label):
     """{key: (parent_key, parent_summary)} for the keys given, batched by JQL."""
     out, keys = {}, sorted(set(k for k in keys if k))
-    for i in range(0, len(keys), 80):
-        chunk = keys[i:i + 80]
-        rows = jira_search("key in (" + ",".join(chunk) + ")",
-                           ["parent"], max_total=200)
+    chunks = [keys[i:i + 80] for i in range(0, len(keys), 80)]
+    results = pmap(lambda c: jira_search("key in (" + ",".join(c) + ")",
+                                         ["parent"], max_total=200), chunks)
+    for rows in results:
         for r in rows:
             p = (r.get("fields") or {}).get("parent") or {}
             if p.get("key"):
@@ -357,19 +392,25 @@ def _initiative_scope(feature_keys):
     rejects it, fall back to the Features alone rather than failing the refresh:
     the bugs linked straight to a Feature still get tagged."""
     scope = set(feature_keys)
-    for k in feature_keys:
+    def children(k):
         try:
-            rows = jira_search(f'issue in portfolioChildIssuesOf("{k}")', ["issuetype"], max_total=5000)
+            return [r["key"] for r in jira_search(f'issue in portfolioChildIssuesOf("{k}")',
+                                                  ["issuetype"], max_total=5000)]
         except SystemExit as e:
             print(f"  WARNING initiative scope: could not read children of {k} ({e}); using {k} only")
-            continue
-        scope.update(r["key"] for r in rows)
+            return []
+    for keys in pmap(children, feature_keys):
+        scope.update(keys)
     return scope
 
 
-def attach_initiative_tags(*bug_lists):
+def initiative_scopes():
+    return {name: _initiative_scope(keys) for name, keys in INITIATIVES.items()}
+
+
+def attach_initiative_tags(*bug_lists, scopes=None):
     """Tag each bug with the initiatives (INITIATIVES) it is related to, in b["inits"]."""
-    scopes = {name: _initiative_scope(keys) for name, keys in INITIATIVES.items()}
+    scopes = scopes if scopes is not None else initiative_scopes()
     for lst in bug_lists:
         for b in lst:
             near = {b["key"], b.get("parentKey") or ""} | set(b.get("linkKeys") or [])
@@ -542,10 +583,17 @@ def _weekly(issues, field):
 def measure_window(pred, w):
     """One team's row for one window."""
     flds = ["priority", "created", "resolutiondate"]
-    reported = jira_search(f'issuetype = Bug AND {pred} AND {_window_clause("created", w)}',
-                           flds, max_total=5000)
-    resolved = jira_search(f'issuetype = Bug AND {pred} AND {_window_clause("resolved", w)}',
-                           flds, max_total=5000)
+    q = run_parallel(
+        reported=lambda: jira_search(f'issuetype = Bug AND {pred} AND {_window_clause("created", w)}',
+                                     flds, max_total=5000),
+        resolved=lambda: jira_search(f'issuetype = Bug AND {pred} AND {_window_clause("resolved", w)}',
+                                     flds, max_total=5000),
+        work=lambda: jira_search(f'issuetype IN ({WORK_TYPES}) AND {pred} AND {_window_clause("resolved", w)}',
+                                 ["priority"], max_total=5000),
+        feats=lambda: jira_search(f'issuetype = Feature AND {pred} AND fixVersion = "{w["id"]}" '
+                                  f'AND status != "Will Not Implement"',
+                                  ["priority", CLOUD_FIELDS["tshirt"]], max_total=5000))
+    reported, resolved = q["reported"], q["resolved"]
 
     buckets = {}
     for i in resolved:
@@ -563,8 +611,7 @@ def measure_window(pred, w):
     # Denominator for "bugs against how much we shipped". Counted, not weighted:
     # story points are filled on roughly 6% of this project's stories, so any
     # points-based figure would be mostly guesswork dressed up as a number.
-    work = jira_search(f'issuetype IN ({WORK_TYPES}) AND {pred} AND {_window_clause("resolved", w)}',
-                       ["priority"], max_total=5000)
+    work = q["work"]
 
     # How big the release was, in features. Without this a raw bug count cannot be
     # compared across releases: a window that ships twice the features should draw
@@ -574,9 +621,7 @@ def measure_window(pred, w):
     # scope, so counting it deflates bugs-per-feature, and if it carries a size it
     # also inflates the release's average volume with work nobody ever built.
     # R9.7 carried WT-844 "Plan Design" at Huge (13 of its 134 points) this way.
-    feats = jira_search(f'issuetype = Feature AND {pred} AND fixVersion = "{w["id"]}" '
-                        f'AND status != "Will Not Implement"',
-                        ["priority", CLOUD_FIELDS["tshirt"]], max_total=5000)
+    feats = q["feats"]
 
     # Count alone says a release shipped 25 features; it does not say whether they were
     # 25 Smalls or 25 Huges. The mix is stored raw so the page can show it, and the
@@ -732,7 +777,13 @@ def main():
     today = dt.date.today()
     print(f"Refreshing data → {path} — snapshot {today.isoformat()}")
 
-    feats = pull_features()
+    t0 = time.time()
+    # The pulls below do not depend on each other, so they run together.
+    got = run_parallel(feats=pull_features, bugs=pull_bugs,
+                       closed=lambda: pull_closed_bugs(CLOSED_DAYS),
+                       nopod=pull_nopod, scopes=initiative_scopes)
+    print(f"  Jira pulls done in {time.time() - t0:.1f}s")
+    feats = got["feats"]
     features_all = build_features_all(feats)
     by_pod = {}
     for r in features_all:
@@ -745,13 +796,13 @@ def main():
           for r in features_all if r.get("pod") == "LL"]
     print(f"  LL features: {len(ll)}")
     all_set = build_all(features_all)
-    bugs = pull_bugs()
+    bugs = got["bugs"]
     print(f"  bugs (active): {len(bugs)}")
-    bugs_closed = pull_closed_bugs(CLOSED_DAYS)
+    bugs_closed = got["closed"]
     print(f"  bugs (closed, last {CLOSED_DAYS}d): {len(bugs_closed)}")
     attach_initiatives(bugs, bugs_closed)
-    attach_initiative_tags(bugs, bugs_closed)
-    nopod = pull_nopod()
+    attach_initiative_tags(bugs, bugs_closed, scopes=got["scopes"])
+    nopod = got["nopod"]
     print(f"  no-pod bugs: {len(nopod)}")
     weeks = build_weeks(today)
 
