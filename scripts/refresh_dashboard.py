@@ -43,6 +43,16 @@ FIELDS = ["summary", "status", "fixVersions", "assignee", "reporter",
 
 THEMES = ["LL-MVP", "LL-Fast Follows", "ACH", "ACH-Fast Follows"]
 
+# Initiatives under bug triage. Name -> the Features (WT keys) that make it up.
+# A bug belongs to an initiative when it is related to one of these Features in
+# any way: linked to the Feature, a child/descendant of it (Feature > Epic >
+# Story/Bug), or linked to any Epic/Story/Sub-task under it. The descendants are
+# re-read from Jira on every run, so a bug QA links to a new story is picked up
+# by itself. To add an initiative, add a line here; nothing else changes.
+INITIATIVES = {
+    "Subscription": ["WT-981", "WT-1277", "WT-1314"],
+}
+
 # Camille: P3/P4 bugs should hang under this epic ("LL - Low Prior Bugs").
 # We flag bugs NOT linked to it so they can be actioned.
 LOWPRIO_EPIC = "PLANS-20751"
@@ -167,6 +177,7 @@ def parse_issue(i, theme=None):
         "due": (f.get("duedate") or ""),              # standard Jira Due date (YYYY-MM-DD)
         "labels": f.get("labels") or [],
         "linked_lowprio": linked_lowprio,
+        "link_keys": sorted(link_keys),
         "lp_sprint": lp_sprint,
         # Parent the bug hangs from. Jira returns key + fields.summary for `parent`;
         # Epic Link (customfield_10014) is only a key, so the name can come back empty.
@@ -259,6 +270,7 @@ def pull_bugs():
                     "theme": r.get("theme") or "", "triage": r.get("triage") or "",
                     "parentKey": r.get("parent_key") or "",
                     "parentName": r.get("parent_name") or "",
+                    "linkKeys": r.get("link_keys") or [],
                     "lpEpic": bool(r.get("linked_lowprio")),
                     "lpSprint": bool(r.get("lp_sprint")),
                     "linkedLP": bool(r.get("linked_lowprio") and r.get("lp_sprint"))})
@@ -283,6 +295,7 @@ def pull_closed_bugs(days=90):
                     "theme": r.get("theme") or "", "triage": r.get("triage") or "",
                     "parentKey": r.get("parent_key") or "",
                     "parentName": r.get("parent_name") or "",
+                    "linkKeys": r.get("link_keys") or [],
                     "lpEpic": bool(r.get("linked_lowprio")),
                     "lpSprint": bool(r.get("lp_sprint")),
                     "linkedLP": bool(r.get("linked_lowprio") and r.get("lp_sprint"))})
@@ -336,6 +349,35 @@ def attach_initiatives(*bug_lists):
     total = hit + miss
     print(f"  initiative walk: {hit} of {total} bugs reach an Initiative "
           f"({(100 * hit / total) if total else 0:.0f}%), {miss} left blank")
+
+
+def _initiative_scope(feature_keys):
+    """The Features plus every issue under them (Epics, Stories, Sub-tasks, Bugs).
+    portfolioChildIssuesOf walks the whole hierarchy below a Feature. If Jira
+    rejects it, fall back to the Features alone rather than failing the refresh:
+    the bugs linked straight to a Feature still get tagged."""
+    scope = set(feature_keys)
+    for k in feature_keys:
+        try:
+            rows = jira_search(f'issue in portfolioChildIssuesOf("{k}")', ["issuetype"], max_total=5000)
+        except SystemExit as e:
+            print(f"  WARNING initiative scope: could not read children of {k} ({e}); using {k} only")
+            continue
+        scope.update(r["key"] for r in rows)
+    return scope
+
+
+def attach_initiative_tags(*bug_lists):
+    """Tag each bug with the initiatives (INITIATIVES) it is related to, in b["inits"]."""
+    scopes = {name: _initiative_scope(keys) for name, keys in INITIATIVES.items()}
+    for lst in bug_lists:
+        for b in lst:
+            near = {b["key"], b.get("parentKey") or ""} | set(b.get("linkKeys") or [])
+            b["inits"] = [name for name, sc in scopes.items() if near & sc]
+            b.pop("linkKeys", None)   # only needed for the match; keep data.json lean
+    for name, sc in scopes.items():
+        n = sum(1 for lst in bug_lists for b in lst if name in b["inits"])
+        print(f"  initiative {name}: {len(sc)} issues in scope, {n} bugs tagged")
 
 
 def pull_nopod():
@@ -708,6 +750,7 @@ def main():
     bugs_closed = pull_closed_bugs(CLOSED_DAYS)
     print(f"  bugs (closed, last {CLOSED_DAYS}d): {len(bugs_closed)}")
     attach_initiatives(bugs, bugs_closed)
+    attach_initiative_tags(bugs, bugs_closed)
     nopod = pull_nopod()
     print(f"  no-pod bugs: {len(nopod)}")
     weeks = build_weeks(today)
