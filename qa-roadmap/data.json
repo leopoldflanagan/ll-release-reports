@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:26:46+00:00",
+ "generated_at": "2026-12-14T15:39:25+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2127,7 +2127,9 @@
    "created": "2026-12-10T17:17:51.433-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "CCB_candidate"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25442",
@@ -2318,7 +2320,7 @@
    "status": "Backlog",
    "cat": "To Do",
    "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
+   "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "David Jones",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
@@ -2460,7 +2462,7 @@
    "status": "Backlog",
    "cat": "To Do",
    "fv": null,
-   "sprint": null,
+   "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
@@ -2546,8 +2548,8 @@
    "pod": "PLANS",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Unassigned",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
@@ -4281,6 +4283,7 @@
    "resolved": "",
    "due": "",
    "labels": [
+    "CCB_candidate",
     "PDS",
     "product_prioritized"
    ],
