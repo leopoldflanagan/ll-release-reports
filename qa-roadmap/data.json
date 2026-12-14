@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:42:22+00:00",
+ "generated_at": "2026-12-14T14:51:52+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2454,7 +2454,7 @@
   {
    "key": "PLANS-26088",
    "name": "Member Portal - Subscription plans not visible When using the Add Plan functionality",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "Backlog",
    "cat": "To Do",
    "fv": null,
@@ -2465,16 +2465,18 @@
    "created": "2026-12-11T06:45:49.571-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-26085",
@@ -2500,9 +2502,9 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -2528,13 +2530,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)"
+   "initKey": "",
+   "init": ""
   },
   {
    "key": "PLANS-26071",
