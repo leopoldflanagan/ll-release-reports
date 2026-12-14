@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:49:24+00:00",
+ "generated_at": "2026-12-14T22:10:34+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -22993,7 +22993,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26120",
+   "name": "Ad-hoc plan purchase | Does not allowed Two plan purchase on the same purchase but has add plan enabled",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 14–20",
