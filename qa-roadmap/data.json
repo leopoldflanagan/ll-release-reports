@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T16:27:43+00:00",
+ "generated_at": "2026-12-14T16:39:04+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2085,6 +2085,36 @@
    "init": ""
   },
   {
+   "key": "PLANS-26071",
+   "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan -Paid Through Date till next month, show Cancelled immediately in PMP and CSP, showing no plan for that member",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T18:45:09.134-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
    "key": "PLANS-26070",
    "name": "Claims silently left in \"received\" with no adjudication, no 835, and no alert",
    "pod": "PLANS",
@@ -2158,35 +2188,6 @@
    "due": "",
    "labels": [
     "CCB_candidate"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
-   "key": "PLANS-26067",
-   "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Claro Briones",
-   "prio": "2: Important",
-   "created": "2026-12-10T17:10:36.563-0600",
-   "resolved": "",
-   "due": "2026-12-14",
-   "labels": [
-    "performance",
-    "rca",
-    "release-9.10"
    ],
    "theme": "",
    "triage": "",
@@ -4149,36 +4150,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-26071",
-   "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan -Paid Through Date till next month, show Cancelled immediately in PMP and CSP, showing no plan for that member",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-10T18:45:09.134-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-26065",
    "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
    "pod": "PLANS",
@@ -5443,23 +5414,23 @@
    "init": ""
   },
   {
-   "key": "PLANS-25999",
-   "name": "PMP - Displays Offices from Unrelated Organization in Office Assignment [Closed Org/Practice Network]",
+   "key": "PLANS-26067",
+   "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
    "pod": "PLANS",
    "status": "PR Created",
    "cat": "In Progress",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
+   "reporter": "Claro Briones",
    "prio": "2: Important",
-   "created": "2026-12-08T09:08:56.442-0600",
+   "created": "2026-12-10T17:10:36.563-0600",
    "resolved": "",
    "due": "2026-12-14",
    "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized"
+    "performance",
+    "rca",
+    "release-9.10"
    ],
    "theme": "",
    "triage": "",
@@ -5876,6 +5847,35 @@
    "due": "",
    "labels": [
     "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
+  {
+   "key": "PLANS-25999",
+   "name": "PMP - Displays Offices from Unrelated Organization in Office Assignment [Closed Org/Practice Network]",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-08T09:08:56.442-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
     "product_prioritized"
    ],
    "theme": "",
