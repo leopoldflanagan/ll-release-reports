@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:10:30+00:00",
+ "generated_at": "2026-12-14T17:22:13+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -4204,33 +4204,6 @@
    "init": ""
   },
   {
-   "key": "PLANS-26062",
-   "name": "Update the members that are ACH that expired 11/30",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Chris Rubio",
-   "reporter": "Camille Knight",
-   "prio": "1: Urgent",
-   "created": "2026-12-10T13:24:56.478-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": ""
-  },
-  {
    "key": "PLANS-26054",
    "name": "Subscription-PMP-ADD Member button is not showing in PMP having subscription type-Monthly",
    "pod": "PLANS",
@@ -5445,7 +5418,7 @@
    "key": "PLANS-26067",
    "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
    "pod": "PLANS",
-   "status": "PR Created",
+   "status": "PR Merged",
    "cat": "In Progress",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
@@ -5454,7 +5427,7 @@
    "prio": "2: Important",
    "created": "2026-12-10T17:10:36.563-0600",
    "resolved": "",
-   "due": "2026-12-14",
+   "due": "",
    "labels": [
     "performance",
     "rca",
@@ -6457,6 +6430,33 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26062",
+   "name": "Update the members that are ACH that expired 11/30",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": null,
+   "sprint": null,
+   "who": "Chris Rubio",
+   "reporter": "Camille Knight",
+   "prio": "1: Urgent",
+   "created": "2026-12-10T13:24:56.478-0600",
+   "resolved": "2026-12-14T11:18:33.140-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": ""
+  },
   {
    "key": "PLANS-26001",
    "name": "PLANS-26001: Member Portal: maintenance page is never shown when Identity reports the portal as down",
