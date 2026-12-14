@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:23:56+00:00",
+ "generated_at": "2026-12-14T17:36:33+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2057,6 +2057,37 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26100",
+   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:04:34.533-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26082",
    "name": "PMP - Add plan button not visible in Manage Patient for Monthly plans",
    "pod": "PLANS",
@@ -4073,37 +4104,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26100",
-   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-11T12:04:34.533-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26099",
