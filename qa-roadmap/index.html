@@ -61,7 +61,6 @@
   .hdrow.scrolled{align-items:center;padding:8px 0;box-shadow:0 0 0 100vmax var(--bg),0 1px 0 100vmax var(--line)}
   .hdrow.scrolled .eyebrow{display:none}
   .hdrow.scrolled h1{font-size:16px;margin:0}
-  .hdrow h1{transition:font-size .15s}
   .freshsub{font-size:11px;font-weight:500;opacity:.75;margin-left:2px}
   .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:700}
   h1{font-size:26px;color:var(--navy);margin:4px 0 6px;font-weight:800;letter-spacing:-.01em}
@@ -657,7 +656,7 @@
         <h1>QA Roadmap — Features Inbound to Testing</h1>
       </div>
       <div class="hdactions"><button class="themebtn" id="themebtn" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
-        <div class="statusgrp"><span class="freshpill" id="freshpill" title="Data auto-refreshes from Jira every 15 minutes on weekdays"></span><button class="refreshbtn" id="refreshbtn" type="button" title="Pull fresh data from Jira now (about 30 seconds)"><span class="rico">&#x21bb;</span><span class="rtxt">Refresh</span></button></div>
+        <div class="statusgrp"><span class="freshpill" id="freshpill" title="Data auto-refreshes from Jira every 15 minutes on weekdays"></span><button class="refreshbtn" id="refreshbtn" type="button" title="Pull fresh data from Jira now (about 15-20 seconds)"><span class="rico">&#x21bb;</span><span class="rtxt">Refresh</span></button></div>
       </div>
     </div>
     <div id="relwarn" style="display:none"></div>
@@ -3692,40 +3691,54 @@ document.addEventListener("visibilitychange", function(){ if(!document.hidden) a
     var stage="Starting";
     tick=setInterval(function(){ show("busy",stage+"… <span class='freshsub'>"+elapsed()+"</span>","Pulling fresh data from Jira"); },1000);
     show("busy","Starting… <span class='freshsub'>0s</span>","Pulling fresh data from Jira");
-    // remember which runs already exist, so the run we follow is the one we started
-    getRuns().then(function(r){ before={}; r.forEach(function(x){ before[x.id]=1; }); }, function(){ viaSite=true; })
+    // Before starting, note the newest data.json commit and the runs that exist.
+    // The bot's own commit is the earliest sign the data is ready (GitHub marks
+    // the run done ~3s later), so that is what we watch; the run is checked only
+    // to catch a failure.
+    var COMMITS=API+"/commits?path=qa-roadmap/data.json&per_page=1";
+    var sha0=null, polls=0;
+    function lastCommit(){ return fetch(COMMITS+"&_="+Date.now()).then(function(r){ if(!r.ok) throw r.status; return r.json(); }).then(function(j){ return j[0]||null; }); }
+    Promise.all([getRuns(), lastCommit()])
+      .then(function(a){ before={}; a[0].forEach(function(x){ before[x.id]=1; }); sha0=a[1]?a[1].sha:""; }, function(){ viaSite=true; })
       .then(function(){ return fetch(WORKER,{method:"POST"}); })
       .then(function(r){ return r.json().catch(function(){ return {ok:false,status:r.status}; }); })
       .then(function(j){
         if(j.ok || j.reason==="cooldown"){
           // cooldown: someone started a run in the last 2 minutes - follow that one
           if(j.reason==="cooldown") before=null;
-          stage="Pulling from Jira"; later(viaSite?pollSite:pollRun,4000); return;
+          stage="Pulling from Jira"; later(viaSite?pollSite:watch,2000); return;
         }
         var why = j.status===401 ? "The refresh token expired and needs renewing" : j.status===403 ? "The refresh token is missing a permission" : "Could not start the refresh"+(j.status?" (error "+j.status+")":"");
         fail("Refresh failed",why);
       })
       .catch(function(){ fail("Refresh failed","Could not reach the refresh service"); });
     function tooLong(){ return Date.now()-t0>6*60000; }
-    function pollRun(){
+    function watch(){
       if(tooLong()){ done(); show("stale","No new data yet","Nothing came back in 6 minutes. That is not a failure - the regular refresh still runs every 15 minutes."); later(restore,120000); return; }
-      getRuns().then(function(runs){
-        var run = target ? runs.filter(function(x){ return x.id===target; })[0]
-                : before ? runs.filter(function(x){ return !before[x.id]; }).pop()
-                : runs.filter(function(x){ return Date.parse(x.created_at)>=t0-150000; }).pop();
-        if(!run){ later(pollRun,3000); return; }
-        target=run.id;
-        if(run.status!=="completed"){ later(pollRun,3000); return; }
-        if(run.conclusion!=="success"){ fail("Refresh failed","The refresh ran and failed. Open its log in GitHub.",run.html_url); return; }
-        stage="Loading new data"; loadFromRepo(0);
-      }).catch(function(){ viaSite=true; pollSite(); });   // API limit reached: fall back to the published site
+      polls++;
+      var checkRun = polls%3===0;          // every ~6s, look for a failed run
+      Promise.all([lastCommit(), checkRun?getRuns():Promise.resolve(null)])
+        .then(function(a){
+          var c=a[0];
+          if(c && c.sha!==sha0){ stage="Loading new data"; loadFromRepo(c.sha,0); return; }
+          var runs=a[1];
+          if(runs){
+            var run = target ? runs.filter(function(x){ return x.id===target; })[0]
+                    : before ? runs.filter(function(x){ return !before[x.id]; }).pop()
+                    : runs.filter(function(x){ return Date.parse(x.created_at)>=t0-150000; }).pop();
+            if(run){ target=run.id;
+              if(run.status==="completed" && run.conclusion!=="success"){ fail("Refresh failed","The refresh ran and failed. Open its log in GitHub.",run.html_url); return; } }
+          }
+          later(watch,2000);
+        })
+        .catch(function(){ viaSite=true; pollSite(); });   // API limit reached: fall back to the published site
     }
-    function loadFromRepo(n){
-      fetch(API+"/contents/qa-roadmap/data.json?ref=main&_="+Date.now(),RAW)
+    function loadFromRepo(ref,n){
+      fetch(API+"/contents/qa-roadmap/data.json?ref="+ref+"&_="+Date.now(),RAW)
         .then(function(r){ if(!r.ok) throw r.status; return r.json(); })
         .then(function(d){
-          if(d && d.generated_at && d.generated_at!==_lastGen){ finish(d, API+"/contents/qa-roadmap/history.json?ref=main&_="+Date.now()); return; }
-          if(n<5) later(function(){ loadFromRepo(n+1); },2000); else pollSite();
+          if(d && d.generated_at && d.generated_at!==_lastGen){ finish(d, API+"/contents/qa-roadmap/history.json?ref="+ref+"&_="+Date.now()); return; }
+          if(n<3) later(function(){ loadFromRepo(ref,n+1); },1500); else pollSite();
         })
         .catch(function(){ pollSite(); });
     }
@@ -3747,7 +3760,24 @@ document.addEventListener("visibilitychange", function(){ if(!document.hidden) a
   var hd=document.querySelector(".hdrow"); if(!hd) return;
   var root=document.documentElement, on=false;
   function sync(){ root.style.setProperty("--hdh", hd.offsetHeight+"px"); }
-  function onScroll(){ var s=window.scrollY>60; if(s!==on){ on=s; hd.classList.toggle("scrolled",s); sync(); } }
+  // Slimming the bar must not move the page: if it did, the page would jump up,
+  // land back near the top and the bar would grow again (it flickered). So the
+  // height it gives up is handed back as margin, and on/off use different
+  // thresholds so a scroll position right at the edge cannot toggle it.
+  function onScroll(){
+    var y=window.scrollY, want = on ? y>8 : y>90;
+    if(want===on) return;
+    on=want;
+    if(on){
+      var nx=hd.nextElementSibling, y0=nx?nx.offsetTop:0, full=hd.offsetHeight;
+      hd.classList.add("scrolled");
+      var m=full-hd.offsetHeight; hd.style.marginBottom=m+"px";
+      // margins can collapse with the next block, so correct by what actually moved
+      if(nx){ var d=y0-nx.offsetTop; if(d) hd.style.marginBottom=(m+d)+"px"; }
+    }
+    else { hd.classList.remove("scrolled"); hd.style.marginBottom=""; }
+    sync();
+  }
   window.addEventListener("scroll",onScroll,{passive:true});
   window.addEventListener("resize",sync);
   onScroll(); sync();
