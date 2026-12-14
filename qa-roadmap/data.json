@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:36:09+00:00",
+ "generated_at": "2026-12-14T19:49:33+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -5808,36 +5808,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26094",
-   "name": "Smile Health - Subscription Plans (monthly/Quaterly) Display Incorrect \"Annual Plan\" Label on Plan Selection Card",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T07:59:03.189-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26055",
    "name": "PMP - Purchase Monthly Plan - Page UI Breaks and Becomes Unscrollable After Selecting Payment Date",
    "pod": "LL",
@@ -6609,6 +6579,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26094",
+   "name": "Smile Health - Subscription Plans (monthly/Quaterly) Display Incorrect \"Annual Plan\" Label on Plan Selection Card",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T07:59:03.189-0600",
+   "resolved": "2026-12-14T13:45:02.738-0600",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26062",
    "name": "Update the members that are ACH that expired 11/30",
@@ -23019,35 +23019,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container",
-   "inits": []
-  },
-  {
-   "key": "PLANS-21916",
-   "name": "ACH & CC Refunds & ACH Purchases Not Visible in Member > Transactions in Member Portal",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": null,
-   "who": "Valentyna Tenus",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-08-27T10:08:03.779-0500",
-   "resolved": "2026-09-15T14:41:00.103-0500",
-   "due": "2026-09-16",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "ACH",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   }
  ],
