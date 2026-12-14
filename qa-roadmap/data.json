@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:11:22+00:00",
+ "generated_at": "2026-12-14T20:23:14+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2146,6 +2146,35 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26025",
+   "name": "PDS offices are not able to add the email or phone number to purchase a plan for a patient that has an existing profile in Wellfit",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": null,
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Vera King",
+   "prio": "3: Standard",
+   "created": "2026-12-09T12:35:43.370-0600",
+   "resolved": "",
+   "due": "2026-12-18",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -4320,35 +4349,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26025",
-   "name": "PDS offices are not able to add the email or phone number to purchase a plan for a patient that has an existing profile in Wellfit",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Vera King",
-   "prio": "3: Standard",
-   "created": "2026-12-09T12:35:43.370-0600",
-   "resolved": "",
-   "due": "2026-12-18",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26013",
    "name": "Subscription/CSP/Values already saved are not displayed on switching between Billing Mode",
    "pod": "LL",
@@ -5994,8 +5994,8 @@
    "key": "PLANS-25995",
    "name": "PMP - Closed Practice Network Does Not Restrict Office Selection in Assign Patient ID and Office Modal",
    "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
+   "status": "Ready Prod",
+   "cat": "To Do",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Petro Yarish",
