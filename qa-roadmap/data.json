@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:53:55+00:00",
+ "generated_at": "2026-12-14T18:13:17+00:00",
  "today": "2026-12-14",
  "features": [
   {
@@ -2146,35 +2146,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26078",
-   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T05:17:46.172-0600",
-   "resolved": "",
-   "due": "2026-12-14",
-   "labels": [
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   },
   {
@@ -5510,6 +5481,35 @@
    "triage": "",
    "parentKey": "PLANS-25843",
    "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26078",
+   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T05:17:46.172-0600",
+   "resolved": "",
+   "due": "2026-12-14",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
