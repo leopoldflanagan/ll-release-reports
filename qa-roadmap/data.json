@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:23:52+00:00",
+ "generated_at": "2026-12-15T20:37:57+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2312,11 +2312,14 @@
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-15T11:23:22.503-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-24173",
