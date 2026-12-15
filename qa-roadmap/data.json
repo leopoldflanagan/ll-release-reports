@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:38:21+00:00",
+ "generated_at": "2026-12-15T15:49:17+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -169,17 +169,6 @@
    "who": "Nithusha Byrapaka",
    "tshirt": null,
    "pod": "PLAT",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-721",
-   "name": "LL - Expired Plans Winback Journey",
-   "status": "In Testing",
-   "ted": "2026-12-21",
-   "fv": "R10.01",
-   "who": "Karey Crump",
-   "tshirt": "Small",
-   "pod": "DYN",
    "theme": "LL-Fast Follows"
   },
   {
@@ -1150,17 +1139,6 @@
    "fv": null,
    "ted": null,
    "who": "Nithusha Byrapaka",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-721",
-   "name": "LL - Expired Plans Winback Journey",
-   "pod": "DYN",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R10.01",
-   "ted": "2026-12-21",
-   "who": "Karey Crump",
    "theme": "LL-Fast Follows"
   },
   {
@@ -2183,7 +2161,7 @@
    "pod": "PLANS",
    "status": "In Development",
    "cat": "In Progress",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Nazarii Polinyk",
    "reporter": "Chris Rubio",
@@ -4203,7 +4181,7 @@
    "cat": "To Do",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
+   "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-11T12:37:46.263-0600",
@@ -4292,7 +4270,7 @@
    "cat": "To Do",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
+   "who": "Unassigned",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
    "created": "2026-12-10T15:40:51.388-0600",
@@ -5421,69 +5399,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26100",
-   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-11T12:04:34.533-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26099",
-   "name": "PMP - Member Status Still Shows 'Cancelled' in Search Patient After Subscription Cancellation and Renew again.",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T11:01:58.758-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26098",
    "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
    "pod": "LL",
@@ -5601,6 +5516,69 @@
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
+  },
+  {
+   "key": "PLANS-26100",
+   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:04:34.533-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26099",
+   "name": "PMP - Member Status Still Shows 'Cancelled' in Search Patient After Subscription Cancellation and Renew again.",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T11:01:58.758-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26078",
