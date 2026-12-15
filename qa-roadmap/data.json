@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:49:17+00:00",
+ "generated_at": "2026-12-15T16:12:55+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2288,7 +2288,7 @@
    "prio": "3: Standard",
    "created": "2026-07-29T12:11:02.632-0500",
    "resolved": "",
-   "due": "2026-12-14",
+   "due": "2026-12-16",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -5399,36 +5399,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26098",
-   "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Mykyta Moroz",
-   "prio": "3: Standard",
-   "created": "2026-12-11T08:52:43.113-0600",
-   "resolved": "",
-   "due": "2026-12-17",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26027",
    "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
    "pod": "LL",
@@ -5572,6 +5542,36 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26098",
+   "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Mykyta Moroz",
+   "prio": "3: Standard",
+   "created": "2026-12-11T08:52:43.113-0600",
+   "resolved": "",
+   "due": "2026-12-17",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
