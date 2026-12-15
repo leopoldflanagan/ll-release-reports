@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:36:29+00:00",
+ "generated_at": "2026-12-15T17:49:07+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2334,6 +2334,32 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26142",
+   "name": "Smile Health - \"Click Here for Benefit Details\" Link Is Not Clickable for All Plan Types When Subscription Plans Are Configured",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-15T11:23:22.503-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -23038,15 +23064,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26142",
-   "name": "Smile health - 'Click here for benefit details' link not clickable for all plans types when there are subscription plans configured for office",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 14–20",
