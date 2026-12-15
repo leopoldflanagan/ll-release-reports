@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:49:36+00:00",
+ "generated_at": "2026-12-15T14:12:15+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2127,7 +2127,7 @@
    "prio": "2: Important",
    "created": "2026-12-11T06:12:38.660-0600",
    "resolved": "",
-   "due": "2026-12-15",
+   "due": "2026-12-16",
    "labels": [
     "group5-migration",
     "product_prioritized",
@@ -2142,6 +2142,34 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26027",
+   "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-09T14:20:15.481-0600",
+   "resolved": "",
+   "due": "2026-12-16",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -4351,34 +4379,6 @@
    "reporter": "Luis Moreno Soberón",
    "prio": "3: Standard",
    "created": "2026-12-09T14:42:02.720-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26027",
-   "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Rostyslav Masniuk",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-09T14:20:15.481-0600",
    "resolved": "",
    "due": "",
    "labels": [
