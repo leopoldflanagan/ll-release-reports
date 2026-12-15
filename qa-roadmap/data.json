@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:36:30+00:00",
+ "generated_at": "2026-12-15T21:49:28+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -5863,36 +5863,6 @@
    ]
   },
   {
-   "key": "PLANS-26067",
-   "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Claro Briones",
-   "prio": "2: Important",
-   "created": "2026-12-10T17:10:36.563-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "performance",
-    "rca",
-    "release-9.10"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26065",
    "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
    "pod": "PLANS",
@@ -6506,6 +6476,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26067",
+   "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Claro Briones",
+   "prio": "2: Important",
+   "created": "2026-12-10T17:10:36.563-0600",
+   "resolved": "2026-12-15T15:39:19.221-0600",
+   "due": "",
+   "labels": [
+    "performance",
+    "rca",
+    "release-9.10"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26121",
    "name": "Nightly Batch \\ Monthly Subscription Plan throws Unknown error",
@@ -23040,8 +23040,15 @@
  "closed_days": 90,
  "nopod": [
   {
-   "key": "PLANS-26157",
+   "key": "PLANS-26159",
    "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
+  {
+   "key": "PLANS-26157",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
