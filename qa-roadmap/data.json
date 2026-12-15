@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:10:40+00:00",
+ "generated_at": "2026-12-15T21:22:30+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -4140,37 +4140,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26121",
-   "name": "Nightly Batch \\ Monthly Subscription Plan throws Unknown error",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-12-15T00:26:50.413-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26120",
    "name": "Ad-hoc plan purchase | Does not allowed Two plan purchase on the same purchase but has add plan enabled",
    "pod": "LL",
@@ -6537,6 +6506,37 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26121",
+   "name": "Nightly Batch \\ Monthly Subscription Plan throws Unknown error",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "2: Important",
+   "created": "2026-12-15T00:26:50.413-0600",
+   "resolved": "2026-12-15T15:22:21.391-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-25008",
    "name": "PT is Unable to Log into Member Portal",
@@ -23038,7 +23038,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26157",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 14–20",
