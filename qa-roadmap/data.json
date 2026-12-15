@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:49:28+00:00",
+ "generated_at": "2026-12-15T22:10:38+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -5392,35 +5392,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26025",
-   "name": "PDS offices are not able to add the email or phone number to purchase a plan for a patient that has an existing profile in Wellfit",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Vera King",
-   "prio": "3: Standard",
-   "created": "2026-12-09T12:35:43.370-0600",
-   "resolved": "",
-   "due": "2026-12-18",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-25983",
    "name": "PMP - Practice Closed - User Can Access Same-Org Different-Practice Member via Direct URL",
    "pod": "PLANS",
@@ -5514,35 +5485,6 @@
    ]
   },
   {
-   "key": "PLANS-26078",
-   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T05:17:46.172-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26027",
    "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
    "pod": "LL",
@@ -5557,6 +5499,35 @@
    "resolved": "",
    "due": "2026-12-16",
    "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26025",
+   "name": "PDS offices are not able to add the email or phone number to purchase a plan for a patient that has an existing profile in Wellfit",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Vera King",
+   "prio": "3: Standard",
+   "created": "2026-12-09T12:35:43.370-0600",
+   "resolved": "",
+   "due": "2026-12-18",
+   "labels": [
+    "PDS",
     "product_prioritized"
    ],
    "theme": "",
@@ -5863,6 +5834,35 @@
    ]
   },
   {
+   "key": "PLANS-26078",
+   "name": "Member Portal - Monthly Plans - Add Member Fails for Ad Hoc Plans with Cost Loading Error / no validation",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T05:17:46.172-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26065",
    "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
    "pod": "PLANS",
@@ -5893,34 +5893,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-26022",
-   "name": "PMP - Transactions - Payment Method Incorrectly Displayed as \"Purchase\" for Smile Health Purchases",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-09T12:09:28.401-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-26019",
@@ -6476,6 +6448,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26022",
+   "name": "PMP - Transactions - Payment Method Incorrectly Displayed as \"Purchase\" for Smile Health Purchases",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-09T12:09:28.401-0600",
+   "resolved": "2026-12-15T16:08:51.978-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26067",
    "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
