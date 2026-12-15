@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:10:38+00:00",
+ "generated_at": "2026-12-15T22:14:32+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -4381,38 +4381,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26013",
-   "name": "Subscription/CSP/Values already saved are not displayed on switching between Billing Mode",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-12-08T21:44:52.350-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-25959",
    "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
    "pod": "LL",
@@ -5923,6 +5891,38 @@
    "inits": []
   },
   {
+   "key": "PLANS-26013",
+   "name": "Subscription/CSP/Values already saved are not displayed on switching between Billing Mode",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "To Do",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-08T21:44:52.350-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26011",
    "name": "Plans w/Promo Code waiving Admin Fee - flagging as Renewal",
    "pod": "PLANS",
@@ -6448,6 +6448,38 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26013",
+   "name": "Subscription/CSP/Values already saved are not displayed on switching between Billing Mode",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-08T21:44:52.350-0600",
+   "resolved": "2026-12-15T16:14:25.834-0600",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-26022",
    "name": "PMP - Transactions - Payment Method Incorrectly Displayed as \"Purchase\" for Smile Health Purchases",
