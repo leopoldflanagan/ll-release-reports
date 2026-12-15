@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:29:41+00:00",
+ "generated_at": "2026-12-15T16:42:21+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2161,7 +2161,7 @@
    "pod": "PLANS",
    "status": "In Development",
    "cat": "In Progress",
-   "fv": "R10.02",
+   "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Nazarii Polinyk",
    "reporter": "Chris Rubio",
@@ -5872,39 +5872,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26071",
-   "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan -Paid Through Date till next month, show Cancelled immediately in PMP and CSP, showing no plan for that member",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-10T18:45:09.134-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "UNITAS",
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26067",
    "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
    "pod": "PLANS",
@@ -6575,6 +6542,39 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26071",
+   "name": "Subscription-PMP-Remove dependent member from Monthly subscription Plan -Paid Through Date till next month, show Cancelled immediately in PMP and CSP, showing no plan for that member",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T18:45:09.134-0600",
+   "resolved": "2026-12-15T10:39:28.431-0600",
+   "due": "",
+   "labels": [
+    "UNITAS",
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-24848",
    "name": "BLOCKER - Payment Term - Payment Term is not displayed in Plan Overview and Membership Card",
@@ -23009,7 +23009,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26136",
+   "name": "PMP -",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 14–20",
