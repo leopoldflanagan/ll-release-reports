@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:25:10+00:00",
+ "generated_at": "2026-12-15T15:38:21+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2057,17 +2057,17 @@
  ],
  "bugs": [
   {
-   "key": "PLANS-26102",
-   "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
-   "pod": "LL",
+   "key": "PLANS-26119",
+   "name": "Google Wallet Issues",
+   "pod": "PLANS",
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Michael Joe",
    "prio": "2: Important",
-   "created": "2026-12-11T12:32:41.917-0600",
+   "created": "2026-12-14T15:36:13.881-0600",
    "resolved": "",
    "due": "2026-12-16",
    "labels": [
@@ -2075,8 +2075,8 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
+   "parentKey": "",
+   "parentName": "",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -4167,34 +4167,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26119",
-   "name": "Google Wallet Issues",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Michael Joe",
-   "prio": "2: Important",
-   "created": "2026-12-14T15:36:13.881-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26116",
    "name": "Smile Health - User Must Select Subscription Type Twice During Plan Purchase, and Plan Card Is Not Centered",
    "pod": "LL",
@@ -5421,6 +5393,34 @@
    "inits": []
   },
   {
+   "key": "PLANS-26102",
+   "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:32:41.917-0600",
+   "resolved": "",
+   "due": "2026-12-16",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26100",
    "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
    "pod": "PLANS",
@@ -5635,7 +5635,7 @@
    "key": "PLANS-26070",
    "name": "Claims silently left in \"received\" with no adjudication, no 835, and no alert",
    "pod": "PLANS",
-   "status": "PR Merged",
+   "status": "In QA",
    "cat": "In Progress",
    "fv": "H9.10.2",
    "sprint": "Plans Pod 1-Sprint 28-26",
@@ -5665,7 +5665,7 @@
    "key": "PLANS-26069",
    "name": "One failed save poisons the request, a later healthy claim is paid but gets no 835",
    "pod": "PLANS",
-   "status": "PR Merged",
+   "status": "In QA",
    "cat": "In Progress",
    "fv": "H9.10.2",
    "sprint": "Plans Pod 1-Sprint 28-26",
@@ -5695,7 +5695,7 @@
    "key": "PLANS-26068",
    "name": "MRN move to a family member fails to save, claim rejected with 9500",
    "pod": "PLANS",
-   "status": "PR Merged",
+   "status": "In QA",
    "cat": "In Progress",
    "fv": "H9.10.2",
    "sprint": "Plans Pod 1-Sprint 28-26",
@@ -5707,36 +5707,6 @@
    "due": "",
    "labels": [
     "CCB_candidate"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26067",
-   "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
-   "pod": "PLANS",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Claro Briones",
-   "prio": "2: Important",
-   "created": "2026-12-10T17:10:36.563-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "performance",
-    "rca",
-    "release-9.10"
    ],
    "theme": "",
    "triage": "",
@@ -5955,6 +5925,36 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26067",
+   "name": "CSP: benefit plan transactions slow / timing out after 9.10 (pr_GetBenefitPlanPaymentsTransactions_csp plan regression)",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Claro Briones",
+   "prio": "2: Important",
+   "created": "2026-12-10T17:10:36.563-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "performance",
+    "rca",
+    "release-9.10"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-26022",
