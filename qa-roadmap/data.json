@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:12:15+00:00",
+ "generated_at": "2026-12-15T14:27:00+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -69,7 +69,7 @@
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "status": "In Development",
-   "ted": "2026-12-15",
+   "ted": "2026-12-16",
    "fv": "R10.01",
    "who": "Valentyna Tenus",
    "tshirt": "Large"
@@ -593,7 +593,7 @@
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "status": "In Development",
-   "ted": "2026-12-15",
+   "ted": "2026-12-16",
    "fv": "R10.01",
    "who": "Valentyna Tenus",
    "tshirt": "Large",
@@ -1577,7 +1577,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.01",
-   "ted": "2026-12-15",
+   "ted": "2026-12-16",
    "who": "Valentyna Tenus",
    "theme": ""
   },
@@ -2142,34 +2142,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26027",
-   "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-09T14:20:15.481-0600",
-   "resolved": "",
-   "due": "2026-12-16",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   },
   {
@@ -5454,7 +5426,7 @@
    "prio": "3: Standard",
    "created": "2026-12-11T08:52:43.113-0600",
    "resolved": "",
-   "due": "2026-12-15",
+   "due": "2026-12-17",
    "labels": [
     "subscription"
    ],
@@ -5470,39 +5442,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-26095",
-   "name": "Smile Health UI - Legal consent section - Link colours changed to green",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-11T08:06:32.521-0600",
-   "resolved": "",
-   "due": "2026-12-15",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-26070",
@@ -5593,6 +5532,34 @@
    "inits": []
   },
   {
+   "key": "PLANS-26027",
+   "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-09T14:20:15.481-0600",
+   "resolved": "",
+   "due": "2026-12-16",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26025",
    "name": "PDS offices are not able to add the email or phone number to purchase a plan for a patient that has an existing profile in Wellfit",
    "pod": "LL",
@@ -5651,6 +5618,39 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26095",
+   "name": "Smile Health UI - Legal consent section - Link colours changed to green",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-11T08:06:32.521-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
