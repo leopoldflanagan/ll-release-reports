@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:43:55+00:00",
+ "generated_at": "2026-12-15T12:55:24+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2056,6 +2056,34 @@
   }
  ],
  "bugs": [
+  {
+   "key": "PLANS-26102",
+   "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:32:41.917-0600",
+   "resolved": "",
+   "due": "2026-12-16",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26091",
    "name": "Plan Details PDF - Legal Text Always Displays 12-Month Period for Subscription Plans Instead of Actual Payment Term",
@@ -4129,34 +4157,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-26102",
-   "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T12:32:41.917-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-26088",
