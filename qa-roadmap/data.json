@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:55:24+00:00",
+ "generated_at": "2026-12-15T13:12:42+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -22965,6 +22965,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26129",
+   "name": "CSP - Incorrect Plan end date for subscription plans in CSP history",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26120",
    "name": "Ad-hoc plan purchase | Does not allowed Two plan purchase on the same purchase but has add plan enabled",
