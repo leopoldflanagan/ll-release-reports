@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:51:14+00:00",
+ "generated_at": "2026-12-15T17:09:19+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2156,6 +2156,38 @@
    "inits": []
   },
   {
+   "key": "PLANS-26065",
+   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T15:40:51.388-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-25828",
    "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
    "pod": "PLANS",
@@ -2302,6 +2334,35 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26136",
+   "name": "PMP - Renew Button Is Visible Even When an Active and Future Subscription Plan Already Exists, Resulting in an Error",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T10:34:30.068-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -4261,38 +4322,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26065",
-   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-10T15:40:51.388-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26054",
@@ -23009,15 +23038,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26136",
-   "name": "PMP - RENEW button visible when the subscription is already purchased again and have a current/future active plan / visible error when Renew",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 14–20",
