@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:14:27+00:00",
+ "generated_at": "2026-12-15T18:32:23+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2153,37 +2153,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
-   "key": "PLANS-25828",
-   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Nazarii Polinyk",
-   "reporter": "Chris Rubio",
-   "prio": "2: Important",
-   "created": "2026-12-02T23:13:08.997-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "SGDP",
-    "documents",
-    "plans-widget",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   },
   {
@@ -5480,6 +5449,37 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-25828",
+   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Nazarii Polinyk",
+   "reporter": "Chris Rubio",
+   "prio": "2: Important",
+   "created": "2026-12-02T23:13:08.997-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "SGDP",
+    "documents",
+    "plans-widget",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
