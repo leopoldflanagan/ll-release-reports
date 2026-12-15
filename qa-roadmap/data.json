@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:21:40+00:00",
+ "generated_at": "2026-12-15T17:36:29+00:00",
  "today": "2026-12-15",
  "features": [
   {
@@ -2168,7 +2168,7 @@
    "prio": "2: Important",
    "created": "2026-12-10T15:40:51.388-0600",
    "resolved": "",
-   "due": "",
+   "due": "2026-12-16",
    "labels": [
     "group5-migration",
     "product_prioritized",
@@ -6107,36 +6107,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-25790",
-   "name": "WFP is showing 2 different plans at the same time",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "H9.10.2",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Carmen West",
-   "prio": "2: Important",
-   "created": "2026-12-02T13:06:05.371-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "CCB_candidate",
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-25789",
    "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
    "pod": "PLANS",
@@ -6183,35 +6153,6 @@
     "group1_migration",
     "group2_migration",
     "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-25008",
-   "name": "PT is Unable to Log into Member Portal",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Carmen West",
-   "prio": "2: Important",
-   "created": "2026-11-02T14:56:11.906-0600",
-   "resolved": "",
-   "due": "2026-12-14",
-   "labels": [
-    "group1_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -6538,6 +6479,65 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25008",
+   "name": "PT is Unable to Log into Member Portal",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Carmen West",
+   "prio": "2: Important",
+   "created": "2026-11-02T14:56:11.906-0600",
+   "resolved": "2026-12-15T11:32:22.689-0600",
+   "due": "2026-12-14",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-25790",
+   "name": "WFP is showing 2 different plans at the same time",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "H9.10.2",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Carmen West",
+   "prio": "2: Important",
+   "created": "2026-12-02T13:06:05.371-0600",
+   "resolved": "2026-12-15T11:21:42.240-0600",
+   "due": "",
+   "labels": [
+    "CCB_candidate",
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26095",
    "name": "Smile Health UI - Legal consent section - Link colours changed to green",
@@ -23038,7 +23038,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26142",
+   "name": "Smile health - 'Click here for benefit details' link not clickable for all plans types when there are subscription plans configured for office",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 14–20",
