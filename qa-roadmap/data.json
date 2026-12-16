@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:09:34+00:00",
+ "generated_at": "2026-12-16T20:19:39+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -5133,35 +5133,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26132",
-   "name": "PMP - Membership Status Shows as \"Canceled\" Before the Actual Paid-Through Date After Ending a Subscription",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": null,
-   "who": "Mykyta Moroz",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T08:33:45.551-0600",
-   "resolved": "",
-   "due": "2026-12-18",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-26123",
    "name": "PMP - Incorrect 'Paid Through' and 'Next Payment' billing day is Displayed for Subscription plans",
    "pod": "LL",
@@ -5282,6 +5253,35 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26132",
+   "name": "PMP - Membership Status Shows as \"Canceled\" Before the Actual Paid-Through Date After Ending a Subscription",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": null,
+   "who": "Mykyta Moroz",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T08:33:45.551-0600",
+   "resolved": "",
+   "due": "2026-12-18",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
   },
   {
    "key": "PLANS-26119",
