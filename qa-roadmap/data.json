@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:19:04+00:00",
+ "generated_at": "2026-12-16T15:34:35+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -680,7 +680,7 @@
   {
    "key": "WT-1337",
    "name": "creg-map-personalprofessional-email",
-   "status": "In Development",
+   "status": "In Testing",
    "ted": "2026-12-14",
    "fv": "R10.01",
    "who": "Sailaja Yanamandra",
@@ -1663,7 +1663,7 @@
    "name": "creg-map-personalprofessional-email",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "In Development",
+   "status": "In Testing",
    "fv": "R10.01",
    "ted": "2026-12-14",
    "who": "Sailaja Yanamandra",
@@ -2263,34 +2263,30 @@
    "inits": []
   },
   {
-   "key": "PLANS-26012",
-   "name": "Subscription/CSP/Org and coverage is not displayed in the plan purchase dropdown for Billing Model type subscription",
-   "pod": "PLANS",
+   "key": "PLANS-26162",
+   "name": "CSP - Legacy Prepaid Annual and Two-Year Plans Are Displayed Under the Subscription Billing Model",
+   "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
    "fv": null,
    "sprint": null,
    "who": "Unassigned",
-   "reporter": "Vivienne Chawande",
+   "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
-   "created": "2026-12-08T21:13:46.909-0600",
+   "created": "2026-12-16T09:21:56.473-0600",
    "resolved": "",
    "due": "",
-   "labels": [
-    "subscription"
-   ],
+   "labels": [],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
   },
   {
    "key": "PLANS-25826",
@@ -3963,7 +3959,7 @@
    "status": "Ready for Development",
    "cat": "To Do",
    "fv": null,
-   "sprint": null,
+   "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Unassigned",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
@@ -3989,7 +3985,7 @@
   },
   {
    "key": "PLANS-26146",
-   "name": "Smile Helath - Blocker- Unable to purchase subscription plans - getting an error",
+   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
    "pod": "PLANS",
    "status": "Ready for Development",
    "cat": "To Do",
@@ -5673,6 +5669,36 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26012",
+   "name": "Subscription/CSP/Org and coverage is not displayed in the plan purchase dropdown for Billing Model type subscription",
+   "pod": "PLANS",
+   "status": "On Hold",
+   "cat": "In Progress",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-08T21:13:46.909-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
