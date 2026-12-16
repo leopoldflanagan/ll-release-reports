@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:48:58+00:00",
+ "generated_at": "2026-12-16T16:08:30+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -2069,7 +2069,7 @@
    "prio": "2: Important",
    "created": "2026-12-15T10:34:30.068-0600",
    "resolved": "",
-   "due": "",
+   "due": "2026-12-17",
    "labels": [
     "product_prioritized",
     "subscription"
@@ -2260,32 +2260,6 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26162",
-   "name": "CSP - Legacy Prepaid Annual and Two-Year Plans Are Displayed Under the Subscription Billing Model",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-16T09:21:56.473-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -5499,6 +5473,32 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26162",
+   "name": "CSP - Legacy Prepaid Annual and Two-Year Plans Are Displayed Under the Subscription Billing Model",
+   "pod": "LL",
+   "status": "On Hold",
+   "cat": "In Progress",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-16T09:21:56.473-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
   },
   {
    "key": "PLANS-26105",
@@ -23106,35 +23106,6 @@
    "resolved": "2026-09-17T11:53:21.190-0500",
    "due": "",
    "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23010",
-   "name": "Blocker/Stage/Unable to Purchase Plans in all portals",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 22-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Vivienne Chawande",
-   "prio": "1: Urgent",
-   "created": "2026-09-15T11:36:01.271-0500",
-   "resolved": "2026-09-17T11:00:59.959-0500",
-   "due": "2026-09-16",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-21806",
