@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:34:53+00:00",
+ "generated_at": "2026-12-16T17:48:57+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -2057,35 +2057,6 @@
  ],
  "bugs": [
   {
-   "key": "PLANS-26167",
-   "name": "DCA Website - Smile Alliance - Terms & Privacy are directing to Careington",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "H9.10.2",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Camille Knight",
-   "prio": "1: Urgent",
-   "created": "2026-12-16T11:11:00.213-0600",
-   "resolved": "",
-   "due": "2026-12-16",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26142",
    "name": "Smile Health - \"Click Here for Benefit Details\" Link Is Not Clickable for All Plan Types When Subscription Plans Are Configured",
    "pod": "LL",
@@ -2260,6 +2231,34 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26168",
+   "name": "PMP - Billing Date Is Incorrectly Used as the Plan End Date (Paid Through Date) for Subscription Plans",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-16T11:12:00.953-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24176",
+   "parentName": "[2] Payment Term on Plan Overview - Charge-schedule semantics",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -5100,6 +5099,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26167",
+   "name": "DCA Website - Smile Alliance - Terms & Privacy are directing to Careington",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "H9.10.2",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Camille Knight",
+   "prio": "1: Urgent",
+   "created": "2026-12-16T11:11:00.213-0600",
+   "resolved": "",
+   "due": "2026-12-16",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -23149,13 +23177,6 @@
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-26168",
-   "name": "PMP - Verify Plan End Date NOT Remains Anchored to the Original Start Day",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
   {
    "key": "PLANS-26166",
    "name": "DCAs websites pointing back to Careington's private policy and terms of use policies",
