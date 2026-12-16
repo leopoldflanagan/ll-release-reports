@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:19:28+00:00",
+ "generated_at": "2026-12-16T13:34:41+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -2071,36 +2071,6 @@
    "resolved": "",
    "due": "2026-12-18",
    "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26091",
-   "name": "Plan Details PDF - Legal Text Always Displays 12-Month Period for Subscription Plans Instead of Actual Payment Term",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T07:30:56.244-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
     "product_prioritized",
     "subscription"
    ],
@@ -5316,6 +5286,36 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26091",
+   "name": "Plan Details PDF - Legal Text Always Displays 12-Month Period for Subscription Plans Instead of Actual Payment Term",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T07:30:56.244-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
   },
   {
    "key": "PLANS-26085",
