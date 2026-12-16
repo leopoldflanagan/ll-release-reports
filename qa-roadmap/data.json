@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:07:12+00:00",
+ "generated_at": "2026-12-16T17:19:08+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -3886,6 +3886,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26167",
+   "name": "DCA Website - Smile Alliance - Terms & Privacy are directing to Careington",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Unassigned",
+   "reporter": "Camille Knight",
+   "prio": "1: Urgent",
+   "created": "2026-12-16T11:11:00.213-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -23119,7 +23148,22 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26168",
+   "name": "PMP - Verify Plan End Date NOT Remains Anchored to the Original Start Day",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
+  {
+   "key": "PLANS-26166",
+   "name": "DCAs websites pointing back to Careington's private policy and terms of use policies",
+   "status": "Ready for Development",
+   "who": "Unassigned",
+   "reporter": "Sushma Bankar"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 14–20",
