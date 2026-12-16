@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:40:59+00:00",
+ "generated_at": "2026-12-16T22:48:40+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -2373,38 +2373,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-25517",
-   "name": "Migrated Groups Phases 2 and 3 - Transaction Not Loading",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Ezra Skeete",
-   "prio": "3: Standard",
-   "created": "2026-11-19T15:51:26.513-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-25403",
    "name": "Plan bug: Joel Whiteman and Kristy Whiteman (DBA Smile Art Dental) | Smile Art Dental Plan | Stage: Fee schedules for all plans and tiers show the correct pricing, admin fee and exclusions",
    "pod": "PLANS",
@@ -4112,6 +4080,38 @@
    "resolved": "",
    "due": "",
    "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-25517",
+   "name": "Migrated Groups Phases 2 and 3 - Transaction Not Loading",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Ezra Skeete",
+   "prio": "3: Standard",
+   "created": "2026-11-19T15:51:26.513-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
     "product_prioritized"
    ],
    "theme": "",
