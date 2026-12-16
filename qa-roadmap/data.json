@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:04:22+00:00",
+ "generated_at": "2026-12-16T17:07:12+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -68,7 +68,7 @@
   {
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
-   "status": "In Development",
+   "status": "In Testing",
    "ted": "2026-12-17",
    "fv": "R10.01",
    "who": "Valentyna Tenus",
@@ -581,7 +581,7 @@
   {
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
-   "status": "In Development",
+   "status": "In Testing",
    "ted": "2026-12-17",
    "fv": "R10.01",
    "who": "Valentyna Tenus",
@@ -1564,7 +1564,7 @@
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "pod": "LL",
    "proj": "WT",
-   "status": "In Development",
+   "status": "In Testing",
    "fv": "R10.01",
    "ted": "2026-12-17",
    "who": "Valentyna Tenus",
@@ -5198,34 +5198,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26119",
-   "name": "Google Wallet Issues",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Michael Joe",
-   "prio": "2: Important",
-   "created": "2026-12-14T15:36:13.881-0600",
-   "resolved": "",
-   "due": "2026-12-17",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-25828",
    "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
    "pod": "PLANS",
@@ -5279,6 +5251,34 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26119",
+   "name": "Google Wallet Issues",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Michael Joe",
+   "prio": "2: Important",
+   "created": "2026-12-14T15:36:13.881-0600",
+   "resolved": "",
+   "due": "2026-12-17",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
