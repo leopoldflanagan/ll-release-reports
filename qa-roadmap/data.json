@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:48:54+00:00",
+ "generated_at": "2026-12-16T20:09:34+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -2174,7 +2174,7 @@
   },
   {
    "key": "PLANS-26168",
-   "name": "PMP - Billing Date Is Incorrectly Used as the Plan End Date (Paid Through Date) for Subscription Plans",
+   "name": "PMP - 'Billing Date' Is Incorrectly Used as the 'Plan End Date (Paid Through Date)' for Subscription Plans",
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
@@ -5845,38 +5845,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-25983",
-   "name": "PMP - Practice Closed - User Can Access Same-Org Different-Practice Member via Direct URL",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-07T17:40:28.109-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25330",
-   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-25910",
    "name": "Stage-Member Portal-CrosBy Membership Plan-Print Membership Card showing Wellfit image, not showing plan name",
    "pod": "LL",
@@ -6335,6 +6303,38 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25983",
+   "name": "PMP - Practice Closed - User Can Access Same-Org Different-Practice Member via Direct URL",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-07T17:40:28.109-0600",
+   "resolved": "2026-12-16T13:59:16.579-0600",
+   "due": "",
+   "labels": [
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25330",
+   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
   {
    "key": "PLANS-26027",
    "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
