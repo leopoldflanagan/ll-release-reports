@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:49:50+00:00",
+ "generated_at": "2026-12-16T17:04:22+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -69,7 +69,7 @@
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "status": "In Development",
-   "ted": "2026-12-16",
+   "ted": "2026-12-17",
    "fv": "R10.01",
    "who": "Valentyna Tenus",
    "tshirt": "Large"
@@ -571,7 +571,7 @@
    "key": "WT-1277",
    "name": "Subscription Consolidated Part2",
    "status": "In Development",
-   "ted": "2026-12-14",
+   "ted": "2026-12-17",
    "fv": "R10.01",
    "who": "Daniel Marineni",
    "tshirt": null,
@@ -582,7 +582,7 @@
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "status": "In Development",
-   "ted": "2026-12-16",
+   "ted": "2026-12-17",
    "fv": "R10.01",
    "who": "Valentyna Tenus",
    "tshirt": "Large",
@@ -1555,7 +1555,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.01",
-   "ted": "2026-12-14",
+   "ted": "2026-12-17",
    "who": "Daniel Marineni",
    "theme": ""
   },
@@ -1566,7 +1566,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.01",
-   "ted": "2026-12-16",
+   "ted": "2026-12-17",
    "who": "Valentyna Tenus",
    "theme": ""
   },
@@ -2057,68 +2057,6 @@
  ],
  "bugs": [
   {
-   "key": "PLANS-26159",
-   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-15T15:41:39.307-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26157",
-   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-15T15:22:01.738-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26142",
    "name": "Smile Health - \"Click Here for Benefit Details\" Link Is Not Clickable for All Plan Types When Subscription Plans Are Configured",
    "pod": "LL",
@@ -2293,6 +2231,32 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26165",
+   "name": "PMP - Previous Plan Is Not Auto-Selected When Renewing a Cancelled Subscription Plan",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-16T10:15:57.092-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -5114,6 +5078,68 @@
    "inits": []
   },
   {
+   "key": "PLANS-26159",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-15T15:41:39.307-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26157",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-15T15:22:01.738-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26136",
    "name": "PMP - Renew Button Is Visible Even When an Active and Future Subscription Plan Already Exists, Resulting in an Error",
    "pod": "LL",
@@ -5184,7 +5210,7 @@
    "prio": "2: Important",
    "created": "2026-12-14T15:36:13.881-0600",
    "resolved": "",
-   "due": "2026-12-16",
+   "due": "2026-12-17",
    "labels": [
     "product_prioritized"
    ],
@@ -5197,38 +5223,6 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-25983",
-   "name": "PMP - Practice Closed - User Can Access Same-Org Different-Practice Member via Direct URL",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-07T17:40:28.109-0600",
-   "resolved": "",
-   "due": "2026-12-15",
-   "labels": [
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25330",
-   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -5943,6 +5937,38 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-25983",
+   "name": "PMP - Practice Closed - User Can Access Same-Org Different-Practice Member via Direct URL",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-07T17:40:28.109-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25330",
+   "parentName": "[2] Agent Org Plan Selling - QA: Sell, isolate, report, and go live",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -23090,44 +23116,10 @@
    "initKey": "WT-379",
    "init": "Bug Fix Container",
    "inits": []
-  },
-  {
-   "key": "PLANS-23160",
-   "name": "Membership Agreement is not opening for custom PortalSs-DCA, One Smile and Essential Smile in Stage.",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 22-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-09-17T11:17:25.377-0500",
-   "resolved": "2026-09-17T11:53:21.190-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container",
-   "inits": []
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26165",
-   "name": "PMP - When Renew a subscription plan previous plan is not auto selected like in prepaid legacy plans",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 14–20",
