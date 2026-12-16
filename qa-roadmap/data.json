@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:40:05+00:00",
+ "generated_at": "2026-12-16T19:48:54+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -5754,34 +5754,6 @@
    ]
   },
   {
-   "key": "PLANS-26027",
-   "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-09T14:20:15.481-0600",
-   "resolved": "",
-   "due": "2026-12-16",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26025",
    "name": "PDS offices are not able to add the email or phone number to purchase a plan for a patient that has an existing profile in Wellfit",
    "pod": "LL",
@@ -6363,6 +6335,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26027",
+   "name": "Member Portal \\ Treatment Summaries are not shown for minor dependent",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-09T14:20:15.481-0600",
+   "resolved": "2026-12-16T13:45:35.335-0600",
+   "due": "2026-12-16",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-25420",
    "name": "PMP - STAGE ONLY - Essential Smile - Incorrect auto renewal legal text in plan details pdf",
