@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:48:49+00:00",
+ "generated_at": "2026-12-16T14:09:37+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -3868,6 +3868,68 @@
    "inits": []
   },
   {
+   "key": "PLANS-26159",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-15T15:41:39.307-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26157",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-15T15:22:01.738-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26146",
    "name": "Smile Helath - Blocker- Unable to purchase subscription plans - getting an error",
    "pod": "PLANS",
@@ -3931,8 +3993,8 @@
    "pod": "LL",
    "status": "Ready for Development",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
    "who": "Denys Kernychnyi",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
@@ -23060,22 +23122,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26159",
-   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-26157",
-   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 14–20",
