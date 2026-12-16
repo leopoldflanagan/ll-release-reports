@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:34:59+00:00",
+ "generated_at": "2026-12-16T21:49:28+00:00",
  "today": "2026-12-16",
  "features": [
   {
@@ -5133,35 +5133,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26123",
-   "name": "PMP - Incorrect 'Paid Through' and 'Next Payment' billing day is Displayed for Subscription plans",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T04:23:30.537-0600",
-   "resolved": "",
-   "due": "2026-12-18",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-25828",
    "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
    "pod": "PLANS",
@@ -5266,6 +5237,35 @@
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-15T08:33:45.551-0600",
+   "resolved": "",
+   "due": "2026-12-18",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26123",
+   "name": "PMP - Incorrect 'Paid Through' and 'Next Payment' billing day is Displayed for Subscription plans",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T04:23:30.537-0600",
    "resolved": "",
    "due": "2026-12-18",
    "labels": [
