@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:18:56+00:00",
+ "generated_at": "2026-12-17T17:35:03+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -680,7 +680,7 @@
   {
    "key": "WT-1352",
    "name": "Improve Engineering Score (Plans)",
-   "status": "Backlog",
+   "status": "Architecture",
    "ted": null,
    "fv": null,
    "who": "Petro Yarish",
@@ -1652,7 +1652,7 @@
    "name": "Improve Engineering Score (Plans)",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Backlog",
+   "status": "Architecture",
    "fv": null,
    "ted": null,
    "who": "Petro Yarish",
@@ -2115,6 +2115,70 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26065",
+   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T15:40:51.388-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-25786",
+   "name": "PreProd \\ Auto Renew Job was not triggered",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "2: Important",
+   "created": "2026-12-02T11:05:40.383-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5110,35 +5174,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26142",
-   "name": "Smile Health - \"Click Here for Benefit Details\" Link Is Not Clickable for All Plan Types When Subscription Plans Are Configured",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T11:23:22.503-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-26162",
    "name": "CSP - Legacy Annual and Two-Year Plans Are Displayed Under the Subscription Billing Model",
    "pod": "LL",
@@ -5281,17 +5316,17 @@
    "inits": []
   },
   {
-   "key": "PLANS-26157",
-   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
-   "pod": "PLANS",
+   "key": "PLANS-26142",
+   "name": "Smile Health - \"Click Here for Benefit Details\" Link Is Not Clickable for All Plan Types When Subscription Plans Are Configured",
+   "pod": "LL",
    "status": "In Stage",
    "cat": "In Progress",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
-   "created": "2026-12-15T15:22:01.738-0600",
+   "created": "2026-12-15T11:23:22.503-0600",
    "resolved": "",
    "due": "",
    "labels": [
@@ -5300,16 +5335,14 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
+   "inits": []
   },
   {
    "key": "PLANS-26132",
@@ -5398,37 +5431,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26100",
-   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-11T12:04:34.533-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26098",
    "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
    "pod": "LL",
@@ -5515,38 +5517,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26065",
-   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-10T15:40:51.388-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26025",
@@ -6034,27 +6004,57 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
+  }
+ ],
+ "bugs_closed": [
   {
-   "key": "PLANS-25786",
-   "name": "PreProd \\ Auto Renew Job was not triggered",
+   "key": "PLANS-26157",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
    "pod": "PLANS",
-   "status": "In PreProd",
-   "cat": "To Do",
+   "status": "Closed",
+   "cat": "Done",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
    "prio": "2: Important",
-   "created": "2026-12-02T11:05:40.383-0600",
-   "resolved": "",
+   "created": "2026-12-15T15:22:01.738-0600",
+   "resolved": "2026-12-17T11:34:35.838-0600",
    "due": "",
    "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26100",
+   "name": "Subscription-PMP-Family Plan with Annual subscription-Add member(minor) giving Error-'Payment can not complete'",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:04:34.533-0600",
+   "resolved": "2026-12-17T11:29:57.203-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
@@ -6065,10 +6065,10 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
-   "inits": []
-  }
- ],
- "bugs_closed": [
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-26070",
    "name": "Claims silently left in \"received\" with no adjudication, no 835, and no alert",
