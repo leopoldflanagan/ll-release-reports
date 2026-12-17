@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:20:07+00:00",
+ "generated_at": "2026-12-17T16:34:54+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -5281,37 +5281,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26159",
-   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "David Jones",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-15T15:41:39.307-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26157",
    "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan', transaction PDF shows Paid with Card",
    "pod": "PLANS",
@@ -5413,7 +5382,7 @@
    "prio": "2: Important",
    "created": "2026-12-14T15:36:13.881-0600",
    "resolved": "",
-   "due": "2026-12-17",
+   "due": "",
    "labels": [
     "product_prioritized"
    ],
@@ -6134,6 +6103,37 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26159",
+   "name": "Subscription-PMP-Purchased Monthly Subscription plan-Member Payment type shows-'Card not attached to any plan'",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "David Jones",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-15T15:41:39.307-0600",
+   "resolved": "2026-12-17T10:32:19.299-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-26102",
    "name": "PMP - BROKEN - Ad Hoc annual plans - \"Add Another Plan\" Returns 400 Error",
