@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:19:46+00:00",
+ "generated_at": "2026-12-17T14:35:11+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -3843,14 +3843,14 @@
    "pod": "PLANS",
    "status": "Ready for Development",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
    "created": "2026-12-11T06:45:49.571-0600",
    "resolved": "",
-   "due": "",
+   "due": "2026-12-18",
    "labels": [
     "subscription"
    ],
@@ -4936,35 +4936,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26116",
-   "name": "Smile Health - User Must Select Subscription Type Twice During Plan Purchase, and Plan Card Is Not Centered",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-14T13:55:23.081-0600",
-   "resolved": "",
-   "due": "2026-12-18",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-26082",
    "name": "PMP - Add plan button not visible in Manage Patient for Monthly plans",
    "pod": "PLANS",
@@ -5232,6 +5203,35 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26116",
+   "name": "Smile Health - User Must Select Subscription Type Twice During Plan Purchase, and Plan Card Is Not Centered",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-14T13:55:23.081-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
