@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:48:54+00:00",
+ "generated_at": "2026-12-17T17:07:41+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -2090,34 +2090,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26088",
-   "name": "Member Portal - Subscription plans not visible When using the Add Plan functionality",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-11T06:45:49.571-0600",
-   "resolved": "",
-   "due": "2026-12-18",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-25236",
    "name": "Production issue on the Auto retry for failed claims",
    "pod": "PLANS",
@@ -2239,14 +2211,16 @@
    "status": "Backlog",
    "cat": "To Do",
    "fv": null,
-   "sprint": null,
+   "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Unassigned",
    "reporter": "Marvin Hall",
-   "prio": "3: Standard",
+   "prio": "1: Urgent",
    "created": "2026-12-17T10:19:41.158-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "",
@@ -3946,12 +3920,12 @@
   {
    "key": "PLANS-26126",
    "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "Ready for Development",
    "cat": "To Do",
    "fv": null,
    "sprint": null,
-   "who": "Unassigned",
+   "who": "Petro Yarish",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-15T05:30:04.161-0600",
@@ -5043,6 +5017,34 @@
    "inits": []
   },
   {
+   "key": "PLANS-26088",
+   "name": "Member Portal - Subscription plans not visible When using the Add Plan functionality",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-11T06:45:49.571-0600",
+   "resolved": "",
+   "due": "2026-12-18",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26082",
    "name": "PMP - Add plan button not visible in Manage Patient for Monthly plans",
    "pod": "PLANS",
@@ -5829,7 +5831,7 @@
    "prio": "3: Standard",
    "created": "2026-10-08T09:59:32.733-0500",
    "resolved": "",
-   "due": "2026-12-16",
+   "due": "2026-12-17",
    "labels": [
     "group2_migration",
     "product_prioritized"
