@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:48:52+00:00",
+ "generated_at": "2026-12-17T13:09:10+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -3809,35 +3809,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26129",
-   "name": "CSP - Incorrect Plan End Date Displayed in Plan History for Subscription Plans",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-15T07:10:34.602-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-26126",
    "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
    "pod": "LL",
@@ -6255,6 +6226,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26129",
+   "name": "CSP - Incorrect Plan End Date Displayed in Plan History for Subscription Plans",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": null,
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-15T07:10:34.602-0600",
+   "resolved": "2026-12-17T07:05:22.799-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
   {
    "key": "PLANS-26171",
    "name": "Adding Dependents During Renewal in CSP",
