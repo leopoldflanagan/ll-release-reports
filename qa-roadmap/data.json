@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:48:51+00:00",
+ "generated_at": "2026-12-17T15:08:07+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -2089,6 +2089,35 @@
    "inits": []
   },
   {
+   "key": "PLANS-25236",
+   "name": "Production issue on the Auto retry for failed claims",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-11-10T14:59:11.427-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-25117",
    "name": "QA retest - Preprod - ACH and CC Auto renewal didn't process ( Euler /Legacy West Dental)",
    "pod": "PLANS",
@@ -2132,7 +2161,7 @@
    "prio": "3: Standard",
    "created": "2026-07-29T12:11:02.632-0500",
    "resolved": "",
-   "due": "2026-12-16",
+   "due": "2026-12-18",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -5324,35 +5353,6 @@
    ]
   },
   {
-   "key": "PLANS-25236",
-   "name": "Production issue on the Auto retry for failed claims",
-   "pod": "PLANS",
-   "status": "On Hold",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar",
-   "prio": "2: Important",
-   "created": "2026-11-10T14:59:11.427-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-12464",
    "name": "WFP Plans Fee Pricing > New Effective Date Plan Price not reflected > still charging old plan price",
    "pod": "PLANS",
@@ -5513,64 +5513,6 @@
     "CCB_candidate",
     "PDS",
     "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26069",
-   "name": "One failed save poisons the request, a later healthy claim is paid but gets no 835",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "H9.10.2",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar",
-   "prio": "2: Important",
-   "created": "2026-12-10T17:30:42.018-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "CCB_candidate",
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26068",
-   "name": "MRN move to a family member fails to save, claim rejected with 9500",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "H9.10.2",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar",
-   "prio": "2: Important",
-   "created": "2026-12-10T17:17:51.433-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "CCB_candidate"
    ],
    "theme": "",
    "triage": "",
@@ -5782,35 +5724,6 @@
    "due": "2026-12-09",
    "labels": [
     "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-25789",
-   "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar",
-   "prio": "2: Important",
-   "created": "2026-12-02T12:57:07.422-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
     "product_prioritized"
    ],
    "theme": "",
@@ -6197,6 +6110,93 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25789",
+   "name": "PROD PDS-PLANS-24860 backfill gave PDS legacy plans a WF- Member ID instead of their source Member ID / Plan ID",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-12-02T12:57:07.422-0600",
+   "resolved": "2026-12-17T09:00:28.820-0600",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26069",
+   "name": "One failed save poisons the request, a later healthy claim is paid but gets no 835",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "H9.10.2",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-12-10T17:30:42.018-0600",
+   "resolved": "2026-12-17T08:56:50.371-0600",
+   "due": "",
+   "labels": [
+    "CCB_candidate",
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26068",
+   "name": "MRN move to a family member fails to save, claim rejected with 9500",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "H9.10.2",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-12-10T17:17:51.433-0600",
+   "resolved": "2026-12-17T08:56:46.515-0600",
+   "due": "",
+   "labels": [
+    "CCB_candidate"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-25401",
    "name": "Plan bug: Joel Whiteman and Kristy Whiteman (DBA Smile Art Dental) | Smile Art Dental Plan | Stage: Correct logo is working and displayed",
@@ -23006,44 +23006,10 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-23064",
-   "name": "Marketing Details - Configured Plan Benefit Exceptions are not displayed in Smile Health",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 22-26",
-   "who": "Vasyl Skochko",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-09-16T12:30:18.088-0500",
-   "resolved": "2026-09-18T09:54:57.447-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-19153",
-   "parentName": "marketing-details - Epic 1: Marketing Details – additional-member pricing, footer verbiage & standardized benefit exceptions",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-517",
-   "init": "Launch Loyalty (LL) Fast Follows (Phase 2)",
-   "inits": []
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26166",
-   "name": "DCAs websites pointing back to Careington's private policy and terms of use policies",
-   "status": "Ready for Development",
-   "who": "Unassigned",
-   "reporter": "Sushma Bankar"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 14–20",
