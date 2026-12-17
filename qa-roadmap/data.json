@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:19:34+00:00",
+ "generated_at": "2026-12-17T19:34:48+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -2170,38 +2170,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-25786",
-   "name": "PreProd \\ Auto Renew Job was not triggered",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-12-02T11:05:40.383-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-25236",
