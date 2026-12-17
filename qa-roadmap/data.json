@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:48:44+00:00",
+ "generated_at": "2026-12-17T19:07:28+00:00",
  "today": "2026-12-17",
  "features": [
   {
@@ -568,6 +568,17 @@
    "theme": ""
   },
   {
+   "key": "WT-1277",
+   "name": "Subscription Consolidated Part2",
+   "status": "In Testing",
+   "ted": "2026-12-17",
+   "fv": "R10.01",
+   "who": "Daniel Marineni",
+   "tshirt": null,
+   "pod": "PLANS",
+   "theme": ""
+  },
+  {
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "status": "In Testing",
@@ -625,7 +636,7 @@
   {
    "key": "WT-1314",
    "name": "Subscription Consolidated part3",
-   "status": "In Development",
+   "status": "In Testing",
    "ted": "2026-12-17",
    "fv": "R10.01",
    "who": "Daniel Marineni",
@@ -1538,6 +1549,17 @@
    "theme": ""
   },
   {
+   "key": "WT-1277",
+   "name": "Subscription Consolidated Part2",
+   "pod": "PLANS",
+   "proj": "WT",
+   "status": "In Testing",
+   "fv": "R10.01",
+   "ted": "2026-12-17",
+   "who": "Daniel Marineni",
+   "theme": ""
+  },
+  {
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "pod": "LL",
@@ -1597,7 +1619,7 @@
    "name": "Subscription Consolidated part3",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "In Development",
+   "status": "In Testing",
    "fv": "R10.01",
    "ted": "2026-12-17",
    "who": "Daniel Marineni",
