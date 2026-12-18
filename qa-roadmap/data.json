@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:48:53+00:00",
+ "generated_at": "2026-12-18T18:11:08+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -22992,7 +22992,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26223",
+   "name": "PMP - 'Ach Purchase Recurring Authorization' is visible incorrectly instead of 'Ach Recurring Authorization'",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 14–20",
