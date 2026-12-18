@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:34:53+00:00",
+ "generated_at": "2026-12-18T17:48:53+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -2191,7 +2191,7 @@
   },
   {
    "key": "PLANS-26217",
-   "name": "PMP - Incorrect 'Recurring Payment Schedule' Displayed in ACH Authorization Form for Subscription Plans",
+   "name": "PMP - Incorrect 'Recurring Payment Schedule' Displayed in ACH Authorization Form for Subscription Plans(always showing annual)",
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
@@ -5003,35 +5003,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26165",
-   "name": "PMP - Previous Plan Is Not Auto-Selected When Renewing a Cancelled Subscription Plan",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-16T10:15:57.092-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-26162",
    "name": "CSP - Legacy Annual and Two-Year Plans Are Displayed Under the Subscription Billing Model",
    "pod": "PLANS",
@@ -5145,6 +5116,35 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26165",
+   "name": "PMP - Previous Plan Is Not Auto-Selected When Renewing a Cancelled Subscription Plan",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-16T10:15:57.092-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
