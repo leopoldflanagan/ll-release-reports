@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:09+00:00",
+ "generated_at": "2026-12-18T15:34:40+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -659,7 +659,7 @@
    "key": "WT-1317",
    "name": "Member Portal: remove legacy Treatment and Sales API calls from member-bff",
    "status": "In Development",
-   "ted": "2026-12-18",
+   "ted": "2026-12-23",
    "fv": "R10.02",
    "who": "Nazarii Polinyk",
    "tshirt": null,
@@ -1643,7 +1643,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.02",
-   "ted": "2026-12-18",
+   "ted": "2026-12-23",
    "who": "Nazarii Polinyk",
    "theme": ""
   },
@@ -2056,35 +2056,6 @@
   }
  ],
  "bugs": [
-  {
-   "key": "PLANS-26146",
-   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": null,
-   "who": "Mykyta Moroz",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T12:03:58.776-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
   {
    "key": "PLANS-25236",
    "name": "Production issue on the Auto retry for failed claims",
@@ -4896,6 +4867,35 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26146",
+   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": null,
+   "who": "Mykyta Moroz",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T12:03:58.776-0600",
+   "resolved": "",
+   "due": "2026-12-21",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
