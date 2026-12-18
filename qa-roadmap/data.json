@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:48:50+00:00",
+ "generated_at": "2026-12-18T15:08:14+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -2098,7 +2098,7 @@
    "prio": "2: Important",
    "created": "2026-12-10T15:40:51.388-0600",
    "resolved": "",
-   "due": "2026-12-18",
+   "due": "2026-12-21",
    "labels": [
     "group5-migration",
     "product_prioritized",
@@ -2209,7 +2209,7 @@
   {
    "key": "PLANS-23002",
    "name": "PRODUCTION - incorrect logging in transactions",
-   "pod": "PLANS",
+   "pod": "LL",
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.01",
@@ -4983,37 +4983,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-25828",
-   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Nazarii Polinyk",
-   "reporter": "Chris Rubio",
-   "prio": "2: Important",
-   "created": "2026-12-02T23:13:08.997-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "SGDP",
-    "documents",
-    "plans-widget",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-22891",
    "name": "One smile / Essential Smile / Smile Health -Broken - UI - ZIP Code field alignment changes after entering a ZIP Code",
    "pod": "LL",
@@ -5056,7 +5025,10 @@
    "created": "2026-12-16T10:15:57.092-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-24173",
@@ -5125,6 +5097,37 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-25828",
+   "name": "SGDP portal: membership agreement and fee schedule documents missing from the new PDS/{year} blob layout",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Nazarii Polinyk",
+   "reporter": "Chris Rubio",
+   "prio": "2: Important",
+   "created": "2026-12-02T23:13:08.997-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "SGDP",
+    "documents",
+    "plans-widget",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5221,7 +5224,7 @@
   {
    "key": "PLANS-26162",
    "name": "CSP - Legacy Annual and Two-Year Plans Are Displayed Under the Subscription Billing Model",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "On Hold",
    "cat": "In Progress",
    "fv": null,
@@ -5232,7 +5235,11 @@
    "created": "2026-12-16T09:21:56.473-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-24173",
@@ -5432,6 +5439,7 @@
    "resolved": "",
    "due": "2026-12-17",
    "labels": [
+    "product_prioritized",
     "subscription"
    ],
    "theme": "",
