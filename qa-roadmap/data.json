@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:22:14+00:00",
+ "generated_at": "2026-12-18T18:34:45+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -2040,6 +2040,35 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-25902",
+   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-04T11:33:07.284-0600",
+   "resolved": "",
+   "due": "2026-12-09",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5409,39 +5438,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-25996",
-   "name": "PLANS-25996: Stage: Member Portal: Add Payment card giving error-'Invalid captcha issue', card not added",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-08T08:42:58.487-0600",
-   "resolved": "",
-   "due": "2026-12-10",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-25959",
    "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
    "pod": "LL",
@@ -5484,35 +5480,6 @@
    "resolved": "",
    "due": "",
    "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-25902",
-   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-04T11:33:07.284-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "group3_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -5931,6 +5898,39 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25996",
+   "name": "PLANS-25996: Stage: Member Portal: Add Payment card giving error-'Invalid captcha issue', card not added",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-08T08:42:58.487-0600",
+   "resolved": "2026-12-18T12:34:32.990-0600",
+   "due": "2026-12-10",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26220",
    "name": "PMP - 403 error - ACH Recurring Authorization Form Is Not Generated When Changing Payment Method from Credit Card to ACH",
