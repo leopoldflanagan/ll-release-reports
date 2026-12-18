@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:19:22+00:00",
+ "generated_at": "2026-12-18T14:34:58+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -2116,34 +2116,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-25959",
-   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-07T11:58:52.606-0600",
-   "resolved": "",
-   "due": "2026-12-18",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-25236",
@@ -4980,6 +4952,34 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
+   "key": "PLANS-25959",
+   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-07T11:58:52.606-0600",
+   "resolved": "",
+   "due": "2026-12-18",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
