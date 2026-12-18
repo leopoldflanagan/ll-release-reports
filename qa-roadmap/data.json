@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:08:14+00:00",
+ "generated_at": "2026-12-18T15:19:09+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -2086,38 +2086,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26065",
-   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-10T15:40:51.388-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-25236",
    "name": "Production issue on the Auto retry for failed claims",
    "pod": "PLANS",
@@ -2278,7 +2246,9 @@
    "created": "2026-12-17T14:23:18.620-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25843",
@@ -2326,11 +2296,13 @@
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-17T09:18:39.171-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25843",
@@ -2357,6 +2329,7 @@
    "resolved": "",
    "due": "",
    "labels": [
+    "product_prioritized",
     "subscription"
    ],
    "theme": "",
@@ -4953,6 +4926,38 @@
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
+  },
+  {
+   "key": "PLANS-26065",
+   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T15:40:51.388-0600",
+   "resolved": "",
+   "due": "2026-12-21",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-25959",
