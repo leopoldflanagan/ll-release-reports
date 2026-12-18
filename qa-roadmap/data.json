@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:37:24+00:00",
+ "generated_at": "2026-12-18T12:48:50+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -2178,6 +2178,35 @@
    "inits": []
   },
   {
+   "key": "PLANS-24869",
+   "name": "Plan Transactions - Source Displayed as \"Unknown\" for Smile health and Custom Portal Purchases (Essential Smile / One Smile / DCA)",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-10-28T12:22:28.207-0500",
+   "resolved": "",
+   "due": "2026-12-22",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-24273",
    "name": "Prod/Plan Details PDF/Provider Link is not clickable",
    "pod": "LL",
@@ -2196,6 +2225,35 @@
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-23002",
+   "name": "PRODUCTION - incorrect logging in transactions",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Camille Knight",
+   "prio": "3: Standard",
+   "created": "2026-09-15T10:15:16.041-0500",
+   "resolved": "",
+   "due": "2026-12-22",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
@@ -4369,35 +4427,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-24869",
-   "name": "Plan Transactions - Source Displayed as \"Unknown\" for Smile health and Custom Portal Purchases (Essential Smile / One Smile / DCA)",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-28T12:22:28.207-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-24631",
    "name": "Plan Details - When Admin fee is $0, the PDF still displays the disclaimer \"††Includes a one-time, nonrefundable administration fee.\"",
    "pod": "LL",
@@ -4732,35 +4761,6 @@
    "reporter": "Camille Knight",
    "prio": "3: Standard",
    "created": "2026-09-15T12:27:47.146-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23002",
-   "name": "PRODUCTION - incorrect logging in transactions",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Camille Knight",
-   "prio": "3: Standard",
-   "created": "2026-09-15T10:15:16.041-0500",
    "resolved": "",
    "due": "",
    "labels": [
