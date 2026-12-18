@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:48:42+00:00",
+ "generated_at": "2026-12-18T19:07:45+00:00",
  "today": "2026-12-18",
  "features": [
   {
@@ -5232,37 +5232,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26098",
-   "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Mykyta Moroz",
-   "prio": "3: Standard",
-   "created": "2026-12-11T08:52:43.113-0600",
-   "resolved": "",
-   "due": "2026-12-17",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26088",
    "name": "Member Portal - Subscription plans not visible When using the Add Plan functionality",
    "pod": "PLANS",
@@ -5841,6 +5810,37 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26098",
+   "name": "Renew Plan refused on a held sub-annual subscription after its first charge: AdjoinsEndingCoverage reads PlanEndDate as paid-through",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Mykyta Moroz",
+   "prio": "3: Standard",
+   "created": "2026-12-11T08:52:43.113-0600",
+   "resolved": "2026-12-18T12:54:49.285-0600",
+   "due": "2026-12-17",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-26142",
    "name": "Smile Health - \"Click Here for Benefit Details\" Link Is Not Clickable for All Plan Types When Subscription Plans Are Configured",
@@ -23019,6 +23019,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26227",
+   "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
   {
    "key": "PLANS-26226",
    "name": "Member Portal-Stage-Add Member showing $0 cost in Plan Summary on Applicant page",
