@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:41:51+00:00",
+ "generated_at": "2026-12-21T16:48:55+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2222,19 +2222,49 @@
    "inits": []
   },
   {
+   "key": "PLANS-26305",
+   "name": "Member Portal - Subscription - Add Plan - Auto Renewal Legal Text Is Missing",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T10:40:24.283-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26302",
    "name": "Member Portal - Subscription -Add Plan - UI Appears Narrowed and Does Not Utilize Available Screen Space",
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.01",
    "sprint": null,
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
    "created": "2026-12-21T10:28:15.639-0600",
    "resolved": "",
-   "due": "",
+   "due": "2026-12-22",
    "labels": [],
    "theme": "",
    "triage": "",
@@ -22883,13 +22913,6 @@
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-26305",
-   "name": "Member Portal - Subscription - Add Plan - Auto Renewal Legal Text Is Missing",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
