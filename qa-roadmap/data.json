@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:34:43+00:00",
+ "generated_at": "2026-12-21T22:48:59+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2295,36 +2295,6 @@
    "resolved": "",
    "due": "",
    "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26309",
-   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:14:40.249-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-26186",
@@ -4854,6 +4824,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26309",
+   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:14:40.249-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26238",
