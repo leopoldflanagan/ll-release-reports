@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:48:48+00:00",
+ "generated_at": "2026-12-21T20:08:47+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2097,35 +2097,6 @@
    "linkedLP": false,
    "initKey": "WT-359",
    "init": "ACH (Pay by Bank) Payment Option",
-   "inits": []
-  },
-  {
-   "key": "PLANS-25902",
-   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-04T11:33:07.284-0600",
-   "resolved": "",
-   "due": "2026-12-09",
-   "labels": [
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   },
   {
@@ -6105,6 +6076,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25902",
+   "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-04T11:33:07.284-0600",
+   "resolved": "2026-12-21T13:59:15.861-0600",
+   "due": "2026-12-09",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26012",
    "name": "Subscription/CSP/Org and coverage is not displayed in the plan purchase dropdown for Billing Model type subscription",
