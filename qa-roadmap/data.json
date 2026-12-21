@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:19:16+00:00",
+ "generated_at": "2026-12-21T19:22:32+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -4911,36 +4911,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26240",
-   "name": "Member Portal - Legacy Prepaid Plans Are Not Visible Under ADD PLAN When Member Owns a Subscription Plan",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T03:19:49.246-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26227",
    "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
    "pod": "LL",
@@ -5109,6 +5079,36 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26240",
+   "name": "Member Portal - Legacy Prepaid Plans Are Not Visible Under ADD PLAN When Member Owns a Subscription Plan",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T03:19:49.246-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -22998,6 +22998,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26338",
+   "name": "CSP \\ Cannot verify \"interval saves as Annual\" when changing to Legacy prepaid - no interval field is shown after save",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  },
   {
    "key": "PLANS-26334",
    "name": "Member Portal-Add Member-Search Popup showed, Member doesn't exist in System",
