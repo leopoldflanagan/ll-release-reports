@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:50:10+00:00",
+ "generated_at": "2026-12-21T23:08:27+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2013,6 +2013,32 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26308",
+   "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Brianna Hill",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:07:07.628-0600",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26223",
    "name": "PMP - Incorrect ACH Authorization Form Displayed When Adding a New ACH Auto-Renewal Payment Method from Plan Overview.",
    "pod": "LL",
@@ -2307,32 +2333,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-26308",
-   "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Brianna Hill",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:07:07.628-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-26305",
