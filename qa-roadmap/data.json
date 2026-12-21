@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:19:39+00:00",
+ "generated_at": "2026-12-21T15:35:20+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2025,7 +2025,7 @@
    "prio": "3: Standard",
    "created": "2026-12-20T08:18:46.396-0600",
    "resolved": "",
-   "due": "2026-12-24",
+   "due": "2026-12-22",
    "labels": [],
    "theme": "",
    "triage": "",
@@ -4827,6 +4827,35 @@
    "inits": []
   },
   {
+   "key": "PLANS-26146",
+   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T12:03:58.776-0600",
+   "resolved": "",
+   "due": "2026-12-22",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
    "key": "PLANS-26136",
    "name": "PMP - Renew Button Is Visible Even When an Active and Future Subscription Plan Already Exists, Resulting in an Error",
    "pod": "LL",
@@ -4973,35 +5002,6 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26146",
-   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T12:03:58.776-0600",
-   "resolved": "",
-   "due": "2026-12-22",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -5653,35 +5653,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-20866",
-   "name": "Stage - Member Portal - The member-context-banner is not rendered on the Benefit Summaries page",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Gabriel Perez Cardozo",
-   "prio": "4: Low",
-   "created": "2026-08-07T12:43:07.521-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-24108",
    "name": "Member portal - Coverage Level Ranking is not honoured when displaying plans (feature)",
    "pod": "LL",
@@ -5904,6 +5875,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-20866",
+   "name": "Stage - Member Portal - The member-context-banner is not rendered on the Benefit Summaries page",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Gabriel Perez Cardozo",
+   "prio": "4: Low",
+   "created": "2026-08-07T12:43:07.521-0500",
+   "resolved": "2026-12-21T09:21:53.172-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26116",
    "name": "Smile Health - User Must Select Subscription Type Twice During Plan Purchase, and Plan Card Is Not Centered",
