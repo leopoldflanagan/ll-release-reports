@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:08:27+00:00",
+ "generated_at": "2026-12-21T23:19:20+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2187,6 +2187,94 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26347",
+   "name": "PMP - Add Plan for subscription is showing only annual plans",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Hazel Loya",
+   "prio": "3: Standard",
+   "created": "2026-12-21T15:58:30.988-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26338",
+   "name": "CSP \\ Cannot verify \"interval saves as Annual\" when changing to Legacy prepaid - no interval field is shown after save",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Dima Shtympel",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-21T13:22:05.287-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26331",
+   "name": "CSP \\ Payment Interval field is displayed as \"Subscription Type\" when Billing Model is changed to Subscription",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:41:37.319-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26327",
@@ -22941,13 +23029,6 @@
  "closed_days": 90,
  "nopod": [
   {
-   "key": "PLANS-26347",
-   "name": "PMP - Add Plan for subscription is showing only annual plans",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Hazel Loya"
-  },
-  {
    "key": "PLANS-26344",
    "name": "Member Portal-Stage- Payments-Manage Payment showing Plan with no Payment method",
    "status": "Backlog",
@@ -22955,25 +23036,11 @@
    "reporter": "Vinita Thankur"
   },
   {
-   "key": "PLANS-26338",
-   "name": "CSP \\ Cannot verify \"interval saves as Annual\" when changing to Legacy prepaid - no interval field is shown after save",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Luis Moreno Soberón"
-  },
-  {
    "key": "PLANS-26334",
    "name": "Member Portal-Add Member-Search Popup showed, Member doesn't exist in System",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-26331",
-   "name": "CSP \\ Payment Interval field is displayed as \"Subscription Type\" when Billing Model is changed to Subscription",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Luis Moreno Soberón"
   },
   {
    "key": "PLANS-26330",
