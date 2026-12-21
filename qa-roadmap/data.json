@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:23:21+00:00",
+ "generated_at": "2026-12-21T16:26:20+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -4684,36 +4684,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26243",
-   "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T03:45:02.046-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26238",
    "name": "OneSmile: after SELECT LOCATION on a Washington office in Find a Dentist the address changes to /washington, so a reload or a shared link loses the purchase",
    "pod": "LL",
@@ -4802,7 +4772,7 @@
    "status": "PR Created",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
+   "sprint": "Plans Pod 2-Sprint 28-26",
    "who": "Mykyta Moroz",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
@@ -4910,6 +4880,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26243",
+   "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T03:45:02.046-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26065",
