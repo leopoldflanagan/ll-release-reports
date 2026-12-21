@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:48:55+00:00",
+ "generated_at": "2026-12-21T17:07:48+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2215,6 +2215,32 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26308",
+   "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Brianna Hill",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:07:07.628-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -4450,35 +4476,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-24004",
-   "name": "Member Portal - Inconsistent Font Sizes/Styles/ link colors in Legal Consent Section",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "4: Low",
-   "created": "2026-10-01T11:02:28.451-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-23846",
    "name": "Office shows preselected on Assign patient ID modal when switching views",
    "pod": "PLANS",
@@ -4742,6 +4739,36 @@
    "inits": []
   },
   {
+   "key": "PLANS-26243",
+   "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T03:45:02.046-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26238",
    "name": "OneSmile: after SELECT LOCATION on a Washington office in Find a Dentist the address changes to /washington, so a reload or a shared link loses the purchase",
    "pod": "LL",
@@ -4882,35 +4909,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26126",
-   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T05:30:04.161-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-22891",
    "name": "One smile / Essential Smile / Smile Health -Broken - UI - ZIP Code field alignment changes after entering a ZIP Code",
    "pod": "LL",
@@ -4940,34 +4938,33 @@
    "inits": []
   },
   {
-   "key": "PLANS-26243",
-   "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
-   "pod": "LL",
+   "key": "PLANS-26126",
+   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
+   "pod": "PLANS",
    "status": "PR Merged",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "David Jones",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
    "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T03:45:02.046-0600",
+   "prio": "2: Important",
+   "created": "2026-12-15T05:30:04.161-0600",
    "resolved": "",
    "due": "",
    "labels": [
+    "product_prioritized",
     "subscription"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
+   "inits": []
   },
   {
    "key": "PLANS-26065",
@@ -5697,6 +5694,35 @@
    "due": "2026-12-17",
    "labels": [
     "group2_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-24004",
+   "name": "Member Portal - Inconsistent Font Sizes/Styles/ link colors in Legal Consent Section",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "4: Low",
+   "created": "2026-10-01T11:02:28.451-0500",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
