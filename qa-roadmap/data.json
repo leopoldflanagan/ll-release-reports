@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:35:42+00:00",
+ "generated_at": "2026-12-21T16:37:44+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2013,6 +2013,36 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26240",
+   "name": "Member Portal - Legacy Prepaid Plans Are Not Visible Under ADD PLAN When Member Owns a Subscription Plan",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T03:19:49.246-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26223",
    "name": "PMP - Incorrect ACH Authorization Form Displayed When Adding a New ACH Auto-Renewal Payment Method from Plan Overview.",
    "pod": "LL",
@@ -2190,36 +2220,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26240",
-   "name": "Member Portal - Legacy Prepaid Plans Are Not Visible Under ADD PLAN When Member Owns a Subscription Plan",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T03:19:49.246-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26205",
@@ -4309,7 +4309,7 @@
    "status": "Ready for Development",
    "cat": "To Do",
    "fv": "R10.01",
-   "sprint": null,
+   "sprint": "Plans Pod 2-Sprint 28-26",
    "who": "Rostyslav Masniuk",
    "reporter": "Camille Knight",
    "prio": "3: Standard",
@@ -22857,9 +22857,9 @@
  "nopod": [
   {
    "key": "PLANS-26302",
-   "name": "Member Portal - Add Plan - UI Appears Narrowed and Does Not Utilize Available Screen Space",
+   "name": "Member Portal - Subscription -Add Plan - UI Appears Narrowed and Does Not Utilize Available Screen Space",
    "status": "Backlog",
-   "who": "Unassigned",
+   "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe"
   },
   {
