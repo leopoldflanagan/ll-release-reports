@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:48:55+00:00",
+ "generated_at": "2026-12-21T19:07:04+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -5141,9 +5141,7 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
+   "inits": []
   },
   {
    "key": "PLANS-26105",
@@ -23002,7 +23000,7 @@
  "nopod": [
   {
    "key": "PLANS-26334",
-   "name": "Member Portal-Add Member-Search Popup showed if Member doesn't exist in System",
+   "name": "Member Portal-Add Member-Search Popup showed, Member doesn't exist in System",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Vinita Thankur"
