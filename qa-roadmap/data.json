@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:35:07+00:00",
+ "generated_at": "2026-12-21T23:48:31+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2187,6 +2187,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26349",
+   "name": "PMP - Recurring payment amount does not match the recurring payment amount displayed in the ACH authorization form.",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T17:43:45.670-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26347",
@@ -4991,13 +5021,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5020,13 +5050,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5139,13 +5169,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -6633,7 +6663,7 @@
    "status": "Closed",
    "cat": "Done",
    "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
+   "sprint": "Plans Pod 1-Sprint 29-26",
    "who": "David Jones",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
@@ -6646,13 +6676,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -6757,7 +6787,7 @@
    "status": "Closed",
    "cat": "Done",
    "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
+   "sprint": "Plans Pod 1-Sprint 29-26",
    "who": "David Jones",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
@@ -6770,13 +6800,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
