@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:34:48+00:00",
+ "generated_at": "2026-12-21T18:48:55+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -5141,7 +5141,9 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26105",
@@ -22994,39 +22996,31 @@
    "initKey": "WT-379",
    "init": "Bug Fix Container",
    "inits": []
-  },
-  {
-   "key": "PLANS-22514",
-   "name": "PDS Team Plan - View Benefits Link on Member Portal broken",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 22-26",
-   "who": "David Jones",
-   "reporter": "Camille Knight",
-   "prio": "2: Important",
-   "created": "2026-09-04T15:11:18.188-0500",
-   "resolved": "2026-09-22T13:44:18.448-0500",
-   "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container",
-   "inits": []
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26334",
+   "name": "Member Portal-Add Member-Search Popup showed if Member doesn't exist in System",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
+  {
+   "key": "PLANS-26331",
+   "name": "CSP \\ Payment Interval field is displayed as \"Subscription Type\" when Billing Model is changed to Subscription",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  },
+  {
+   "key": "PLANS-26330",
+   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
