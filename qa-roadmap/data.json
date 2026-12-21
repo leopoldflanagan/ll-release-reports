@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:48:58+00:00",
+ "generated_at": "2026-12-21T15:08:41+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -4827,35 +4827,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26146",
-   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T12:03:58.776-0600",
-   "resolved": "",
-   "due": "2026-12-22",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-26136",
    "name": "PMP - Renew Button Is Visible Even When an Active and Future Subscription Plan Already Exists, Resulting in an Error",
    "pod": "LL",
@@ -5002,6 +4973,35 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26146",
+   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T12:03:58.776-0600",
+   "resolved": "",
+   "due": "2026-12-22",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
