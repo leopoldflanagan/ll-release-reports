@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:35:28+00:00",
+ "generated_at": "2026-12-21T17:48:49+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2018,7 +2018,7 @@
    "pod": "LL",
    "status": "In Development",
    "cat": "In Progress",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "sprint": "Plans Pod 2-Sprint 29-26",
    "who": "David Jones",
    "reporter": "Anuradhi Wickramasinghe",
@@ -22910,6 +22910,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26313",
+   "name": "Member Portal - Add plan - incorrect pricing deatils and text",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
