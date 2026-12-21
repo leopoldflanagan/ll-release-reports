@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:29:01+00:00",
+ "generated_at": "2026-12-21T12:12:40+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -2100,35 +2100,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26126",
-   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T05:30:04.161-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-25902",
    "name": "Stage-Smile Health Portal-WellCare Dental Plan-Fee schedule is missing",
    "pod": "LL",
@@ -3965,34 +3936,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26199",
-   "name": "PMP - Ad hoc - BROKEN - Error Displayed When ADD Plan from manage patient.",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-17T09:18:39.171-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26075",
    "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
    "pod": "PLANS",
@@ -4918,6 +4861,34 @@
    "inits": []
   },
   {
+   "key": "PLANS-26226",
+   "name": "Member Portal-Stage-Add Member showing $0 cost in Plan Summary on Applicant page",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 28-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-18T12:46:32.632-0600",
+   "resolved": "",
+   "due": "2026-12-21",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
+  {
    "key": "PLANS-26146",
    "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
    "pod": "PLANS",
@@ -4959,7 +4930,7 @@
    "prio": "2: Important",
    "created": "2026-12-15T10:34:30.068-0600",
    "resolved": "",
-   "due": "2026-12-21",
+   "due": "2026-12-22",
    "labels": [
     "product_prioritized",
     "subscription"
@@ -4976,36 +4947,33 @@
    "inits": []
   },
   {
-   "key": "PLANS-26065",
-   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "key": "PLANS-26126",
+   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
    "pod": "PLANS",
    "status": "PR Created",
    "cat": "In Progress",
    "fv": "R10.01",
    "sprint": "Plans Pod 1-Sprint 28-26",
    "who": "Petro Yarish",
-   "reporter": "Vinita Thankur",
+   "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
-   "created": "2026-12-10T15:40:51.388-0600",
+   "created": "2026-12-15T05:30:04.161-0600",
    "resolved": "",
    "due": "2026-12-21",
    "labels": [
-    "group5-migration",
     "product_prioritized",
     "subscription"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
   },
   {
    "key": "PLANS-24869",
@@ -5095,32 +5063,36 @@
    "inits": []
   },
   {
-   "key": "PLANS-26226",
-   "name": "Member Portal-Stage-Add Member showing $0 cost in Plan Summary on Applicant page",
-   "pod": "LL",
+   "key": "PLANS-26065",
+   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "pod": "PLANS",
    "status": "PR Merged",
    "cat": "In Progress",
    "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 28-26",
-   "who": "Valentyna Tenus",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
    "reporter": "Vinita Thankur",
    "prio": "2: Important",
-   "created": "2026-12-18T12:46:32.632-0600",
+   "created": "2026-12-10T15:40:51.388-0600",
    "resolved": "",
-   "due": "2026-12-21",
+   "due": "",
    "labels": [
-    "product_prioritized"
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26162",
@@ -5287,6 +5259,34 @@
    "triage": "",
    "parentKey": "",
    "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26199",
+   "name": "PMP - Ad hoc - BROKEN - Error Displayed When ADD Plan from manage patient.",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-17T09:18:39.171-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
