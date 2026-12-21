@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:48:49+00:00",
+ "generated_at": "2026-12-21T18:10:51+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -32,7 +32,7 @@
   {
    "key": "WT-1176",
    "name": "Waive Admin Fee when changing plan types",
-   "status": "Architecture",
+   "status": "Ready for Development",
    "ted": null,
    "fv": "R10.02",
    "who": "Daniel Marineni",
@@ -471,7 +471,7 @@
   {
    "key": "WT-1176",
    "name": "Waive Admin Fee when changing plan types",
-   "status": "Architecture",
+   "status": "Ready for Development",
    "ted": null,
    "fv": "R10.02",
    "who": "Daniel Marineni",
@@ -1432,7 +1432,7 @@
    "name": "Waive Admin Fee when changing plan types",
    "pod": "LL",
    "proj": "WT",
-   "status": "Architecture",
+   "status": "Ready for Development",
    "fv": "R10.02",
    "ted": null,
    "who": "Daniel Marineni",
@@ -2246,6 +2246,92 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26319",
+   "name": "Member Portal - Subscription Plan Displays Annual Plan Start and End Dates During Purchase (Quarterly /Monthly)",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:07:42.996-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26316",
+   "name": "Member Portal - Subscription ADD PLAN - “Parent/Guardian Legal Authorization” Checkbox and Legal Text Incorrectly Displayed for Adult Members",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:57:37.671-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26313",
+   "name": "Member Portal - ADD PLAN - Incorrect Enrollment Fee and Due Today Amount Displayed for Subscription Plans",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:46:45.417-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26309",
@@ -4968,67 +5054,6 @@
    ]
   },
   {
-   "key": "PLANS-26126",
-   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
-   "pod": "PLANS",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T05:30:04.161-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26065",
-   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
-   "pod": "PLANS",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 28-26",
-   "who": "Petro Yarish",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-10T15:40:51.388-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26162",
    "name": "CSP - Legacy Annual and Two-Year Plans Are Displayed Under the Subscription Billing Model",
    "pod": "PLANS",
@@ -5258,6 +5283,35 @@
    "inits": []
   },
   {
+   "key": "PLANS-26126",
+   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T05:30:04.161-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
+  {
    "key": "PLANS-26091",
    "name": "Plan Details PDF - Legal Text Always Displays 12-Month Period for Subscription Plans Instead of Actual Payment Term",
    "pod": "LL",
@@ -5316,6 +5370,38 @@
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
+  },
+  {
+   "key": "PLANS-26065",
+   "name": "Subscription-PMP- Add Member-Family Annual Plan-Add member fee showing $0 while adding Member",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 28-26",
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-10T15:40:51.388-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26025",
@@ -22911,8 +22997,8 @@
  "closed_days": 90,
  "nopod": [
   {
-   "key": "PLANS-26313",
-   "name": "Member Portal - Add plan - incorrect pricing deatils and text",
+   "key": "PLANS-26319",
+   "name": "Member Portal - Subscription Plan Displays Annual Plan Start and End Dates During Purchase (Quarterly /Monthly)",
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
