@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:35:28+00:00",
+ "generated_at": "2026-12-21T20:48:58+00:00",
  "today": "2026-12-21",
  "features": [
   {
@@ -4882,62 +4882,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26227",
-   "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-18T12:57:24.942-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26226",
-   "name": "Member Portal-Stage-Add Member showing $0 cost in Plan Summary on Applicant page",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-18T12:46:32.632-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
-  },
-  {
    "key": "PLANS-26146",
    "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
    "pod": "LL",
@@ -5212,6 +5156,62 @@
    "reporter": "Vinita Thankur",
    "prio": "3: Standard",
    "created": "2026-12-18T13:09:00.261-0600",
+   "resolved": "",
+   "due": "2026-12-21",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26227",
+   "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-18T12:57:24.942-0600",
+   "resolved": "",
+   "due": "2026-12-21",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26226",
+   "name": "Member Portal-Stage-Add Member showing $0 cost in Plan Summary on Applicant page",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-18T12:46:32.632-0600",
    "resolved": "",
    "due": "2026-12-21",
    "labels": [
@@ -23029,7 +23029,7 @@
   {
    "key": "PLANS-26330",
    "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
-   "status": "Backlog",
+   "status": "In Development",
    "who": "Valentyna Tenus",
    "reporter": "Vinita Thankur"
   },
