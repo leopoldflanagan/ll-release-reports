@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:40:20+00:00",
+ "generated_at": "2026-12-22T20:48:54+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -2162,6 +2162,32 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26381",
+   "name": "Member Portal-Stage-Membership Card dropdown-Filtering not working-Printing for all members in PDF",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-22T12:06:45.744-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25709",
+   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
    "inits": []
   },
   {
@@ -23037,13 +23063,6 @@
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-26381",
-   "name": "Member Portal-Stage-Membership Card dropdown-Filtering not working-Printing for all members in PDF",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
   {
    "key": "PLANS-26377",
    "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
