@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:19:48+00:00",
+ "generated_at": "2026-12-22T14:34:48+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -5169,35 +5169,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26146",
-   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T12:03:58.776-0600",
-   "resolved": "",
-   "due": "2026-12-22",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26240",
    "name": "Member Portal - Legacy Prepaid Plans Are Not Visible Under ADD PLAN When Member Owns a Subscription Plan",
    "pod": "LL",
@@ -6215,6 +6186,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26146",
+   "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Mykyta Moroz",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T12:03:58.776-0600",
+   "resolved": "2026-12-22T08:30:08.141-0600",
+   "due": "2026-12-22",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-24726",
    "name": "Plan Details PDF – Additional Person Amount Uses Annual Pricing When Subscription Type Is not annual. (Quarterly)",
