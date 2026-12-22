@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:05:01+00:00",
+ "generated_at": "2026-12-22T21:07:25+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -1959,6 +1959,32 @@
   }
  ],
  "bugs": [
+  {
+   "key": "PLANS-26377",
+   "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-22T11:51:55.070-0600",
+   "resolved": "",
+   "due": "2026-12-23",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25709",
+   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
   {
    "key": "PLANS-26356",
    "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
@@ -23063,13 +23089,6 @@
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-26377",
-   "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
-   "status": "In Development",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur"
-  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
