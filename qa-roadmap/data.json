@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T23:48:31+00:00",
- "today": "2026-12-21",
+ "generated_at": "2026-12-22T12:12:16+00:00",
+ "today": "2026-12-22",
  "features": [
   {
    "key": "WT-1021",
@@ -54,15 +54,6 @@
    "ted": null,
    "fv": null,
    "who": "Camille Knight",
-   "tshirt": null
-  },
-  {
-   "key": "WT-1215",
-   "name": "ACH Legal language for purchasing plan",
-   "status": "In Testing",
-   "ted": "2026-12-22",
-   "fv": "R10.01",
-   "who": "Valentyna Tenus",
    "tshirt": null
   },
   {
@@ -552,17 +543,6 @@
    "ted": null,
    "fv": null,
    "who": "Camille Knight",
-   "tshirt": null,
-   "pod": "LL",
-   "theme": ""
-  },
-  {
-   "key": "WT-1215",
-   "name": "ACH Legal language for purchasing plan",
-   "status": "In Testing",
-   "ted": "2026-12-22",
-   "fv": "R10.01",
-   "who": "Valentyna Tenus",
    "tshirt": null,
    "pod": "LL",
    "theme": ""
@@ -1516,17 +1496,6 @@
    "theme": ""
   },
   {
-   "key": "WT-1215",
-   "name": "ACH Legal language for purchasing plan",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R10.01",
-   "ted": "2026-12-22",
-   "who": "Valentyna Tenus",
-   "theme": ""
-  },
-  {
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "pod": "LL",
@@ -2061,13 +2030,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25214",
-   "parentName": "ACH Legal Language for Purchasing a Plan - ACH Purchase Recurring Authorization at PMP purchase checkout",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-359",
-   "init": "ACH (Pay by Bank) Payment Option",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -2083,7 +2052,7 @@
    "prio": "2: Important",
    "created": "2026-12-18T11:03:59.152-0600",
    "resolved": "",
-   "due": "2026-12-22",
+   "due": "2026-12-23",
    "labels": [
     "product_prioritized",
     "subscription"
@@ -2189,8 +2158,38 @@
    "inits": []
   },
   {
+   "key": "PLANS-26352",
+   "name": "PMP - Subscription - ADD MEMBER - Coverage Level Upgrades Without Dependent Details or Purchase Completion",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T18:41:03.684-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26349",
-   "name": "PMP - Recurring payment amount does not match the recurring payment amount displayed in the ACH authorization form.",
+   "name": "PMP - Incorrect Recurring Payment Amount Displayed in ACH Purchase Authorization Form",
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
@@ -2207,13 +2206,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -2531,9 +2530,9 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -4946,6 +4945,84 @@
    "inits": []
   },
   {
+   "key": "PLANS-26344",
+   "name": "Member Portal-Stage- Payments-Manage Payment showing Plan with no Payment method",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-21T13:34:03.029-0600",
+   "resolved": "",
+   "due": "2026-12-22",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26334",
+   "name": "Member Portal-Add Member-Search Popup showed, Member doesn't exist in System",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:47:03.304-0600",
+   "resolved": "",
+   "due": "2026-12-23",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26330",
+   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:37:10.689-0600",
+   "resolved": "",
+   "due": "2026-12-22",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
+  {
    "key": "PLANS-26309",
    "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
    "pod": "LL",
@@ -4976,30 +5053,34 @@
    ]
   },
   {
-   "key": "PLANS-26238",
-   "name": "OneSmile: after SELECT LOCATION on a Washington office in Find a Dentist the address changes to /washington, so a reload or a shared link loses the purchase",
+   "key": "PLANS-26243",
+   "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
    "pod": "LL",
    "status": "PR Created",
    "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Ivan Yarymovych",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
-   "created": "2026-12-20T08:18:46.396-0600",
+   "created": "2026-12-21T03:45:02.046-0600",
    "resolved": "",
-   "due": "2026-12-22",
-   "labels": [],
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
-   "parentKey": "",
-   "parentName": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26146",
@@ -5089,34 +5170,30 @@
    "inits": []
   },
   {
-   "key": "PLANS-26243",
-   "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
+   "key": "PLANS-26238",
+   "name": "OneSmile: after SELECT LOCATION on a Washington office in Find a Dentist the address changes to /washington, so a reload or a shared link loses the purchase",
    "pod": "LL",
    "status": "PR Merged",
    "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Ivan Yarymovych",
    "prio": "3: Standard",
-   "created": "2026-12-21T03:45:02.046-0600",
+   "created": "2026-12-20T08:18:46.396-0600",
    "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
+   "due": "2026-12-22",
+   "labels": [],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "parentKey": "",
+   "parentName": "",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-26240",
@@ -5283,13 +5360,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5311,13 +5388,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5339,13 +5416,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5796,36 +5873,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-24726",
-   "name": "Plan Details PDF – Additional Person Amount Uses Annual Pricing When Subscription Type Is not annual. (Quarterly)",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-23T10:02:30.530-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-24519",
    "name": "Production - Android User/Edge Search Browser for One Smile",
    "pod": "LL",
@@ -6166,6 +6213,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24726",
+   "name": "Plan Details PDF – Additional Person Amount Uses Annual Pricing When Subscription Type Is not annual. (Quarterly)",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-10-23T10:02:30.530-0500",
+   "resolved": "2026-12-21T18:58:47.471-0600",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-26082",
    "name": "PMP - Add plan button not visible in Manage Patient for Monthly plans",
@@ -23030,57 +23107,10 @@
    "initKey": "WT-379",
    "init": "Bug Fix Container",
    "inits": []
-  },
-  {
-   "key": "PLANS-11098",
-   "name": "PDS - Accounting process - assigning a practice to users is missing some do to a date criteria",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": null,
-   "who": "Daryl Myrick",
-   "reporter": "Michael McNulty",
-   "prio": "3: Standard",
-   "created": "2025-12-10T15:07:01.668-0600",
-   "resolved": "2026-09-23T05:40:35.647-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   }
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-26344",
-   "name": "Member Portal-Stage- Payments-Manage Payment showing Plan with no Payment method",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-26334",
-   "name": "Member Portal-Add Member-Search Popup showed, Member doesn't exist in System",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vinita Thankur"
-  },
-  {
-   "key": "PLANS-26330",
-   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
-   "status": "In Development",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur"
-  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
