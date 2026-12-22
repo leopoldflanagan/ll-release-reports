@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:20:40+00:00",
+ "generated_at": "2026-12-22T15:25:37+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -428,7 +428,7 @@
   },
   {
    "key": "WT-1146",
-   "name": "DYN-Resend welcome email enhancement",
+   "name": "Resend welcome email enhancement",
    "status": "Requirements",
    "ted": null,
    "fv": null,
@@ -1376,7 +1376,7 @@
   },
   {
    "key": "WT-1146",
-   "name": "DYN-Resend welcome email enhancement",
+   "name": "Resend welcome email enhancement",
    "pod": "PLANS",
    "proj": "WT",
    "status": "Requirements",
@@ -1982,6 +1982,66 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26352",
+   "name": "PMP - Subscription - ADD MEMBER - Coverage Level Upgrades Without Dependent Details or Purchase Completion",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T18:41:03.684-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26349",
+   "name": "PMP - Incorrect Recurring Payment Amount Displayed in ACH Purchase Authorization Form",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T17:43:45.670-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
    "pod": "PLANS",
@@ -2185,66 +2245,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26352",
-   "name": "PMP - Subscription - ADD MEMBER - Coverage Level Upgrades Without Dependent Details or Purchase Completion",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T18:41:03.684-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26349",
-   "name": "PMP - Incorrect Recurring Payment Amount Displayed in ACH Purchase Authorization Form",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T17:43:45.670-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26347",
