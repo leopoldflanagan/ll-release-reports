@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:35:02+00:00",
+ "generated_at": "2026-12-22T20:40:20+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -1959,36 +1959,6 @@
   }
  ],
  "bugs": [
-  {
-   "key": "PLANS-26327",
-   "name": "Member Portal - ADD PLAN - Primary Member's Email Displayed Instead of New Adult Member's Email After purchase.",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T12:29:28.392-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
   {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
@@ -4831,30 +4801,34 @@
    "inits": []
   },
   {
-   "key": "PLANS-26330",
-   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
+   "key": "PLANS-26327",
+   "name": "Member Portal - ADD PLAN - Primary Member's Email Displayed Instead of New Adult Member's Email After purchase.",
    "pod": "LL",
    "status": "PR Created",
    "cat": "In Progress",
    "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
-   "created": "2026-12-21T12:37:10.689-0600",
+   "created": "2026-12-21T12:29:28.392-0600",
    "resolved": "",
-   "due": "2026-12-23",
-   "labels": [],
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26302",
@@ -5085,6 +5059,32 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26330",
+   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:37:10.689-0600",
+   "resolved": "",
+   "due": "2026-12-23",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
   },
   {
    "key": "PLANS-26316",
