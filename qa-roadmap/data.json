@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:48:49+00:00",
+ "generated_at": "2026-12-22T22:05:13+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -1986,124 +1986,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26356",
-   "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-22T09:20:29.620-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26322",
-   "name": "Member Portal - Subscription Payment Amount (then amount) not visible in purchase flow./ only showing First payment",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T12:14:49.471-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26319",
-   "name": "Member Portal - Subscription Plan Displays Annual Plan Start and End Dates During Purchase (Quarterly /Monthly)",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T12:07:42.996-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26313",
-   "name": "Member Portal - ADD PLAN - Incorrect Enrollment Fee and Due Today Amount Displayed for Subscription Plans",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:46:45.417-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
    "pod": "PLANS",
@@ -2128,36 +2010,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26305",
-   "name": "Member Portal - Subscription - Add Plan - Auto Renewal Legal Text Is Missing",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T10:40:24.283-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26223",
@@ -4853,6 +4705,32 @@
    "inits": []
   },
   {
+   "key": "PLANS-26330",
+   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:37:10.689-0600",
+   "resolved": "",
+   "due": "2026-12-23",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
+  {
    "key": "PLANS-26327",
    "name": "Member Portal - ADD PLAN - Primary Member's Email Displayed Instead of New Adult Member's Email After purchase.",
    "pod": "LL",
@@ -4883,6 +4761,64 @@
    ]
   },
   {
+   "key": "PLANS-26322",
+   "name": "Member Portal - Subscription Payment Amount (then amount) not visible in purchase flow./ only showing First payment",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:14:49.471-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26319",
+   "name": "Member Portal - Subscription Plan Displays Annual Plan Start and End Dates During Purchase (Quarterly /Monthly)",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:07:42.996-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26316",
    "name": "Member Portal - Subscription ADD PLAN -Required “Parent/Guardian Legal Authorization” Checkbox and Legal Text Incorrectly Displayed for Adult Members",
    "pod": "LL",
@@ -4894,6 +4830,66 @@
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
    "created": "2026-12-21T11:57:37.671-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26313",
+   "name": "Member Portal - ADD PLAN - Incorrect Enrollment Fee and Due Today Amount Displayed for Subscription Plans",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:46:45.417-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26305",
+   "name": "Member Portal - Subscription - Add Plan - Auto Renewal Legal Text Is Missing",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T10:40:24.283-0600",
    "resolved": "",
    "due": "",
    "labels": [
@@ -5143,32 +5139,6 @@
    ]
   },
   {
-   "key": "PLANS-26330",
-   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-21T12:37:10.689-0600",
-   "resolved": "",
-   "due": "2026-12-23",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
-  },
-  {
    "key": "PLANS-26243",
    "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
    "pod": "LL",
@@ -5399,6 +5369,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26356",
+   "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-22T09:20:29.620-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26309",
