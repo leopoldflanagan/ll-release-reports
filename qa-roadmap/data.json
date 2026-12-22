@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:48:54+00:00",
+ "generated_at": "2026-12-22T20:54:13+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -1960,6 +1960,36 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26356",
+   "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-22T09:20:29.620-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
    "pod": "PLANS",
@@ -2217,36 +2247,6 @@
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
-  },
-  {
-   "key": "PLANS-26356",
-   "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-22T09:20:29.620-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26347",
