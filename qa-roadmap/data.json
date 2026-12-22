@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:08:56+00:00",
+ "generated_at": "2026-12-22T20:10:58+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -1959,36 +1959,6 @@
   }
  ],
  "bugs": [
-  {
-   "key": "PLANS-26316",
-   "name": "Member Portal - Subscription ADD PLAN -Required “Parent/Guardian Legal Authorization” Checkbox and Legal Text Incorrectly Displayed for Adult Members",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:57:37.671-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
   {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
@@ -4885,6 +4855,36 @@
    "initKey": "WT-378",
    "init": "Tech Accelerants & Resilience Investments",
    "inits": []
+  },
+  {
+   "key": "PLANS-26316",
+   "name": "Member Portal - Subscription ADD PLAN -Required “Parent/Guardian Legal Authorization” Checkbox and Legal Text Incorrectly Displayed for Adult Members",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:57:37.671-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26302",
