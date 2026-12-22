@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:35:06+00:00",
+ "generated_at": "2026-12-22T15:48:49+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -2260,7 +2260,9 @@
    "created": "2026-12-22T09:20:29.620-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-26186",
@@ -5455,35 +5457,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26126",
-   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T05:30:04.161-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": []
-  },
-  {
    "key": "PLANS-26091",
    "name": "Plan Details PDF - Legal Text Always Displays 12-Month Period for Subscription Plans Instead of Actual Payment Term",
    "pod": "LL",
@@ -6157,6 +6130,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26126",
+   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T05:30:04.161-0600",
+   "resolved": "2026-12-22T09:37:00.703-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": []
+  },
   {
    "key": "PLANS-26165",
    "name": "PMP - Previous Plan Is Not Auto-Selected When Renewing a Cancelled Subscription Plan",
@@ -23073,35 +23075,6 @@
    "triage": "",
    "parentKey": "PLANS-22414",
    "parentName": "Plans 9.9 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23316",
-   "name": "PMP \\ Minimum Age restriction is not working as expected",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 22-26",
-   "who": "David Jones",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-09-22T01:56:14.417-0500",
-   "resolved": "2026-09-23T10:43:54.142-0500",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
