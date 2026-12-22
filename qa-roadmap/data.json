@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:54:13+00:00",
+ "generated_at": "2026-12-22T21:05:01+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -4857,6 +4857,36 @@
    ]
   },
   {
+   "key": "PLANS-26316",
+   "name": "Member Portal - Subscription ADD PLAN -Required “Parent/Guardian Legal Authorization” Checkbox and Legal Text Incorrectly Displayed for Adult Members",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:57:37.671-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26302",
    "name": "Member Portal - Subscription -Add Plan - UI Appears Narrowed and Does Not Utilize Available Screen Space",
    "pod": "LL",
@@ -5111,36 +5141,6 @@
    "initKey": "WT-378",
    "init": "Tech Accelerants & Resilience Investments",
    "inits": []
-  },
-  {
-   "key": "PLANS-26316",
-   "name": "Member Portal - Subscription ADD PLAN -Required “Parent/Guardian Legal Authorization” Checkbox and Legal Text Incorrectly Displayed for Adult Members",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:57:37.671-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26243",
