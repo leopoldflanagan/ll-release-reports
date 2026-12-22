@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:19:52+00:00",
+ "generated_at": "2026-12-22T20:35:02+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -5117,36 +5117,6 @@
    ]
   },
   {
-   "key": "PLANS-26309",
-   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:14:40.249-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26243",
    "name": "Member Portal - Plan Name Misaligned in Purchase Confirmation Message and Unwanted White Box Appears in Print View",
    "pod": "LL",
@@ -5377,6 +5347,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26309",
+   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:14:40.249-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26231",
@@ -23047,8 +23047,8 @@
   {
    "key": "PLANS-26377",
    "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
-   "status": "Backlog",
-   "who": "Unassigned",
+   "status": "In Development",
+   "who": "Valentyna Tenus",
    "reporter": "Vinita Thankur"
   },
   {
