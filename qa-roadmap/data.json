@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:28:12+00:00",
+ "generated_at": "2026-12-22T17:34:55+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -4833,32 +4833,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26344",
-   "name": "Member Portal-Stage- Payments-Manage Payment showing Plan with no Payment method",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-21T13:34:03.029-0600",
-   "resolved": "",
-   "due": "2026-12-22",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26338",
    "name": "CSP \\ Cannot verify \"interval saves as Annual\" when changing to Legacy prepaid - no interval field is shown after save",
    "pod": "LL",
@@ -5091,6 +5065,32 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26344",
+   "name": "Member Portal-Stage- Payments-Manage Payment showing Plan with no Payment method",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-21T13:34:03.029-0600",
+   "resolved": "",
+   "due": "2026-12-22",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-26334",
