@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:34:29+00:00",
+ "generated_at": "2026-12-22T23:48:47+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -23089,6 +23089,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26383",
+   "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya"
+  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
