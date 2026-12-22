@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:09:37+00:00",
+ "generated_at": "2026-12-22T16:21:00+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -4141,6 +4141,34 @@
    "inits": []
   },
   {
+   "key": "PLANS-26359",
+   "name": "Auto-renewal checks IsSold instead of IsRenewed on BenefitPolicyOrganizations",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Chris Rubio",
+   "prio": "3: Standard",
+   "created": "2026-12-22T10:04:47.500-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26075",
    "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
    "pod": "PLANS",
@@ -5700,37 +5728,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-24872",
-   "name": "PMP plans - Support info visible in the membership agreement",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-28T13:13:08.290-0500",
-   "resolved": "",
-   "due": "2026-12-22",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-24869",
    "name": "Plan Transactions - Source Displayed as \"Unknown\" for Smile health and Custom Portal Purchases (Essential Smile / One Smile / DCA)",
    "pod": "LL",
@@ -6130,6 +6127,37 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-24872",
+   "name": "PMP plans - Support info visible in the membership agreement",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-10-28T13:13:08.290-0500",
+   "resolved": "2026-12-22T10:17:27.089-0600",
+   "due": "2026-12-22",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26126",
    "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
@@ -23085,13 +23113,6 @@
  ],
  "closed_days": 90,
  "nopod": [
-  {
-   "key": "PLANS-26359",
-   "name": "Auto-renewal checks IsSold instead of IsRenewed on BenefitPolicyOrganizations",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Chris Rubio"
-  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
