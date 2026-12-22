@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:48:56+00:00",
+ "generated_at": "2026-12-22T18:10:35+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -2162,6 +2162,34 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26376",
+   "name": "Member Portal/PMP - Membership Card Print – \"Paid Through\" Label Displayed as \"End Date\"",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-22T11:48:52.861-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24176",
+   "parentName": "[2] Payment Term on Plan Overview - Charge-schedule semantics",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
    "inits": []
   },
   {
@@ -23065,6 +23093,20 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26381",
+   "name": "Member Portal-Stage-Membership Card dropdown-Filtering not working-Printing for all members in PDF",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
+  {
+   "key": "PLANS-26377",
+   "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vinita Thankur"
+  },
   {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
