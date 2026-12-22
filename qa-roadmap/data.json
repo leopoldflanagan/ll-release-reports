@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:34:48+00:00",
+ "generated_at": "2026-12-22T14:48:48+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -5427,34 +5427,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26199",
-   "name": "PMP - Ad hoc - BROKEN - Error Displayed When ADD Plan from manage patient.",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-17T09:18:39.171-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26165",
    "name": "PMP - Previous Plan Is Not Auto-Selected When Renewing a Cancelled Subscription Plan",
    "pod": "LL",
@@ -6186,6 +6158,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26199",
+   "name": "PMP - Ad hoc - BROKEN - Error Displayed When ADD Plan from manage patient.",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-17T09:18:39.171-0600",
+   "resolved": "2026-12-22T08:45:20.347-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26146",
    "name": "Smile Health - Blocker- Unable to purchase subscription plans - getting an error",
