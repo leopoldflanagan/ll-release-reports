@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:35:17+00:00",
+ "generated_at": "2026-12-22T13:48:59+00:00",
  "today": "2026-12-22",
  "features": [
   {
@@ -69,7 +69,7 @@
    "key": "WT-1295",
    "name": "Portal restrictions: Smile Health Portal and SGDP Portal",
    "status": "In Development",
-   "ted": "2026-12-29",
+   "ted": "2026-12-30",
    "fv": "R10.02",
    "who": "Denys Kernychnyi",
    "tshirt": null
@@ -573,7 +573,7 @@
    "key": "WT-1295",
    "name": "Portal restrictions: Smile Health Portal and SGDP Portal",
    "status": "In Development",
-   "ted": "2026-12-29",
+   "ted": "2026-12-30",
    "fv": "R10.02",
    "who": "Denys Kernychnyi",
    "tshirt": null,
@@ -1524,7 +1524,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.02",
-   "ted": "2026-12-29",
+   "ted": "2026-12-30",
    "who": "Denys Kernychnyi",
    "theme": ""
   },
@@ -2141,7 +2141,7 @@
    "prio": "3: Standard",
    "created": "2026-07-29T12:11:02.632-0500",
    "resolved": "",
-   "due": "2026-12-22",
+   "due": "2026-12-23",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -2258,7 +2258,7 @@
    "prio": "3: Standard",
    "created": "2026-12-21T13:22:05.287-0600",
    "resolved": "",
-   "due": "",
+   "due": "2026-12-23",
    "labels": [
     "subscription"
    ],
@@ -4943,32 +4943,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26334",
-   "name": "Member Portal-Add Member-Search Popup showed, Member doesn't exist in System",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-21T12:47:03.304-0600",
-   "resolved": "",
-   "due": "2026-12-23",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26330",
    "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
    "pod": "LL",
@@ -5161,6 +5135,32 @@
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26334",
+   "name": "Member Portal-Add Member-Search Popup showed, Member doesn't exist in System",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-21T12:47:03.304-0600",
+   "resolved": "",
+   "due": "2026-12-23",
+   "labels": [],
+   "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
