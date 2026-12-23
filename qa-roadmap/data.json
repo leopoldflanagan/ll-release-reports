@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:19:11+00:00",
+ "generated_at": "2026-12-23T19:34:55+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -2234,7 +2234,7 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.02",
    "sprint": null,
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
@@ -2242,16 +2242,18 @@
    "created": "2026-12-23T12:39:28.231-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -3845,13 +3847,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -4620,13 +4622,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -5434,13 +5436,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -5464,13 +5466,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "initKey": "",
+   "init": "",
    "inits": [
     "Subscription"
    ]
