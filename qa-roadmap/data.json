@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:41:07+00:00",
+ "generated_at": "2026-12-23T20:46:44+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -4572,37 +4572,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26387",
-   "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-23T11:06:18.746-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26381",
    "name": "Member Portal-Stage-Membership Card dropdown-Filtering not working-Printing for all members in PDF",
    "pod": "LL",
@@ -4801,6 +4770,37 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26387",
+   "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-23T11:06:18.746-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26384",
@@ -22867,35 +22867,6 @@
    "due": "2026-09-25",
    "labels": [
     "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-22410",
-   "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23449",
-   "name": "PMP/Waivefam/Error is displayed on ADD PLAN for a member with a tiered plan with max members",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 22-26",
-   "who": "Mykyta Moroz",
-   "reporter": "Vivienne Chawande",
-   "prio": "2: Important",
-   "created": "2026-09-23T15:45:43.225-0500",
-   "resolved": "2026-09-24T15:43:15.326-0500",
-   "due": "2026-09-25",
-   "labels": [
-    "group2_migration",
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
