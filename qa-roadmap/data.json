@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:48:50+00:00",
+ "generated_at": "2026-12-23T23:08:13+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -22886,7 +22886,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26396",
+   "name": "CSP \\ Auto-renew toggle is not displayed on the plan screen after selling a subscription plan",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 21–27",
