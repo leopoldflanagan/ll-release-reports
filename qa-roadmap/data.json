@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:07:56+00:00",
+ "generated_at": "2026-12-23T17:19:11+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -587,7 +587,7 @@
   {
    "key": "WT-1328",
    "name": "Migrate Remaining Purchase Portals Off Legacy Treatment & Sales",
-   "status": "In Development",
+   "status": "In Testing",
    "ted": "2026-12-25",
    "fv": "R10.02",
    "who": "Ivan Yarymovych",
@@ -1504,7 +1504,7 @@
    "name": "Migrate Remaining Purchase Portals Off Legacy Treatment & Sales",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "In Development",
+   "status": "In Testing",
    "fv": "R10.02",
    "ted": "2026-12-25",
    "who": "Ivan Yarymovych",
@@ -1898,6 +1898,34 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26384",
+   "name": "PMP - Subscription Charge Purchase Type Displays as \"Renewal\" on Receipt but \"Subscription Charge\" in Transactions",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-23T10:38:51.288-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26377",
    "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
    "pod": "LL",
@@ -2107,6 +2135,39 @@
    ]
   },
   {
+   "key": "PLANS-26040",
+   "name": "Member Portal - Purchase receipts (ACH) opened a blank page for plans purchased via PMP",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": null,
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-10T08:58:12.066-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-25236",
    "name": "Production issue on the Auto retry for failed claims",
    "pod": "PLANS",
@@ -2196,8 +2257,8 @@
    "inits": []
   },
   {
-   "key": "PLANS-26384",
-   "name": "PMP - Subscription Charge Purchase Type Displays as \"Renewal\" on Receipt but \"Subscription Charge\" in Transactions",
+   "key": "PLANS-26387",
+   "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
@@ -2206,7 +2267,7 @@
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
-   "created": "2026-12-23T10:38:51.288-0600",
+   "created": "2026-12-23T11:06:18.746-0600",
    "resolved": "",
    "due": "",
    "labels": [],
@@ -3815,39 +3876,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26040",
-   "name": "Member Portal - Purchase receipts (ACH) opened a blank page for plans purchased via PMP",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-10T08:58:12.066-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22873,15 +22901,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26387",
-   "name": "PMP - getting a 400 error when pay now",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 21–27",
