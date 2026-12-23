@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:20:27+00:00",
+ "generated_at": "2026-12-23T16:21:19+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -1897,38 +1897,6 @@
   }
  ],
  "bugs": [
-  {
-   "key": "PLANS-26383",
-   "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Hazel Loya",
-   "prio": "2: Important",
-   "created": "2026-12-22T17:45:19.715-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
   {
    "key": "PLANS-26377",
    "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
@@ -4613,7 +4581,9 @@
    "created": "2026-12-22T12:06:45.744-0600",
    "resolved": "",
    "due": "2026-12-23",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25709",
@@ -5384,6 +5354,38 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26383",
+   "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Hazel Loya",
+   "prio": "2: Important",
+   "created": "2026-12-22T17:45:19.715-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26356",
