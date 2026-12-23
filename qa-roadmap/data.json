@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:48:50+00:00",
+ "generated_at": "2026-12-23T21:08:04+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -22882,7 +22882,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26394",
+   "name": "CSP \\ Cannot verify next charge for a subscription plan",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 21–27",
