@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:48:53+00:00",
+ "generated_at": "2026-12-23T15:08:33+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -3816,6 +3816,67 @@
    "inits": []
   },
   {
+   "key": "PLANS-26383",
+   "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya",
+   "prio": "2: Important",
+   "created": "2026-12-22T17:45:19.715-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26237",
+   "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Unassigned",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-12-20T03:39:25.808-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26075",
    "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
    "pod": "PLANS",
@@ -4685,11 +4746,13 @@
    "sprint": "Plans Pod 2-Sprint 29-26",
    "who": "Valentyna Tenus",
    "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-21T12:37:10.689-0600",
    "resolved": "",
    "due": "2026-12-23",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-25704",
@@ -22916,22 +22979,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26383",
-   "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Hazel Loya"
-  },
-  {
-   "key": "PLANS-26237",
-   "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Ivan Yarymovych"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 21–27",
