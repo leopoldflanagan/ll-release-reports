@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:20:50+00:00",
+ "generated_at": "2026-12-23T17:34:52+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -1900,7 +1900,7 @@
   {
    "key": "PLANS-26384",
    "name": "PMP - Subscription Charge Purchase Type Displays as \"Renewal\" on Receipt but \"Subscription Charge\" in Transactions",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.02",
@@ -1911,7 +1911,10 @@
    "created": "2026-12-23T10:38:51.288-0600",
    "resolved": "",
    "due": "",
-   "labels": [],
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-26186",
@@ -2255,34 +2258,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26387",
-   "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-23T11:06:18.746-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26205",
@@ -3852,6 +3827,37 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26387",
+   "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-23T11:06:18.746-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26075",
