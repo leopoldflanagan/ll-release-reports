@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:08:04+00:00",
+ "generated_at": "2026-12-23T21:19:20+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -2229,36 +2229,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26391",
-   "name": "PMP - Pay Now Button Is Disabled and Due Amount Is Not Visible for an Overdue Monthly Subscription Plan",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-23T12:39:28.231-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26205",
    "name": "PMP - ADD MEMBER - Only Primary ACH Bank Account Is Visible Instead of All Saved ACH Accounts",
    "pod": "LL",
@@ -3826,6 +3796,38 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26391",
+   "name": "PMP - Pay Now Button Is Disabled and Due Amount Is Not Visible for an Overdue Monthly Subscription Plan",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-23T12:39:28.231-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26075",
@@ -5952,6 +5954,37 @@
    "inits": []
   },
   {
+   "key": "PLANS-26126",
+   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
+   "pod": "PLANS",
+   "status": "WAITING REVIEW",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-15T05:30:04.161-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-24108",
    "name": "Member portal - Coverage Level Ranking is not honoured when displaying plans (feature)",
    "pod": "LL",
@@ -6294,37 +6327,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26126",
-   "name": "PMP - Subscription Annual Plan Allows Adding an Additional Member for $0",
-   "pod": "PLANS",
-   "status": "Ready Prod",
-   "cat": "Done",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-15T05:30:04.161-0600",
-   "resolved": "2026-12-22T09:37:00.703-0600",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26165",
