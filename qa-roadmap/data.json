@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:35:05+00:00",
+ "generated_at": "2026-12-23T15:49:01+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -462,7 +462,7 @@
   {
    "key": "WT-1190",
    "name": "Enhancement Receipts & WF Emails to carry logo of plan or Name of Office",
-   "status": "Ready for Development",
+   "status": "In Development",
    "ted": "2027-01-15",
    "fv": "R10.02",
    "who": "Daniel Marineni",
@@ -1401,7 +1401,7 @@
    "name": "Enhancement Receipts & WF Emails to carry logo of plan or Name of Office",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Ready for Development",
+   "status": "In Development",
    "fv": "R10.02",
    "ted": "2027-01-15",
    "who": "Daniel Marineni",
@@ -2016,6 +2016,36 @@
    ]
   },
   {
+   "key": "PLANS-26347",
+   "name": "PMP - Add Plan for subscription is showing only annual plans",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Hazel Loya",
+   "prio": "3: Standard",
+   "created": "2026-12-21T15:58:30.988-0600",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
    "pod": "PLANS",
@@ -2134,6 +2164,37 @@
    ]
   },
   {
+   "key": "PLANS-26168",
+   "name": "CSP - 'Billing Date' Is Incorrectly Used as the 'Plan End Date (Paid Through Date)' for Subscription Plans",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-16T11:12:00.953-0600",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-25236",
    "name": "Production issue on the Auto retry for failed claims",
    "pod": "PLANS",
@@ -2223,36 +2284,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26347",
-   "name": "PMP - Add Plan for subscription is showing only annual plans",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Dima Shtympel",
-   "reporter": "Hazel Loya",
-   "prio": "3: Standard",
-   "created": "2026-12-21T15:58:30.988-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26205",
    "name": "PMP - ADD MEMBER - Only Primary ACH Bank Account Is Visible Instead of All Saved ACH Accounts",
    "pod": "LL",
@@ -2279,37 +2310,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26168",
-   "name": "PMP - 'Billing Date' Is Incorrectly Used as the 'Plan End Date (Paid Through Date)' for Subscription Plans",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-16T11:12:00.953-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-25826",
@@ -3658,7 +3658,7 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.02",
    "sprint": "LL-Sprint 19-26",
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
@@ -3687,7 +3687,7 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.02",
    "sprint": "LL-Sprint 19-26",
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
@@ -3716,7 +3716,7 @@
    "pod": "LL",
    "status": "Backlog",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.02",
    "sprint": "LL-Sprint 19-26",
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
@@ -3919,7 +3919,7 @@
    "pod": "LL",
    "status": "Ready for Development",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.02",
    "sprint": null,
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
@@ -4228,7 +4228,7 @@
    "pod": "LL",
    "status": "Ready for Development",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.02",
    "sprint": null,
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
@@ -4257,7 +4257,7 @@
    "pod": "LL",
    "status": "Ready for Development",
    "cat": "To Do",
-   "fv": null,
+   "fv": "R10.02",
    "sprint": null,
    "who": "Dima Shtympel",
    "reporter": "Anuradhi Wickramasinghe",
@@ -5604,7 +5604,7 @@
    "prio": "1: Urgent",
    "created": "2026-12-17T10:19:41.158-0600",
    "resolved": "",
-   "due": "2026-12-18",
+   "due": "",
    "labels": [
     "product_prioritized"
    ],
@@ -5906,7 +5906,7 @@
    "prio": "3: Standard",
    "created": "2026-10-08T09:59:32.733-0500",
    "resolved": "",
-   "due": "2026-12-17",
+   "due": "",
    "labels": [
     "group2_migration",
     "product_prioritized"
