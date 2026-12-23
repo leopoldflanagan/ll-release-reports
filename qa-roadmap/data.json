@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:21:19+00:00",
+ "generated_at": "2026-12-23T16:35:21+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -1982,32 +1982,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-26308",
-   "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Brianna Hill",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:07:07.628-0600",
-   "resolved": "",
-   "due": "2026-12-24",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-26237",
@@ -4624,6 +4598,32 @@
    "inits": []
   },
   {
+   "key": "PLANS-26308",
+   "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Brianna Hill",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:07:07.628-0600",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26136",
    "name": "PMP - Renew Button Is Visible Even When an Active and Future Subscription Plan Already Exists, Resulting in an Error",
    "pod": "LL",
@@ -5261,38 +5261,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26105",
-   "name": "PMP - ADD ANOTHER PLAN- Additional Plan Discount Does Not Included for Subscription plans",
-   "pod": "PLANS",
-   "status": "On Hold",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-11T12:37:46.263-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -6114,6 +6082,38 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26105",
+   "name": "PMP - ADD ANOTHER PLAN- Additional Plan Discount Does Not Included for Subscription plans",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-11T12:37:46.263-0600",
+   "resolved": "2026-12-23T10:22:49.375-0600",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-24004",
    "name": "Member Portal - Inconsistent Font Sizes/Styles/ link colors in Legal Consent Section",
