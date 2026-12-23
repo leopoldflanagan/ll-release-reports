@@ -55,6 +55,14 @@ INITIATIVES = {
     "Subscription": ["WT-981", "WT-1277", "WT-1314"],
 }
 
+# A bug carrying one of these labels is also tagged with the initiative, even
+# when its parent is a bug-container epic (e.g. "Plans - P3 / P4 Bugs") and it
+# has no link to the Features above. QA labels every Subscription bug, so the
+# label is the most reliable signal. Matching is case-insensitive.
+INITIATIVE_LABELS = {
+    "Subscription": ["subscription"],
+}
+
 # Camille: P3/P4 bugs should hang under this epic ("LL - Low Prior Bugs").
 # We flag bugs NOT linked to it so they can be actioned.
 LOWPRIO_EPIC = "PLANS-20751"
@@ -414,7 +422,10 @@ def attach_initiative_tags(*bug_lists, scopes=None):
     for lst in bug_lists:
         for b in lst:
             near = {b["key"], b.get("parentKey") or ""} | set(b.get("linkKeys") or [])
-            b["inits"] = [name for name, sc in scopes.items() if near & sc]
+            labels = {(l or "").lower() for l in (b.get("labels") or [])}
+            b["inits"] = [name for name, sc in scopes.items()
+                          if near & sc
+                          or labels & {l.lower() for l in INITIATIVE_LABELS.get(name, [])}]
             b.pop("linkKeys", None)   # only needed for the match; keep data.json lean
     for name, sc in scopes.items():
         n = sum(1 for lst in bug_lists for b in lst if name in b["inits"])
