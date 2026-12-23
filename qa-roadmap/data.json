@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:35:15+00:00",
+ "generated_at": "2026-12-23T20:41:07+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -4603,37 +4603,6 @@
    ]
   },
   {
-   "key": "PLANS-26384",
-   "name": "PMP - Subscription Charge Purchase Type Displays as \"Renewal\" on Receipt but \"Subscription Charge\" in Transactions",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-23T10:38:51.288-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26381",
    "name": "Member Portal-Stage-Membership Card dropdown-Filtering not working-Printing for all members in PDF",
    "pod": "LL",
@@ -4832,6 +4801,37 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26384",
+   "name": "PMP - Subscription Charge Purchase Type Displays as \"Renewal\" on Receipt but \"Subscription Charge\" in Transactions",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-23T10:38:51.288-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26359",
