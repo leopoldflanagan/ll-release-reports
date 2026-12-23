@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:10:07+00:00",
+ "generated_at": "2026-12-23T16:20:27+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -37,24 +37,6 @@
    "fv": "R10.02",
    "who": "Daniel Marineni",
    "tshirt": "Moderate"
-  },
-  {
-   "key": "WT-1212",
-   "name": "Ambetter Plan Design",
-   "status": "On Hold",
-   "ted": null,
-   "fv": null,
-   "who": "Daniel Marineni",
-   "tshirt": null
-  },
-  {
-   "key": "WT-1213",
-   "name": "Ambetter Site",
-   "status": "On Hold",
-   "ted": null,
-   "fv": null,
-   "who": "Camille Knight",
-   "tshirt": null
   },
   {
    "key": "WT-1284",
@@ -512,28 +494,6 @@
    "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
-   "theme": ""
-  },
-  {
-   "key": "WT-1212",
-   "name": "Ambetter Plan Design",
-   "status": "On Hold",
-   "ted": null,
-   "fv": null,
-   "who": "Daniel Marineni",
-   "tshirt": null,
-   "pod": "LL",
-   "theme": ""
-  },
-  {
-   "key": "WT-1213",
-   "name": "Ambetter Site",
-   "status": "On Hold",
-   "ted": null,
-   "fv": null,
-   "who": "Camille Knight",
-   "tshirt": null,
-   "pod": "LL",
    "theme": ""
   },
   {
@@ -1452,28 +1412,6 @@
    "theme": ""
   },
   {
-   "key": "WT-1212",
-   "name": "Ambetter Plan Design",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "On Hold",
-   "fv": null,
-   "ted": null,
-   "who": "Daniel Marineni",
-   "theme": ""
-  },
-  {
-   "key": "WT-1213",
-   "name": "Ambetter Site",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "On Hold",
-   "fv": null,
-   "ted": null,
-   "who": "Camille Knight",
-   "theme": ""
-  },
-  {
    "key": "WT-1284",
    "name": "Member Portal renewal on the shared Purchase-Widget",
    "pod": "LL",
@@ -1959,6 +1897,38 @@
   }
  ],
  "bugs": [
+  {
+   "key": "PLANS-26383",
+   "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Hazel Loya",
+   "prio": "2: Important",
+   "created": "2026-12-22T17:45:19.715-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-26377",
    "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
@@ -3851,38 +3821,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26383",
-   "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Unassigned",
-   "reporter": "Hazel Loya",
-   "prio": "2: Important",
-   "created": "2026-12-22T17:45:19.715-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26075",
