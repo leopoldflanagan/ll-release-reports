@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:23:44+00:00",
+ "generated_at": "2026-12-23T15:35:05+00:00",
  "today": "2026-12-23",
  "features": [
   {
@@ -2042,6 +2042,35 @@
    "inits": []
   },
   {
+   "key": "PLANS-26237",
+   "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-12-20T03:39:25.808-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26223",
    "name": "PMP - Incorrect ACH Authorization Form Displayed When Adding a New ACH Auto-Renewal Payment Method from Plan Overview.",
    "pod": "LL",
@@ -3856,35 +3885,6 @@
    ]
   },
   {
-   "key": "PLANS-26237",
-   "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Unassigned",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-12-20T03:39:25.808-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26075",
    "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
    "pod": "PLANS",
@@ -4811,7 +4811,7 @@
    "pod": "PLANS",
    "status": "PR Created",
    "cat": "In Progress",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "sprint": "Plans Pod 2-Sprint 29-26",
    "who": "Dima Shtympel",
    "reporter": "Vivienne Chawande",
@@ -22959,35 +22959,6 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-22144",
-   "name": "One Smile – Only one plan is displayed on the Custom Website",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 22-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Mireya Alvarez",
-   "prio": "2: Important",
-   "created": "2026-08-31T14:37:06.861-0500",
-   "resolved": "2026-09-24T10:24:27.365-0500",
-   "due": "2026-09-24",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container",
    "inits": []
   }
  ],
