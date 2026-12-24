@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:48:42+00:00",
+ "generated_at": "2026-12-24T18:10:39+00:00",
  "today": "2026-12-24",
  "features": [
   {
@@ -22889,7 +22889,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26399",
+   "name": "CSP \\ Individual Plus Monthly sale fails with 409 Conflict \"Sequence contains no elements\"",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 21–27",
