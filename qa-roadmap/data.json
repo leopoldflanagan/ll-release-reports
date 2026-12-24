@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:09:31+00:00",
+ "generated_at": "2026-12-24T16:19:47+00:00",
  "today": "2026-12-24",
  "features": [
   {
@@ -4422,36 +4422,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26376",
-   "name": "Member Portal/PMP - Membership Card Print – \"Paid Through\" Label Displayed as \"End Date\"",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-22T11:48:52.861-0600",
-   "resolved": "",
-   "due": "2026-12-28",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24176",
-   "parentName": "[2] Payment Term on Plan Overview - Charge-schedule semantics",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26330",
    "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
    "pod": "LL",
@@ -4741,6 +4711,36 @@
    "initKey": "WT-378",
    "init": "Tech Accelerants & Resilience Investments",
    "inits": []
+  },
+  {
+   "key": "PLANS-26376",
+   "name": "Member Portal/PMP - Membership Card Print – \"Paid Through\" Label Displayed as \"End Date\"",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-22T11:48:52.861-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24176",
+   "parentName": "[2] Payment Term on Plan Overview - Charge-schedule semantics",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26359",
