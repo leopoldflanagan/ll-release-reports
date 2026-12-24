@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:21:44+00:00",
+ "generated_at": "2026-12-24T18:34:57+00:00",
  "today": "2026-12-24",
  "features": [
   {
@@ -3737,35 +3737,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26398",
-   "name": "PDS Refunds - SAGA Card Issue",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Unassigned",
-   "reporter": "Camille Knight",
-   "prio": "2: Important",
-   "created": "2026-12-24T08:35:16.973-0600",
-   "resolved": "",
-   "due": "2026-12-24",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26396",
    "name": "CSP \\ Auto-renew toggle is not displayed on the plan screen after selling a subscription plan",
    "pod": "PLANS",
@@ -4648,6 +4619,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26398",
+   "name": "PDS Refunds - SAGA Card Issue",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Chris Rubio",
+   "reporter": "Camille Knight",
+   "prio": "2: Important",
+   "created": "2026-12-24T08:35:16.973-0600",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
