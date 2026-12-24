@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:19:38+00:00",
+ "generated_at": "2026-12-24T13:35:03+00:00",
  "today": "2026-12-24",
  "features": [
   {
@@ -4510,34 +4510,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26381",
-   "name": "Member Portal-Stage-Membership Card dropdown-Filtering not working-Printing for all members in PDF",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-22T12:06:45.744-0600",
-   "resolved": "",
-   "due": "2026-12-23",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25709",
-   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
-  },
-  {
    "key": "PLANS-26376",
    "name": "Member Portal/PMP - Membership Card Print – \"Paid Through\" Label Displayed as \"End Date\"",
    "pod": "PLANS",
@@ -4742,6 +4714,34 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26381",
+   "name": "Member Portal-Stage-Membership Card dropdown-Filtering not working-Printing for all members in PDF",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-22T12:06:45.744-0600",
+   "resolved": "",
+   "due": "2026-12-23",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25709",
+   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
   },
   {
    "key": "PLANS-26359",
