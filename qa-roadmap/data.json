@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T23:49:00+00:00",
- "today": "2026-12-23",
+ "generated_at": "2026-12-24T12:12:41+00:00",
+ "today": "2026-12-24",
  "features": [
   {
    "key": "WT-1021",
@@ -1924,36 +1924,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26376",
-   "name": "Member Portal/PMP - Membership Card Print – \"Paid Through\" Label Displayed as \"End Date\"",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-22T11:48:52.861-0600",
-   "resolved": "",
-   "due": "2026-12-24",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24176",
-   "parentName": "[2] Payment Term on Plan Overview - Charge-schedule semantics",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26347",
    "name": "PMP - Add Plan for subscription is showing only annual plans",
    "pod": "PLANS",
@@ -1966,7 +1936,7 @@
    "prio": "2: Important",
    "created": "2026-12-21T15:58:30.988-0600",
    "resolved": "",
-   "due": "2026-12-24",
+   "due": "",
    "labels": [
     "product_prioritized",
     "subscription"
@@ -2089,7 +2059,7 @@
    "prio": "3: Standard",
    "created": "2026-12-16T11:12:00.953-0600",
    "resolved": "",
-   "due": "2026-12-24",
+   "due": "",
    "labels": [
     "product_prioritized",
     "subscription"
@@ -2106,39 +2076,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-26040",
-   "name": "Member Portal - Purchase receipts (ACH) opened a blank page for plans purchased via PMP",
-   "pod": "LL",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-10T08:58:12.066-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25843",
-   "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-25236",
@@ -2187,6 +2124,35 @@
     "group1_migration",
     "group2_migration",
     "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-24624",
+   "name": "Plan Details PDF - Sent via Email Does Not Match Downloaded PDF - Missing Additional Benefits, Legal Text, and Incorrect Fee Information",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-10-19T16:52:47.011-0500",
+   "resolved": "",
+   "due": "2026-12-25",
+   "labels": [
+    "group1_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -3829,38 +3795,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26391",
-   "name": "PMP - Pay Now Button Is Disabled and Due Amount Is Not Visible for an Overdue Monthly Subscription Plan",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-23T12:39:28.231-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26075",
    "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
    "pod": "PLANS",
@@ -3868,7 +3802,7 @@
    "cat": "To Do",
    "fv": null,
    "sprint": null,
-   "who": "Unassigned",
+   "who": "Petro Yarish",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
    "created": "2026-12-11T05:02:27.861-0600",
@@ -4166,35 +4100,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-24624",
-   "name": "Plan Details PDF - Sent via Email Does Not Match Downloaded PDF - Missing Additional Benefits, Legal Text, and Incorrect Fee Information",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-19T16:52:47.011-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-24621",
    "name": "Plan Details PDF - Coverage Level Name Not Displayed for Ad Hoc Plans (Perio/Prophy/Child)",
    "pod": "LL",
@@ -4373,12 +4278,12 @@
   {
    "key": "PLANS-23527",
    "name": "ACH - Broken - Print purchase Receipt from CSP Throws an exception error",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "Ready for Development",
    "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "3: Standard",
    "created": "2026-09-24T15:59:11.267-0500",
@@ -4633,6 +4538,36 @@
    "inits": []
   },
   {
+   "key": "PLANS-26376",
+   "name": "Member Portal/PMP - Membership Card Print – \"Paid Through\" Label Displayed as \"End Date\"",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-22T11:48:52.861-0600",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24176",
+   "parentName": "[2] Payment Term on Plan Overview - Charge-schedule semantics",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26330",
    "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
    "pod": "LL",
@@ -4716,64 +4651,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-24631",
-   "name": "Plan Details - When Admin fee is $0, the PDF still displays the disclaimer \"††Includes a one-time, nonrefundable administration fee.\"",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Dima Shtympel",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "4: Low",
-   "created": "2026-10-20T10:33:52.806-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23008",
-   "name": "DCA/Logo missing in the Plan Purchase PDF receipt",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Dima Shtympel",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-09-15T11:07:49.809-0500",
-   "resolved": "",
-   "due": "2026-12-24",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-22891",
@@ -5143,7 +5020,7 @@
    "prio": "3: Standard",
    "created": "2026-12-21T10:28:15.639-0600",
    "resolved": "",
-   "due": "2026-12-23",
+   "due": "",
    "labels": [
     "subscription"
    ],
@@ -5159,6 +5036,97 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26040",
+   "name": "Member Portal - Purchase receipts (ACH) opened a blank page for plans purchased via PMP",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-10T08:58:12.066-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25843",
+   "parentName": "[R10.01] Release Prep Work",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-24631",
+   "name": "Plan Details - When Admin fee is $0, the PDF still displays the disclaimer \"††Includes a one-time, nonrefundable administration fee.\"",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "4: Low",
+   "created": "2026-10-20T10:33:52.806-0500",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group2_migration",
+    "product_prioritized"
+   ],
+   "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-23008",
+   "name": "DCA/Logo missing in the Plan Purchase PDF receipt",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-09-15T11:07:49.809-0500",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-26352",
@@ -5423,6 +5391,38 @@
    "inits": []
   },
   {
+   "key": "PLANS-26391",
+   "name": "PMP - Pay Now Button Is Disabled and Due Amount Is Not Visible for an Overdue Monthly Subscription Plan",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-23T12:39:28.231-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26383",
    "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
    "pod": "LL",
@@ -5515,34 +5515,6 @@
    ]
   },
   {
-   "key": "PLANS-26231",
-   "name": "Member Portal-Stage-Add Primary again in same Plan-UI should display validation Message",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-18T13:09:00.261-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26227",
    "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
    "pod": "LL",
@@ -5564,34 +5536,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26226",
-   "name": "Member Portal-Stage-Add Member showing $0 cost in Plan Summary on Applicant page",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-18T12:46:32.632-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -6212,6 +6156,62 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26226",
+   "name": "Member Portal-Stage-Add Member showing $0 cost in Plan Summary on Applicant page",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-18T12:46:32.632-0600",
+   "resolved": "2026-12-24T00:30:10.553-0600",
+   "due": "2026-12-21",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26231",
+   "name": "Member Portal-Stage-Add Primary again in same Plan-UI should display validation Message",
+   "pod": "LL",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-18T13:09:00.261-0600",
+   "resolved": "2026-12-24T00:23:13.402-0600",
+   "due": "2026-12-21",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26238",
    "name": "OneSmile: after SELECT LOCATION on a Washington office in Find a Dentist the address changes to /washington, so a reload or a shared link loses the purchase",
