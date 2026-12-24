@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:48:48+00:00",
+ "generated_at": "2026-12-24T20:08:49+00:00",
  "today": "2026-12-24",
  "features": [
   {
@@ -4656,35 +4656,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26398",
-   "name": "PDS Refunds - SAGA Card Issue",
-   "pod": "PLANS",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Chris Rubio",
-   "reporter": "Camille Knight",
-   "prio": "2: Important",
-   "created": "2026-12-24T08:35:16.973-0600",
-   "resolved": "",
-   "due": "2026-12-24",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26387",
    "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
    "pod": "LL",
@@ -5445,6 +5416,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26398",
+   "name": "PDS Refunds - SAGA Card Issue",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Chris Rubio",
+   "reporter": "Camille Knight",
+   "prio": "2: Important",
+   "created": "2026-12-24T08:35:16.973-0600",
+   "resolved": "",
+   "due": "2026-12-24",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
