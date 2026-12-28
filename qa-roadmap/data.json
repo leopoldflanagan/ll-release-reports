@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:19:30+00:00",
+ "generated_at": "2026-12-28T15:35:24+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -1976,7 +1976,7 @@
   {
    "key": "PLANS-26347",
    "name": "PMP - Add Plan for subscription is showing only annual plans",
-   "pod": "PLANS",
+   "pod": "LL",
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.02",
@@ -3919,6 +3919,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26421",
+   "name": "InfoSend Reports are blank",
+   "pod": "PLANS",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Camille Knight",
+   "prio": "1: Urgent",
+   "created": "2026-12-28T09:34:38.336-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22593,7 +22622,22 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26420",
+   "name": "PMP | UI | Trying to remove Payment method assigned to a plan is showing generic error on the UI",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya"
+  },
+  {
+   "key": "PLANS-26419",
+   "name": "PMP | UI | Changin Payment date to the same date is showing \"The Payment date has been changed\" message",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
