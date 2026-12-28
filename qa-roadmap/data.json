@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:35:27+00:00",
+ "generated_at": "2026-12-28T18:49:09+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -4680,7 +4680,7 @@
    "prio": "3: Standard",
    "created": "2026-12-24T11:49:46.193-0600",
    "resolved": "",
-   "due": "2026-12-28",
+   "due": "2026-12-29",
    "labels": [
     "subscription"
    ],
@@ -22567,7 +22567,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26423",
+   "name": "Member Portal/ Incorrect behavior for Add member in case of Practice offering a single plan type",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vivienne Chawande"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
