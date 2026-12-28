@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:49:09+00:00",
+ "generated_at": "2026-12-28T19:07:16+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -2204,6 +2204,32 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26423",
+   "name": "Member Portal/ Incorrect behavior for Add member in case of Practice offering a single plan type",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-28T12:48:29.739-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25709",
+   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
    "inits": []
   },
   {
@@ -22535,47 +22561,10 @@
    "initKey": "WT-379",
    "init": "Bug Fix Container",
    "inits": []
-  },
-  {
-   "key": "PLANS-23801",
-   "name": "PLANS-23801: Member Portal: Find A Dentist: Search form is displayed instead of the practice for a member whose plan is tied to one practice",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 23-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Vivienne Chawande",
-   "prio": "2: Important",
-   "created": "2026-09-28T15:35:06.965-0500",
-   "resolved": "2026-09-29T14:06:02.760-0500",
-   "due": "2026-09-30",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-22410",
-   "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26423",
-   "name": "Member Portal/ Incorrect behavior for Add member in case of Practice offering a single plan type",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vivienne Chawande"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
