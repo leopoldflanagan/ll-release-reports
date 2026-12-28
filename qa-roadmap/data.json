@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:10:14+00:00",
+ "generated_at": "2026-12-28T14:20:38+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -1920,6 +1920,34 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26416",
+   "name": "Provider Portal: the subscription checkout never opens because PLANS_WIDGET_RECAPTCHA_SITE_KEY is not set in Octopus",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Ivan Yarymovych",
+   "prio": "3: Standard",
+   "created": "2026-12-27T14:06:05.467-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26377",
    "name": "Member Portal-Stage-Add Plan not showing Discount Plans",
    "pod": "LL",
@@ -2181,34 +2209,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26416",
-   "name": "Provider Portal: the subscription checkout never opens because PLANS_WIDGET_RECAPTCHA_SITE_KEY is not set in Octopus",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Dima Shtympel",
-   "reporter": "Ivan Yarymovych",
-   "prio": "3: Standard",
-   "created": "2026-12-27T14:06:05.467-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
