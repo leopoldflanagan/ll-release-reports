@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:35:45+00:00",
+ "generated_at": "2026-12-28T22:50:15+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -1882,7 +1882,7 @@
   {
    "key": "PLANS-26416",
    "name": "Provider Portal: the subscription checkout never opens because PLANS_WIDGET_RECAPTCHA_SITE_KEY is not set in Octopus",
-   "pod": "PLANS",
+   "pod": "LL",
    "status": "In Development",
    "cat": "In Progress",
    "fv": "R10.02",
@@ -1898,9 +1898,9 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -2173,66 +2173,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26420",
-   "name": "PMP | UI | Trying to remove Payment method assigned to a plan is showing generic error on the UI",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Unassigned",
-   "reporter": "Hazel Loya",
-   "prio": "3: Standard",
-   "created": "2026-12-28T09:27:23.993-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26419",
-   "name": "PMP | UI | Changin Payment date to the same date is showing \"The Payment date has been changed\" message",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Unassigned",
-   "reporter": "Hazel Loya",
-   "prio": "3: Standard",
-   "created": "2026-12-28T09:26:32.537-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26414",
    "name": "Purchase widget: an existing member cannot get a verification code, generate-otp answers 400 \"Missing Phone number.\"",
    "pod": "PLANS",
@@ -2371,36 +2311,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26394",
-   "name": "CSP \\ Cannot verify next charge for a subscription plan",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Dima Shtympel",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-23T14:50:04.677-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26205",
@@ -4034,6 +3944,96 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26420",
+   "name": "PMP | UI | Trying to remove Payment method assigned to a plan is showing generic error on the UI",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya",
+   "prio": "3: Standard",
+   "created": "2026-12-28T09:27:23.993-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26419",
+   "name": "PMP | UI | Changin Payment date to the same date is showing \"The Payment date has been changed\" message",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya",
+   "prio": "3: Standard",
+   "created": "2026-12-28T09:26:32.537-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26394",
+   "name": "CSP \\ Cannot verify next charge for a subscription plan",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Dima Shtympel",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-23T14:50:04.677-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26029",
