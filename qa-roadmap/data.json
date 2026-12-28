@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:53:29+00:00",
+ "generated_at": "2026-12-28T12:13:38+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -51,7 +51,7 @@
    "key": "WT-1295",
    "name": "Portal restrictions: Smile Health Portal and SGDP Portal",
    "status": "In Development",
-   "ted": "2026-12-30",
+   "ted": "2026-12-31",
    "fv": "R10.02",
    "who": "Denys Kernychnyi",
    "tshirt": null
@@ -522,7 +522,7 @@
    "key": "WT-1295",
    "name": "Portal restrictions: Smile Health Portal and SGDP Portal",
    "status": "In Development",
-   "ted": "2026-12-30",
+   "ted": "2026-12-31",
    "fv": "R10.02",
    "who": "Denys Kernychnyi",
    "tshirt": null,
@@ -1451,7 +1451,7 @@
    "proj": "WT",
    "status": "In Development",
    "fv": "R10.02",
-   "ted": "2026-12-30",
+   "ted": "2026-12-31",
    "who": "Denys Kernychnyi",
    "theme": ""
   },
@@ -2100,6 +2100,35 @@
    "inits": []
   },
   {
+   "key": "PLANS-21591",
+   "name": "Marketing Consent / Member Portal - Decline mkt consent in CSP and is enabled in member portal",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Juan Rodrigo Mejia Rivera",
+   "prio": "3: Standard",
+   "created": "2026-08-19T16:37:14.431-0500",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "Yes",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-20507",
    "name": "WFP - Bill to Office Sales are not visible in Plans Sales Report",
    "pod": "LL",
@@ -2112,7 +2141,7 @@
    "prio": "3: Standard",
    "created": "2026-07-29T12:11:02.632-0500",
    "resolved": "",
-   "due": "2026-12-28",
+   "due": "2027-01-04",
    "labels": [
     "group2_migration",
     "product_prioritized"
@@ -2295,36 +2324,6 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-26399",
-   "name": "CSP \\ Individual Plus Monthly sale fails with 409 Conflict \"Sequence contains no elements\"",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-24T11:49:46.193-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
   },
   {
    "key": "PLANS-26394",
@@ -3467,35 +3466,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-21591",
-   "name": "Marketing Consent / Member Portal - Decline mkt consent in CSP and is enabled in member portal",
-   "pod": "PLANS",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Juan Rodrigo Mejia Rivera",
-   "prio": "3: Standard",
-   "created": "2026-08-19T16:37:14.431-0500",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "Yes",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-21531",
    "name": "Member Portal \\ Upgrading and Renewing plan makes the membership agreement link button to disappear",
    "pod": "LL",
@@ -3912,67 +3882,6 @@
    "resolved": "",
    "due": "",
    "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26396",
-   "name": "CSP \\ Auto-renew toggle is not displayed on the plan screen after selling a subscription plan",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-12-23T17:05:16.960-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26075",
-   "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-11T05:02:27.861-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -4614,6 +4523,36 @@
    "inits": []
   },
   {
+   "key": "PLANS-26399",
+   "name": "CSP \\ Individual Plus Monthly sale fails with 409 Conflict \"Sequence contains no elements\"",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-24T11:49:46.193-0600",
+   "resolved": "",
+   "due": "2026-12-28",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26330",
    "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
    "pod": "LL",
@@ -4709,7 +4648,7 @@
    "prio": "2: Important",
    "created": "2026-12-15T10:34:30.068-0600",
    "resolved": "",
-   "due": "2026-12-28",
+   "due": "2026-12-29",
    "labels": [
     "product_prioritized",
     "subscription"
@@ -4798,7 +4737,7 @@
    "prio": "3: Standard",
    "created": "2026-09-14T05:17:52.875-0500",
    "resolved": "",
-   "due": "2026-12-28",
+   "due": "2027-01-04",
    "labels": [
     "group1_migration",
     "product_prioritized"
@@ -5642,6 +5581,38 @@
    "inits": []
   },
   {
+   "key": "PLANS-26396",
+   "name": "CSP \\ Auto-renew toggle is not displayed on the plan screen after selling a subscription plan",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "2: Important",
+   "created": "2026-12-23T17:05:16.960-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26391",
    "name": "PMP - Pay Now Button Is Disabled and Due Amount Is Not Visible for an Overdue Monthly Subscription Plan",
    "pod": "PLANS",
@@ -5815,6 +5786,35 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26075",
+   "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
+   "pod": "PLANS",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-11T05:02:27.861-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
