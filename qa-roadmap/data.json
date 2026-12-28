@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:48:44+00:00",
+ "generated_at": "2026-12-28T16:09:52+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -2010,6 +2010,36 @@
    "due": "",
    "labels": [
     "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26309",
+   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:14:40.249-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
     "subscription"
    ],
    "theme": "",
@@ -5808,36 +5838,6 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26309",
-   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:14:40.249-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22611,35 +22611,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23749",
-   "name": "PLANS-23749: Member Portal: Find A Dentist: Elements in a form are not reachable or operable with keyboard",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 23-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Vivienne Chawande",
-   "prio": "2: Important",
-   "created": "2026-09-28T01:12:30.083-0500",
-   "resolved": "2026-09-29T11:06:32.406-0500",
-   "due": "2026-09-30",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-22410",
-   "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   }
  ],
