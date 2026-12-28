@@ -1,16 +1,7 @@
 {
- "generated_at": "2026-12-28T15:35:24+00:00",
+ "generated_at": "2026-12-28T15:48:44+00:00",
  "today": "2026-12-28",
  "features": [
-  {
-   "key": "WT-1021",
-   "name": "Wellfit User - Practice Assignment Picker",
-   "status": "Architecture",
-   "ted": null,
-   "fv": "R10.02",
-   "who": "Chris Rubio",
-   "tshirt": "Small"
-  },
   {
    "key": "WT-1036",
    "name": "Payment Term: ID on overview",
@@ -75,7 +66,7 @@
    "fv": "R10.02",
    "who": "Chris Rubio",
    "tshirt": "Small",
-   "pod": "LL",
+   "pod": "PLANS",
    "theme": "LL-Fast Follows"
   },
   {
@@ -996,7 +987,7 @@
   {
    "key": "WT-1021",
    "name": "Wellfit User - Practice Assignment Picker",
-   "pod": "LL",
+   "pod": "PLANS",
    "proj": "WT",
    "status": "Architecture",
    "fv": "R10.02",
@@ -1974,6 +1965,36 @@
    "inits": []
   },
   {
+   "key": "PLANS-26356",
+   "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
+   "pod": "LL",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-22T09:20:29.620-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26347",
    "name": "PMP - Add Plan for subscription is showing only annual plans",
    "pod": "LL",
@@ -2214,6 +2235,66 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26420",
+   "name": "PMP | UI | Trying to remove Payment method assigned to a plan is showing generic error on the UI",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya",
+   "prio": "3: Standard",
+   "created": "2026-12-28T09:27:23.993-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26419",
+   "name": "PMP | UI | Changin Payment date to the same date is showing \"The Payment date has been changed\" message",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Unassigned",
+   "reporter": "Hazel Loya",
+   "prio": "3: Standard",
+   "created": "2026-12-28T09:26:32.537-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Launch Loyalty Payment Term Options (Phase 2)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26414",
@@ -5727,36 +5808,6 @@
    "parentKey": "PLANS-25442",
    "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26356",
-   "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-22T09:20:29.620-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -22590,54 +22641,10 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-23535",
-   "name": "Stage - AUTO-RENEWAL ERROR in Amount charged",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Camille Knight",
-   "prio": "1: Urgent",
-   "created": "2026-09-24T22:33:55.269-0500",
-   "resolved": "2026-09-29T10:47:02.307-0500",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26420",
-   "name": "PMP | UI | Trying to remove Payment method assigned to a plan is showing generic error on the UI",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Hazel Loya"
-  },
-  {
-   "key": "PLANS-26419",
-   "name": "PMP | UI | Changin Payment date to the same date is showing \"The Payment date has been changed\" message",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Hazel Loya"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
