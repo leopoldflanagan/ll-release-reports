@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:08:55+00:00",
+ "generated_at": "2026-12-28T22:19:20+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -2204,35 +2204,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26423",
-   "name": "Member Portal/ Incorrect behavior for Add member in case of Practice offering a single plan type",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-12-28T12:48:29.739-0600",
-   "resolved": "",
-   "due": "2026-12-30",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25709",
-   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
-  },
-  {
    "key": "PLANS-26420",
    "name": "PMP | UI | Trying to remove Payment method assigned to a plan is showing generic error on the UI",
    "pod": "LL",
@@ -3989,6 +3960,35 @@
    "resolved": "",
    "due": "",
    "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26423",
+   "name": "Member Portal/ Incorrect behavior for Add member in case of Practice offering a single plan type",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-28T12:48:29.739-0600",
+   "resolved": "",
+   "due": "2026-12-30",
+   "labels": [
+    "group1_migration",
     "product_prioritized"
    ],
    "theme": "",
