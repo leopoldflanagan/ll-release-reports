@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:34:41+00:00",
+ "generated_at": "2026-12-28T21:48:59+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -22538,7 +22538,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26426",
+   "name": "Member Portal/Digital Smiles 55+/Age restriction is not applied while adding member to the plan",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Vivienne Chawande"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
