@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:19:20+00:00",
+ "generated_at": "2026-12-28T22:35:45+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -28,15 +28,6 @@
    "fv": "R10.02",
    "who": "Daniel Marineni",
    "tshirt": "Moderate"
-  },
-  {
-   "key": "WT-1284",
-   "name": "Member Portal renewal on the shared Purchase-Widget",
-   "status": "In Testing",
-   "ted": "2026-12-30",
-   "fv": "R10.01",
-   "who": "Valentyna Tenus",
-   "tshirt": "Large"
   },
   {
    "key": "WT-1295",
@@ -485,17 +476,6 @@
    "who": "Daniel Marineni",
    "tshirt": null,
    "pod": "PLANS",
-   "theme": ""
-  },
-  {
-   "key": "WT-1284",
-   "name": "Member Portal renewal on the shared Purchase-Widget",
-   "status": "In Testing",
-   "ted": "2026-12-30",
-   "fv": "R10.01",
-   "who": "Valentyna Tenus",
-   "tshirt": "Large",
-   "pod": "LL",
    "theme": ""
   },
   {
@@ -1414,17 +1394,6 @@
    "theme": ""
   },
   {
-   "key": "WT-1284",
-   "name": "Member Portal renewal on the shared Purchase-Widget",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R10.01",
-   "ted": "2026-12-30",
-   "who": "Valentyna Tenus",
-   "theme": ""
-  },
-  {
    "key": "WT-1285",
    "name": "PMP (Plans Marketplace) on the shared Purchase-Widget",
    "pod": "PLANS",
@@ -1955,13 +1924,13 @@
    "labels": [],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25709",
-   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5009,13 +4978,13 @@
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "PLANS-25709",
-   "parentName": "[2] Purchase (Add Plan) flow on Member Portal",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5909,38 +5878,6 @@
    ]
   },
   {
-   "key": "PLANS-26330",
-   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "2: Important",
-   "created": "2026-12-21T12:37:10.689-0600",
-   "resolved": "",
-   "due": "2026-12-28",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
-  },
-  {
    "key": "PLANS-26227",
    "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
    "pod": "LL",
@@ -6582,6 +6519,38 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26330",
+   "name": "Member Portal-Stage-Add Member-Adoc Plan type-Getting error-'Applicant must exist'",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "2: Important",
+   "created": "2026-12-21T12:37:10.689-0600",
+   "resolved": "2026-12-28T16:30:08.974-0600",
+   "due": "2026-12-28",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
   {
    "key": "PLANS-26075",
    "name": "PMP/Member Portal - \"Paid Through\" & \"Payment Term\" and Not Displayed on Printed Membership Card",
@@ -22505,35 +22474,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container",
-   "inits": []
-  },
-  {
-   "key": "PLANS-22846",
-   "name": "Member portal - ADD PLAN - Additional Member Discount Incorrectly Applied When Adding a New Primary Plan",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 23-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-09-11T08:49:34.689-0500",
-   "resolved": "2026-09-29T17:32:15.845-0500",
-   "due": "2026-09-23",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-22410",
-   "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   }
  ],
