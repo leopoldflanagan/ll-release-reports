@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:35:18+00:00",
+ "generated_at": "2026-12-28T19:48:50+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -2087,35 +2087,6 @@
    "inits": [
     "Subscription"
    ]
-  },
-  {
-   "key": "PLANS-25236",
-   "name": "Production issue on the Auto retry for failed claims",
-   "pod": "PLANS",
-   "status": "In Development",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Sailaja Yanamandra",
-   "reporter": "Sushma Bankar",
-   "prio": "2: Important",
-   "created": "2026-11-10T14:59:11.427-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   },
   {
    "key": "PLANS-25117",
@@ -4869,6 +4840,35 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-25236",
+   "name": "Production issue on the Auto retry for failed claims",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Sailaja Yanamandra",
+   "reporter": "Sushma Bankar",
+   "prio": "2: Important",
+   "created": "2026-11-10T14:59:11.427-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-22891",
