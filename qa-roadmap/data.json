@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:48:59+00:00",
+ "generated_at": "2026-12-28T22:08:55+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -2175,6 +2175,32 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26426",
+   "name": "Member Portal/Digital Smiles 55+/Age restriction is not applied while adding member to the plan",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-28T15:44:34.576-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
    "inits": []
   },
   {
@@ -22509,44 +22535,10 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-23857",
-   "name": "Edit/ Remove External ID is not reflected on Account History",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Hazel Loya",
-   "prio": "3: Standard",
-   "created": "2026-09-29T16:12:16.163-0500",
-   "resolved": "2026-09-29T16:53:58.525-0500",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21920",
-   "parentName": "[1] PMP - Tying Multiple Patient IDs to One WF ID - View & manage external IDs on Account Information",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": []
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26426",
-   "name": "Member Portal/Digital Smiles 55+/Age restriction is not applied while adding member to the plan",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Vivienne Chawande"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
