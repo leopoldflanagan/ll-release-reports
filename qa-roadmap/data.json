@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:48:40+00:00",
+ "generated_at": "2026-12-28T15:08:59+00:00",
  "today": "2026-12-28",
  "features": [
   {
@@ -4638,6 +4638,37 @@
    "inits": []
   },
   {
+   "key": "PLANS-26217",
+   "name": "PMP - Incorrect 'Recurring Payment Schedule' Displayed in ACH Authorization Form for Subscription Plans(always showing annual)",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-18T11:03:59.152-0600",
+   "resolved": "",
+   "due": "2026-12-28",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26136",
    "name": "PMP - Renew Button Is Visible Even When an Active and Future Subscription Plan Already Exists, Resulting in an Error",
    "pod": "LL",
@@ -5164,37 +5195,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Launch Loyalty Payment Term Options (Phase 2)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26217",
-   "name": "PMP - Incorrect 'Recurring Payment Schedule' Displayed in ACH Authorization Form for Subscription Plans(always showing annual)",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-18T11:03:59.152-0600",
-   "resolved": "",
-   "due": "2026-12-28",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": [
     "Subscription"
    ]
