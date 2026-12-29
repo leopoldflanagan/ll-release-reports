@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:48:53+00:00",
+ "generated_at": "2026-12-29T20:09:31+00:00",
  "today": "2026-12-29",
  "features": [
   {
@@ -2181,7 +2181,7 @@
    "cat": "To Do",
    "fv": null,
    "sprint": null,
-   "who": "Unassigned",
+   "who": "Ivan Yarymovych",
    "reporter": "Ivan Yarymovych",
    "prio": "2: Important",
    "created": "2026-12-27T08:20:30.319-0600",
@@ -3805,36 +3805,6 @@
    "triage": "",
    "parentKey": "PLANS-25843",
    "parentName": "[R10.01] Release Prep Work",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26421",
-   "name": "InfoSend Reports are blank",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Unassigned",
-   "reporter": "Camille Knight",
-   "prio": "1: Urgent",
-   "created": "2026-12-28T09:34:38.336-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "CCB_candidate",
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
@@ -6623,6 +6593,36 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26421",
+   "name": "InfoSend Reports are blank",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Horton",
+   "reporter": "Camille Knight",
+   "prio": "1: Urgent",
+   "created": "2026-12-28T09:34:38.336-0600",
+   "resolved": "2026-12-29T13:57:36.151-0600",
+   "due": "",
+   "labels": [
+    "CCB_candidate",
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26383",
    "name": "PMP - \"Payment Method\" missing from \"Add member\" checkout flow",
