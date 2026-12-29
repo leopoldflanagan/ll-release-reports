@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:49:07+00:00",
+ "generated_at": "2026-12-29T16:09:51+00:00",
  "today": "2026-12-29",
  "features": [
   {
@@ -22415,6 +22415,20 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26437",
+   "name": "CSP - \"Member Consents\" is not saved when a plan is renewed through the new renewal flow",
+   "status": "Backlog",
+   "who": "Petro Yarish",
+   "reporter": "Petro Yarish"
+  },
+  {
+   "key": "PLANS-26436",
+   "name": "Provider Portal - Patient is opted in to marketing texts and emails even when the marketing opt-in is left unchecked",
+   "status": "Backlog",
+   "who": "Petro Yarish",
+   "reporter": "Petro Yarish"
+  },
   {
    "key": "PLANS-26434",
    "name": "PMP - Subscription Refund",
