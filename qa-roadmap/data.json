@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:19:42+00:00",
+ "generated_at": "2026-12-29T15:35:21+00:00",
  "today": "2026-12-29",
  "features": [
   {
@@ -1849,6 +1849,36 @@
  ],
  "bugs": [
   {
+   "key": "PLANS-26428",
+   "name": "CSP \\ Recurring charge for 3 person plan charges $30 instead of $40 and leaves $10 Owed",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-28T18:37:21.805-0600",
+   "resolved": "",
+   "due": "2026-12-30",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26416",
    "name": "Provider Portal: the subscription checkout never opens because PLANS_WIDGET_RECAPTCHA_SITE_KEY is not set in Octopus",
    "pod": "LL",
@@ -1858,12 +1888,13 @@
    "sprint": "Plans Pod 2-Sprint 29-26",
    "who": "Dima Shtympel",
    "reporter": "Ivan Yarymovych",
-   "prio": "3: Standard",
+   "prio": "2: Important",
    "created": "2026-12-27T14:06:05.467-0600",
    "resolved": "",
    "due": "",
    "labels": [
-    "PDS"
+    "PDS",
+    "product_prioritized"
    ],
    "theme": "",
    "triage": "",
@@ -1890,7 +1921,9 @@
    "created": "2026-12-22T11:51:55.070-0600",
    "resolved": "",
    "due": "2026-12-23",
-   "labels": [],
+   "labels": [
+    "product_prioritized"
+   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
@@ -1917,6 +1950,7 @@
    "resolved": "",
    "due": "",
    "labels": [
+    "product_prioritized",
     "subscription"
    ],
    "theme": "",
@@ -3798,36 +3832,6 @@
    ]
   },
   {
-   "key": "PLANS-26428",
-   "name": "CSP \\ Recurring charge for 3 person plan charges $30 instead of $40 and leaves $10 Owed",
-   "pod": "LL",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-28T18:37:21.805-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25552",
-   "parentName": "[8] Subscription Payments - End-to-End Testing",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26422",
    "name": "Member Portal - UI - Duplicate and Misaligned Visa Card Icon Displayed on Add Payment Method Screen",
    "pod": "LL",
@@ -3936,6 +3940,7 @@
    "resolved": "",
    "due": "",
    "labels": [
+    "product_prioritized",
     "subscription"
    ],
    "theme": "",
@@ -3966,6 +3971,7 @@
    "resolved": "",
    "due": "",
    "labels": [
+    "product_prioritized",
     "subscription"
    ],
    "theme": "",
