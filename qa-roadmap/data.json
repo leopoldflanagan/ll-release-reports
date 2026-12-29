@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:48:46+00:00",
+ "generated_at": "2026-12-29T17:07:59+00:00",
  "today": "2026-12-29",
  "features": [
   {
@@ -4652,32 +4652,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26308",
-   "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Oleksandr Terletskyy",
-   "reporter": "Brianna Hill",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:07:07.628-0600",
-   "resolved": "",
-   "due": "2026-12-29",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26237",
    "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
    "pod": "PLANS",
@@ -5059,6 +5033,32 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26308",
+   "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Oleksandr Terletskyy",
+   "reporter": "Brianna Hill",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:07:07.628-0600",
+   "resolved": "",
+   "due": "2026-12-29",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-26302",
@@ -22435,13 +22435,6 @@
    "status": "Backlog",
    "who": "Petro Yarish",
    "reporter": "Petro Yarish"
-  },
-  {
-   "key": "PLANS-26434",
-   "name": "PMP - Subscription Refund",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
   }
  ],
  "weeks": [
