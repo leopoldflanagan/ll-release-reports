@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:35:04+00:00",
+ "generated_at": "2026-12-29T17:48:54+00:00",
  "today": "2026-12-29",
  "features": [
   {
@@ -5005,36 +5005,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26309",
-   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-21T11:14:40.249-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
    "pod": "PLANS",
@@ -5086,37 +5056,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26217",
-   "name": "PMP - Incorrect 'Recurring Payment Schedule' Displayed in ACH Authorization Form for Subscription Plans(always showing annual)",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Denys Kernychnyi",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-18T11:03:59.152-0600",
-   "resolved": "",
-   "due": "2026-12-28",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -5896,6 +5835,36 @@
    ]
   },
   {
+   "key": "PLANS-26309",
+   "name": "Member Portal - Subscription - Saved ACH Bank Accounts and ACH Authorization Agreement Not Visible When Changing Auto-Renewal Payment Method",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-21T11:14:40.249-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26227",
    "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
    "pod": "LL",
@@ -5922,6 +5891,37 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26217",
+   "name": "PMP - Incorrect 'Recurring Payment Schedule' Displayed in ACH Authorization Form for Subscription Plans(always showing annual)",
+   "pod": "LL",
+   "status": "In Stage",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Denys Kernychnyi",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-18T11:03:59.152-0600",
+   "resolved": "",
+   "due": "2026-12-28",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26202",
