@@ -1,16 +1,7 @@
 {
- "generated_at": "2026-12-29T14:48:51+00:00",
+ "generated_at": "2026-12-29T15:08:36+00:00",
  "today": "2026-12-29",
  "features": [
-  {
-   "key": "WT-1036",
-   "name": "Payment Term: ID on overview",
-   "status": "In Testing",
-   "ted": "2026-12-22",
-   "fv": "R10.01",
-   "who": "Valentyna Tenus",
-   "tshirt": "Small"
-  },
   {
    "key": "WT-815",
    "name": "Bulk Sellable Acceptable",
@@ -69,17 +60,6 @@
    "who": "Camille Knight",
    "tshirt": "Small",
    "pod": "PLANS",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-1036",
-   "name": "Payment Term: ID on overview",
-   "status": "In Testing",
-   "ted": "2026-12-22",
-   "fv": "R10.01",
-   "who": "Valentyna Tenus",
-   "tshirt": "Small",
-   "pod": "LL",
    "theme": "LL-Fast Follows"
   },
   {
@@ -984,17 +964,6 @@
    "fv": null,
    "ted": null,
    "who": "Camille Knight",
-   "theme": "LL-Fast Follows"
-  },
-  {
-   "key": "WT-1036",
-   "name": "Payment Term: ID on overview",
-   "pod": "LL",
-   "proj": "WT",
-   "status": "In Testing",
-   "fv": "R10.01",
-   "ted": "2026-12-22",
-   "who": "Valentyna Tenus",
    "theme": "LL-Fast Follows"
   },
   {
@@ -2144,32 +2113,6 @@
    "linkedLP": false,
    "initKey": "",
    "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26430",
-   "name": "PMP - Subscription - Plan purchased using ACH is not automatically renewed (Past billing date/2 weeks back)",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-29T04:50:17.230-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-24173",
-   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
    "inits": []
   },
   {
@@ -3853,6 +3796,67 @@
    "inits": []
   },
   {
+   "key": "PLANS-26430",
+   "name": "PMP - Subscription - Plan purchased using ACH is not automatically renewed (Past billing date/2 weeks back)",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-29T04:50:17.230-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-24173",
+   "parentName": "[1] Payment Term on Plan Overview - Payment term is visible everywhere",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26428",
+   "name": "CSP \\ Recurring charge for 3 person plan charges $30 instead of $40 and leaves $10 Owed",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-28T18:37:21.805-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25552",
+   "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26422",
    "name": "Member Portal - UI - Duplicate and Misaligned Visa Card Icon Displayed on Add Payment Method Screen",
    "pod": "LL",
@@ -4660,36 +4664,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26399",
-   "name": "CSP \\ Individual Plus Monthly sale fails with 409 Conflict \"Sequence contains no elements\"",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-24T11:49:46.193-0600",
-   "resolved": "",
-   "due": "2026-12-29",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26308",
    "name": "Essential Smile Plan- Smile Brands/Midwest Dental. Plans not displaying in WFP for Office.",
    "pod": "PLANS",
@@ -4832,6 +4806,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26399",
+   "name": "CSP \\ Individual Plus Monthly sale fails with 409 Conflict \"Sequence contains no elements\"",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-24T11:49:46.193-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26387",
@@ -22394,13 +22398,6 @@
    "status": "Backlog",
    "who": "Unassigned",
    "reporter": "Anuradhi Wickramasinghe"
-  },
-  {
-   "key": "PLANS-26428",
-   "name": "CSP \\ Recurring charge for 3 person plan charges $30 instead of $40 and leaves $10 Owed",
-   "status": "Ready for Development",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón"
   }
  ],
  "weeks": [
