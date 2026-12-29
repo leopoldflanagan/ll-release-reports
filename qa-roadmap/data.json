@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:10:56+00:00",
+ "generated_at": "2026-12-29T18:23:44+00:00",
  "today": "2026-12-29",
  "features": [
   {
@@ -22383,39 +22383,17 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-23769",
-   "name": "PLANS-23769: Member Portal: Find A Dentist: DCA Co-orp office is displayed in search results",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 23-26",
-   "who": "Nazarii Polinyk",
-   "reporter": "Vivienne Chawande",
-   "prio": "2: Important",
-   "created": "2026-09-28T12:46:27.318-0500",
-   "resolved": "2026-09-30T13:21:48.077-0500",
-   "due": "2026-09-30",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-22410",
-   "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
   }
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26444",
+   "name": "Provider Portal – Incorrect Plan Fee and Plan Type Displayed for Subscription Coverage Levels",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  },
   {
    "key": "PLANS-26438",
    "name": "CSP \\ Subscription plan can not add member to upgrade coverage level",
