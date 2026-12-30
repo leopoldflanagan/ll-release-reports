@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:19:22+00:00",
+ "generated_at": "2026-12-30T17:25:40+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -1936,6 +1936,35 @@
   }
  ],
  "bugs": [
+  {
+   "key": "PLANS-26449",
+   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Vera King",
+   "prio": "1: Urgent",
+   "created": "2026-12-29T15:53:05.177-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26416",
    "name": "Provider Portal: the subscription checkout never opens because PLANS_WIDGET_RECAPTCHA_SITE_KEY is not set in Octopus",
@@ -3905,7 +3934,7 @@
    "cat": "To Do",
    "fv": "R10.02",
    "sprint": null,
-   "who": "Petro Yarish",
+   "who": "Unassigned",
    "reporter": "Petro Yarish",
    "prio": "2: Important",
    "created": "2026-12-30T06:50:08.184-0600",
@@ -3948,35 +3977,6 @@
     "group2_migration",
     "group3_migration",
     "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26449",
-   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.01",
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Vera King",
-   "prio": "1: Urgent",
-   "created": "2026-12-29T15:53:05.177-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -4060,7 +4060,7 @@
    "cat": "To Do",
    "fv": null,
    "sprint": null,
-   "who": "Petro Yarish",
+   "who": "Unassigned",
    "reporter": "Petro Yarish",
    "prio": "2: Important",
    "created": "2026-12-29T10:03:26.729-0600",
@@ -6192,34 +6192,6 @@
    ]
   },
   {
-   "key": "PLANS-26227",
-   "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-18T12:57:24.942-0600",
-   "resolved": "",
-   "due": "2026-12-21",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26202",
    "name": "dependent change to primary and primary not listed",
    "pod": "LL",
@@ -6896,6 +6868,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26227",
+   "name": "Member Portal-Stage-Print Membership Card PDF showing 6 times Names for Each Family members",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-18T12:57:24.942-0600",
+   "resolved": "2026-12-30T11:23:43.605-0600",
+   "due": "2026-12-21",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26217",
    "name": "PMP - Incorrect 'Recurring Payment Schedule' Displayed in ACH Authorization Form for Subscription Plans(always showing annual)",
