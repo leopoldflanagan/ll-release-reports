@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:49:27+00:00",
+ "generated_at": "2026-12-30T13:08:33+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -1959,6 +1959,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26408",
+   "name": "Essential Smiles Prod: essentialsmileplan.com without www redirects to the misspelled, non-existent www.esesstialsmileplan.com",
+   "pod": "PLANS",
+   "status": "In Development",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-12-27T11:45:48.071-0600",
+   "resolved": "",
+   "due": "2026-12-31",
+   "labels": [
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -3940,35 +3969,6 @@
    "due": "",
    "labels": [
     "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26408",
-   "name": "Essential Smiles Prod: essentialsmileplan.com without www redirects to the misspelled, non-existent www.esesstialsmileplan.com",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-12-27T11:45:48.071-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group3_migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -22620,6 +22620,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26454",
+   "name": "Subscription period is not charged when a member is added on the due date before the nightly job",
+   "status": "Backlog",
+   "who": "Petro Yarish",
+   "reporter": "Petro Yarish"
+  },
   {
    "key": "PLANS-26438",
    "name": "CSP \\ Subscription plan can not add member to upgrade coverage level",
