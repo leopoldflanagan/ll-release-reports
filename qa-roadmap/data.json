@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:08:33+00:00",
+ "generated_at": "2026-12-30T13:20:09+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -549,7 +549,7 @@
   {
    "key": "WT-1352",
    "name": "Improve Engineering Score (Plans)",
-   "status": "Architecture",
+   "status": "Epics & Stories",
    "ted": null,
    "fv": "R10.02",
    "who": "Petro Yarish",
@@ -1499,7 +1499,7 @@
    "name": "Improve Engineering Score (Plans)",
    "pod": "PLANS",
    "proj": "WT",
-   "status": "Architecture",
+   "status": "Epics & Stories",
    "fv": "R10.02",
    "ted": null,
    "who": "Petro Yarish",
@@ -3829,12 +3829,12 @@
   {
    "key": "PLANS-26430",
    "name": "PMP - Subscription - Plan purchased using ACH is not automatically renewed (Past billing date/2 weeks back)",
-   "pod": "LL",
+   "pod": "PLANS",
    "status": "Ready for Development",
    "cat": "To Do",
    "fv": null,
    "sprint": null,
-   "who": "Unassigned",
+   "who": "Petro Yarish",
    "reporter": "Anuradhi Wickramasinghe",
    "prio": "2: Important",
    "created": "2026-12-29T04:50:17.230-0600",
@@ -4755,6 +4755,37 @@
    ]
   },
   {
+   "key": "PLANS-26387",
+   "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
+   "pod": "LL",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "David Jones",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-23T11:06:18.746-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
    "key": "PLANS-26136",
    "name": "PMP - Renew Button Is Visible Even When an Active and Future Subscription Plan Already Exists, Resulting in an Error",
    "pod": "LL",
@@ -4958,37 +4989,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26387",
-   "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "David Jones",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-23T11:06:18.746-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": [
     "Subscription"
    ]
