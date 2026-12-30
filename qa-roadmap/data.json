@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:53:38+00:00",
+ "generated_at": "2026-12-30T17:07:43+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -2177,6 +2177,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26461",
+   "name": "Provider Portal - Membership Card Displays Plan End Date Instead of Payment Term and Paid Through Date",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-30T10:58:38.419-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26459",
