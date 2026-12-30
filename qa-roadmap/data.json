@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:20:14+00:00",
+ "generated_at": "2026-12-30T15:35:00+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -22699,7 +22699,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26455",
+   "name": "Provider Portal - Unable to Purchase a Monthly Plan for an Existing Member Due to \"This Plan Cannot Be Sold Here\" Error",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
