@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:46:05+00:00",
+ "generated_at": "2026-12-30T17:48:43+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -22733,6 +22733,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26466",
+   "name": "CSP \\ Subscription Monthly Individual Plus does not allow to enter 1 person over the maximum",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  },
   {
    "key": "PLANS-26464",
    "name": "CSP \\ Edit Plan allows mid-term coverage level change and creates a new plan instead of blocking it",
