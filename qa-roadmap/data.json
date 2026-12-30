@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:35:00+00:00",
+ "generated_at": "2026-12-30T15:48:53+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -2237,6 +2237,34 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26455",
+   "name": "Provider Portal - Blocker - Unable to Purchase a Monthly Plan for an Existing Member Due to \"This Plan Cannot Be Sold Here\" Error",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-30T09:30:03.139-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26447",
@@ -5106,62 +5134,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26426",
-   "name": "Member Portal/Digital Smiles 55+/Age restriction is not applied while adding member to the plan",
-   "pod": "LL",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Vivienne Chawande",
-   "prio": "3: Standard",
-   "created": "2026-12-28T15:44:34.576-0600",
-   "resolved": "",
-   "due": "2026-12-30",
-   "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25704",
-   "parentName": "[1] Purchase Widget changes to support Member Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-378",
-   "init": "Tech Accelerants & Resilience Investments",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26399",
-   "name": "CSP \\ Individual Plus Monthly sale fails with 409 Conflict \"Sequence contains no elements\"",
-   "pod": "PLANS",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "3: Standard",
-   "created": "2026-12-24T11:49:46.193-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26384",
    "name": "PMP - Subscription Charge Purchase Type Displays as \"Renewal\" on Receipt but \"Subscription Charge\" in Transactions",
    "pod": "PLANS",
@@ -5363,35 +5335,6 @@
    ]
   },
   {
-   "key": "PLANS-26237",
-   "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
-   "pod": "PLANS",
-   "status": "PR Merged",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-12-20T03:39:25.808-0600",
-   "resolved": "",
-   "due": "2026-12-28",
-   "labels": [
-    "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-24631",
    "name": "Plan Details - When Admin fee is $0, the PDF still displays the disclaimer \"††Includes a one-time, nonrefundable administration fee.\"",
    "pod": "LL",
@@ -5507,6 +5450,62 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26426",
+   "name": "Member Portal/Digital Smiles 55+/Age restriction is not applied while adding member to the plan",
+   "pod": "LL",
+   "status": "In QA",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Vivienne Chawande",
+   "prio": "3: Standard",
+   "created": "2026-12-28T15:44:34.576-0600",
+   "resolved": "",
+   "due": "2026-12-30",
+   "labels": [],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25704",
+   "parentName": "[1] Purchase Widget changes to support Member Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-378",
+   "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26399",
+   "name": "CSP \\ Individual Plus Monthly sale fails with 409 Conflict \"Sequence contains no elements\"",
+   "pod": "PLANS",
+   "status": "In QA",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "3: Standard",
+   "created": "2026-12-24T11:49:46.193-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26377",
@@ -5893,6 +5892,35 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26237",
+   "name": "SGDP: every state shows as \"not offered\" and Find a Dentist fails to load when one plan template has a state rule with empty parameters",
+   "pod": "PLANS",
+   "status": "In QA",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-12-20T03:39:25.808-0600",
+   "resolved": "",
+   "due": "2026-12-28",
+   "labels": [
+    "PDS",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-26040",
@@ -22667,47 +22695,10 @@
    "initKey": "",
    "init": "",
    "inits": []
-  },
-  {
-   "key": "PLANS-22617",
-   "name": "Ad-Hoc Plan Type - Individual - Reading incorrect terminology",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 23-26",
-   "who": "Daryl Myrick",
-   "reporter": "Camille Knight",
-   "prio": "2: Important",
-   "created": "2026-09-08T09:31:34.010-0500",
-   "resolved": "2026-10-01T10:43:57.637-0500",
-   "due": "",
-   "labels": [
-    "group2_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container",
-   "inits": []
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26455",
-   "name": "Provider Portal - Unable to Purchase a Monthly Plan for an Existing Member Due to \"This Plan Cannot Be Sold Here\" Error",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
