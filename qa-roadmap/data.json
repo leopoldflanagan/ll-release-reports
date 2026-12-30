@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:48:57+00:00",
+ "generated_at": "2026-12-30T19:07:36+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -22646,32 +22646,6 @@
    "linkedLP": false,
    "initKey": "WT-379",
    "init": "Bug Fix Container",
-   "inits": []
-  },
-  {
-   "key": "PLANS-24018",
-   "name": "Plan Prioritization - Configured settings are not reflected in Purchase portals",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 23-26",
-   "who": "Anuradhi Wickramasinghe",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-10-01T13:39:02.808-0500",
-   "resolved": "2026-10-01T13:53:53.464-0500",
-   "due": "",
-   "labels": [],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": []
   }
  ],
