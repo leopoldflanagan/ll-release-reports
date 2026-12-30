@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:21:27+00:00",
+ "generated_at": "2026-12-30T14:34:48+00:00",
  "today": "2026-12-30",
  "features": [
   {
@@ -5962,38 +5962,6 @@
    ]
   },
   {
-   "key": "PLANS-26391",
-   "name": "PMP - Pay Now Button Is Disabled and Due Amount Is Not Visible for an Overdue Monthly Subscription Plan",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "2: Important",
-   "created": "2026-12-23T12:39:28.231-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26356",
    "name": "Smile Health - Subscription Plan Allows Upgrade to Legacy Prepaid Coverage Level When Adding More Members",
    "pod": "PLANS",
@@ -6761,6 +6729,38 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26391",
+   "name": "PMP - Pay Now Button Is Disabled and Due Amount Is Not Visible for an Overdue Monthly Subscription Plan",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "2: Important",
+   "created": "2026-12-23T12:39:28.231-0600",
+   "resolved": "2026-12-30T08:29:20.692-0600",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-26421",
    "name": "InfoSend Reports are blank",
