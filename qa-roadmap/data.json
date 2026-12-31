@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:48:45+00:00",
+ "generated_at": "2026-12-31T23:07:46+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -22739,35 +22739,6 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23186",
-   "name": "PRODUCTION - Manage Patient/Overview - different status",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 23-26",
-   "who": "Vasyl Skochko",
-   "reporter": "Camille Knight",
-   "prio": "2: Important",
-   "created": "2026-09-17T15:41:08.486-0500",
-   "resolved": "2026-10-02T17:58:44.952-0500",
-   "due": "2026-09-24",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-Fast Follows",
-   "triage": "",
-   "parentKey": "PLANS-22410",
-   "parentName": "LL Pod - P1 / P2 bugs",
-   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
