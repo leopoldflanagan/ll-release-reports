@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:20:35+00:00",
+ "generated_at": "2026-12-31T16:34:51+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -5097,35 +5097,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26449",
-   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Vera King",
-   "prio": "1: Urgent",
-   "created": "2026-12-29T15:53:05.177-0600",
-   "resolved": "",
-   "due": "2027-01-04",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26437",
    "name": "CSP - \"Member Consents\" is not saved when a plan is renewed through the new renewal flow",
    "pod": "PLANS",
@@ -5210,6 +5181,35 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26449",
+   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Vera King",
+   "prio": "1: Urgent",
+   "created": "2026-12-29T15:53:05.177-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
