@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:19:23+00:00",
+ "generated_at": "2026-12-31T22:34:44+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -6671,37 +6671,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-25133",
-   "name": "PLANS-25133: Plans Purchase: The card wallet rate limit may count every buyer as one source and fail purchases after five a day",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-11-06T02:28:25.797-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-25442",
-   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-24929",
    "name": "Member Portal \\ Payment method is missing from Transactions section after plan renewal that failed after Auto-Renewal retries",
    "pod": "PLANS",
@@ -6955,6 +6924,37 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25133",
+   "name": "PLANS-25133: Plans Purchase: The card wallet rate limit may count every buyer as one source and fail purchases after five a day",
+   "pod": "PLANS",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-11-06T02:28:25.797-0600",
+   "resolved": "2026-12-31T16:23:48.923-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-25442",
+   "parentName": "[R10.01] Plans - P1 / P2 Bugs",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26449",
    "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
