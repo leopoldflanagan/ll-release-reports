@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:53:44+00:00",
+ "generated_at": "2026-12-31T12:12:32+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -1937,33 +1937,35 @@
  ],
  "bugs": [
   {
-   "key": "PLANS-26449",
-   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
+   "key": "PLANS-26437",
+   "name": "CSP - \"Member Consents\" is not saved when a plan is renewed through the new renewal flow",
    "pod": "PLANS",
    "status": "In Development",
    "cat": "In Progress",
-   "fv": "R10.01",
+   "fv": "R10.02",
    "sprint": "Plans Pod 1-Sprint 29-26",
    "who": "Petro Yarish",
-   "reporter": "Vera King",
-   "prio": "1: Urgent",
-   "created": "2026-12-29T15:53:05.177-0600",
+   "reporter": "Petro Yarish",
+   "prio": "2: Important",
+   "created": "2026-12-29T10:03:32.411-0600",
    "resolved": "",
    "due": "2026-12-31",
    "labels": [
-    "group1_migration",
-    "product_prioritized"
+    "product_prioritized",
+    "subscription"
    ],
    "theme": "",
    "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
    "init": "",
-   "inits": []
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26416",
@@ -2201,6 +2203,62 @@
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
    "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26507",
+   "name": "Plans API: any signed-in user can list the plans and member names funded by another member's payment account",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Ivan Yarymovych",
+   "prio": "3: Standard",
+   "created": "2026-12-31T03:21:28.817-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26506",
+   "name": "Plans API: any signed-in user can turn off auto-renew on every plan funded by another member's payment account",
+   "pod": "PLANS",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Ivan Yarymovych",
+   "prio": "3: Standard",
+   "created": "2026-12-31T03:21:21.872-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
@@ -4045,39 +4103,6 @@
    ]
   },
   {
-   "key": "PLANS-26453",
-   "name": "Plans API: any signed-in user can switch auto-renew on another member's plan that is not a subscription",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-12-30T05:41:05.544-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26438",
    "name": "CSP BLOCKER \\ Subscription plan can not add member to upgrade coverage level",
    "pod": "LL",
@@ -4104,37 +4129,6 @@
    "linkedLP": false,
    "initKey": "WT-383",
    "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26437",
-   "name": "CSP - \"Member Consents\" is not saved when a plan is renewed through the new renewal flow",
-   "pod": "PLANS",
-   "status": "Ready for Development",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Petro Yarish",
-   "reporter": "Petro Yarish",
-   "prio": "2: Important",
-   "created": "2026-12-29T10:03:32.411-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
    "inits": [
     "Subscription"
    ]
@@ -4952,6 +4946,39 @@
    "inits": []
   },
   {
+   "key": "PLANS-26453",
+   "name": "Plans API: any signed-in user can switch auto-renew on another member's plan that is not a subscription",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": null,
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-12-30T05:41:05.544-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
    "key": "PLANS-26452",
    "name": "Member Portal/SGDP/Add Member fails with \"Practice must exist\" when widget flow enabled",
    "pod": "LL",
@@ -4975,6 +5002,35 @@
    "linkedLP": false,
    "initKey": "WT-378",
    "init": "Tech Accelerants & Resilience Investments",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26449",
+   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
+   "pod": "PLANS",
+   "status": "PR Created",
+   "cat": "In Progress",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Vera King",
+   "prio": "1: Urgent",
+   "created": "2026-12-29T15:53:05.177-0600",
+   "resolved": "",
+   "due": "2026-12-31",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
    "inits": []
   },
   {
@@ -5026,40 +5082,6 @@
    "due": "2026-12-30",
    "labels": [
     "PDS",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-26401",
-   "name": "Widget BFF: a signed-in member can change another member's plan when the request has no X-Portal-Code header",
-   "pod": "PLANS",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": null,
-   "who": "Ivan Yarymovych",
-   "reporter": "Ivan Yarymovych",
-   "prio": "2: Important",
-   "created": "2026-12-27T08:20:30.319-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "PDS",
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
     "product_prioritized"
    ],
    "theme": "",
@@ -5162,6 +5184,40 @@
    "inits": [
     "Subscription"
    ]
+  },
+  {
+   "key": "PLANS-26401",
+   "name": "Widget BFF: a signed-in member can change another member's plan when the request has no X-Portal-Code header",
+   "pod": "PLANS",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": null,
+   "who": "Ivan Yarymovych",
+   "reporter": "Ivan Yarymovych",
+   "prio": "2: Important",
+   "created": "2026-12-27T08:20:30.319-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "PDS",
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
   },
   {
    "key": "PLANS-26384",
