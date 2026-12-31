@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:35:00+00:00",
+ "generated_at": "2026-12-31T19:48:28+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -22742,35 +22742,6 @@
    "parentKey": "PLANS-22410",
    "parentName": "LL Pod - P1 / P2 bugs",
    "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
-   "key": "PLANS-20925",
-   "name": "Stage - Member Portal - Treatments are not displayed for members",
-   "pod": "LL",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "LL-Sprint 23-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Gabriel Perez Cardozo",
-   "prio": "3: Standard",
-   "created": "2026-08-10T16:46:05.616-0500",
-   "resolved": "2026-10-02T14:40:10.084-0500",
-   "due": "2026-09-11",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "LL-MVP",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
    "lpSprint": false,
    "linkedLP": false,
    "initKey": "",
