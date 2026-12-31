@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:08:42+00:00",
+ "generated_at": "2026-12-31T20:19:23+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -6433,38 +6433,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26396",
-   "name": "CSP \\ Auto-renew toggle is not displayed on the plan screen after selling a subscription plan",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-12-23T17:05:16.960-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group5-migration",
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26387",
    "name": "PMP - Subscription - Getting 400 Error When use PAY NOW for an Overdue Subscription Payment (ACH)",
    "pod": "LL",
@@ -7018,6 +6986,38 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26396",
+   "name": "CSP \\ Auto-renew toggle is not displayed on the plan screen after selling a subscription plan",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Luis Moreno Soberón",
+   "prio": "2: Important",
+   "created": "2026-12-23T17:05:16.960-0600",
+   "resolved": "2026-12-31T14:17:27.158-0600",
+   "due": "",
+   "labels": [
+    "group5-migration",
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
+  },
   {
    "key": "PLANS-23002",
    "name": "PRODUCTION - incorrect logging in transactions",
