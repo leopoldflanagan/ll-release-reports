@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:12:32+00:00",
+ "generated_at": "2026-12-31T12:26:54+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -5034,39 +5034,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26436",
-   "name": "Provider Portal - Patient is opted in to marketing texts and emails even when the marketing opt-in is left unchecked",
-   "pod": "LL",
-   "status": "PR Created",
-   "cat": "In Progress",
-   "fv": "R10.02",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Valentyna Tenus",
-   "reporter": "Petro Yarish",
-   "prio": "2: Important",
-   "created": "2026-12-29T10:03:26.729-0600",
-   "resolved": "",
-   "due": "2026-12-31",
-   "labels": [
-    "group1_migration",
-    "group2_migration",
-    "group3_migration",
-    "group4_migration",
-    "group5-migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26402",
    "name": "wf-plans-widget: a declined card shows \"There was a problem with your payment\" instead of \"Your card was declined\" when the payment widget is on",
    "pod": "PLANS",
@@ -5145,6 +5112,39 @@
     "product_prioritized"
    ],
    "theme": "LL-Fast Follows",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
+  {
+   "key": "PLANS-26436",
+   "name": "Provider Portal - Patient is opted in to marketing texts and emails even when the marketing opt-in is left unchecked",
+   "pod": "LL",
+   "status": "PR Merged",
+   "cat": "In Progress",
+   "fv": "R10.02",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Valentyna Tenus",
+   "reporter": "Petro Yarish",
+   "prio": "2: Important",
+   "created": "2026-12-29T10:03:26.729-0600",
+   "resolved": "",
+   "due": "2026-12-31",
+   "labels": [
+    "group1_migration",
+    "group2_migration",
+    "group3_migration",
+    "group4_migration",
+    "group5-migration",
+    "product_prioritized"
+   ],
+   "theme": "",
    "triage": "",
    "parentKey": "PLANS-20751",
    "parentName": "Plans - P3 / P4 Bugs",
