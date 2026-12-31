@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:48:39+00:00",
+ "generated_at": "2026-12-31T18:10:11+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -2267,68 +2267,6 @@
    ]
   },
   {
-   "key": "PLANS-26461",
-   "name": "Provider Portal - Membership Card Displays Plan End Date Instead of Payment Term and Paid Through Date",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-30T10:58:38.419-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
-   "key": "PLANS-26459",
-   "name": "Provider Portal - Subscription - Plan Overview Displays Internal Plan End Date Instead of Paid Through Date && Payment term not visible",
-   "pod": "LL",
-   "status": "Backlog",
-   "cat": "To Do",
-   "fv": null,
-   "sprint": null,
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe",
-   "prio": "3: Standard",
-   "created": "2026-12-30T10:09:13.668-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized",
-    "subscription"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-26186",
-   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-383",
-   "init": "Subscription (Solomon Parity)",
-   "inits": [
-    "Subscription"
-   ]
-  },
-  {
    "key": "PLANS-26455",
    "name": "Provider Portal - Blocker - Unable to Purchase a Monthly Plan for an Existing Member Due to \"This Plan Cannot Be Sold Here\" Error",
    "pod": "LL",
@@ -4127,6 +4065,68 @@
    "triage": "",
    "parentKey": "PLANS-25552",
    "parentName": "[8] Subscription Payments - End-to-End Testing",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26461",
+   "name": "Provider Portal - Membership Card Displays Plan End Date Instead of Payment Term and Paid Through Date",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-30T10:58:38.419-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
+  },
+  {
+   "key": "PLANS-26459",
+   "name": "Provider Portal - Subscription - Plan Overview Displays Internal Plan End Date Instead of Paid Through Date && Payment term not visible",
+   "pod": "LL",
+   "status": "Ready for Development",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2026-12-30T10:09:13.668-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "product_prioritized",
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
    "lpEpic": false,
    "lpSprint": false,
    "linkedLP": false,
