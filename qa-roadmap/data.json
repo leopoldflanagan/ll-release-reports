@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:08:03+00:00",
+ "generated_at": "2026-12-31T22:19:23+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -6370,35 +6370,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-26449",
-   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
-   "pod": "PLANS",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 1-Sprint 29-26",
-   "who": "Petro Yarish",
-   "reporter": "Vera King",
-   "prio": "1: Urgent",
-   "created": "2026-12-29T15:53:05.177-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "",
-   "parentName": "",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-26430",
    "name": "PMP - Subscription - Plan purchased using ACH is not automatically renewed (Past billing date/2 weeks back)",
    "pod": "PLANS",
@@ -6984,6 +6955,35 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-26449",
+   "name": "Smile Alliance Club Member's Online Portal is Showing Smile Generation dental Plan Renewal",
+   "pod": "PLANS",
+   "status": "Closed",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 1-Sprint 29-26",
+   "who": "Petro Yarish",
+   "reporter": "Vera King",
+   "prio": "1: Urgent",
+   "created": "2026-12-29T15:53:05.177-0600",
+   "resolved": "2026-12-31T16:13:35.835-0600",
+   "due": "",
+   "labels": [
+    "group1_migration",
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "",
+   "parentName": "",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-25959",
    "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
