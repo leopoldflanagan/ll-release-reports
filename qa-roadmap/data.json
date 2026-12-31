@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:48:48+00:00",
+ "generated_at": "2026-12-31T22:08:03+00:00",
  "today": "2026-12-31",
  "features": [
   {
@@ -6639,34 +6639,6 @@
    "inits": []
   },
   {
-   "key": "PLANS-25959",
-   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
-   "pod": "LL",
-   "status": "In Stage",
-   "cat": "In Progress",
-   "fv": "R10.01",
-   "sprint": "Plans Pod 2-Sprint 29-26",
-   "who": "Rostyslav Masniuk",
-   "reporter": "Vinita Thankur",
-   "prio": "3: Standard",
-   "created": "2026-12-07T11:58:52.606-0600",
-   "resolved": "",
-   "due": "",
-   "labels": [
-    "product_prioritized"
-   ],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-20751",
-   "parentName": "Plans - P3 / P4 Bugs",
-   "lpEpic": true,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "",
-   "init": "",
-   "inits": []
-  },
-  {
    "key": "PLANS-25517",
    "name": "Migrated Groups Phases 2 and 3 - Transaction Not Loading",
    "pod": "LL",
@@ -7012,6 +6984,34 @@
   }
  ],
  "bugs_closed": [
+  {
+   "key": "PLANS-25959",
+   "name": "Stage-Member Porta-Plan Details PDF is showing Wellfit Logo",
+   "pod": "LL",
+   "status": "Ready Prod",
+   "cat": "Done",
+   "fv": "R10.01",
+   "sprint": "Plans Pod 2-Sprint 29-26",
+   "who": "Rostyslav Masniuk",
+   "reporter": "Vinita Thankur",
+   "prio": "3: Standard",
+   "created": "2026-12-07T11:58:52.606-0600",
+   "resolved": "2026-12-31T15:51:03.224-0600",
+   "due": "",
+   "labels": [
+    "product_prioritized"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-20751",
+   "parentName": "Plans - P3 / P4 Bugs",
+   "lpEpic": true,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "",
+   "init": "",
+   "inits": []
+  },
   {
    "key": "PLANS-26396",
    "name": "CSP \\ Auto-renew toggle is not displayed on the plan screen after selling a subscription plan",
