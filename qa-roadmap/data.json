@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T23:48:43+00:00",
- "today": "2026-12-30",
+ "generated_at": "2026-12-31T06:49:37+00:00",
+ "today": "2026-12-31",
  "features": [
   {
    "key": "WT-815",
@@ -2007,7 +2007,7 @@
    "prio": "2: Important",
    "created": "2026-12-27T11:45:48.071-0600",
    "resolved": "",
-   "due": "2026-12-31",
+   "due": "2027-01-05",
    "labels": [
     "group3_migration",
     "product_prioritized"
@@ -5854,7 +5854,7 @@
    "prio": "3: Standard",
    "created": "2026-12-21T11:07:07.628-0600",
    "resolved": "",
-   "due": "2026-12-29",
+   "due": "",
    "labels": [],
    "theme": "",
    "triage": "",
@@ -22664,35 +22664,6 @@
    "resolved": "2026-10-02T10:16:24.542-0500",
    "due": "",
    "labels": [],
-   "theme": "",
-   "triage": "",
-   "parentKey": "PLANS-21806",
-   "parentName": "Plans 9.8 Bugs",
-   "lpEpic": false,
-   "lpSprint": false,
-   "linkedLP": false,
-   "initKey": "WT-379",
-   "init": "Bug Fix Container",
-   "inits": []
-  },
-  {
-   "key": "PLANS-23820",
-   "name": "Provider Portal \\ Age restriction is not blocking the members from purchasing plans",
-   "pod": "PLANS",
-   "status": "Closed",
-   "cat": "Done",
-   "fv": "R9.8",
-   "sprint": "Plans-Sprint 23-26",
-   "who": "David Jones",
-   "reporter": "Luis Moreno Soberón",
-   "prio": "2: Important",
-   "created": "2026-09-28T18:55:29.405-0500",
-   "resolved": "2026-10-01T21:25:37.708-0500",
-   "due": "",
-   "labels": [
-    "group1_migration",
-    "product_prioritized"
-   ],
    "theme": "",
    "triage": "",
    "parentKey": "PLANS-21806",
