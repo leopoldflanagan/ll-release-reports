@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:07:25+00:00",
+ "generated_at": "2027-01-01T23:19:16+00:00",
  "today": "2027-01-01",
  "features": [
   {
@@ -5311,7 +5311,7 @@
   },
   {
    "key": "PLANS-26428",
-   "name": "CSP \\ Recurring charge for 3 person plan charges $30 instead of $40 and leaves $10 Owed",
+   "name": "CSP \\ Update current subscription plan for a future plan is blocked due",
    "pod": "PLANS",
    "status": "PR Merged",
    "cat": "In Progress",
@@ -22807,6 +22807,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26521",
+   "name": "CSP \\ Renew plan flow proposes wrong start date and blocks confirm button on Monthly plan",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  },
   {
    "key": "PLANS-26519",
    "name": "CSP \\ Plan transactions table shows unknown source when for subscription plan",
