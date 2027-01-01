@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:08:23+00:00",
+ "generated_at": "2027-01-01T20:19:09+00:00",
  "today": "2027-01-01",
  "features": [
   {
@@ -2177,6 +2177,36 @@
    "initKey": "",
    "init": "",
    "inits": []
+  },
+  {
+   "key": "PLANS-26516",
+   "name": "Provider Portal - Unable to Upgrade Subscription Plan Due to \"This Plan Cannot Be Sold Here\" Error",
+   "pod": "LL",
+   "status": "Backlog",
+   "cat": "To Do",
+   "fv": null,
+   "sprint": null,
+   "who": "Unassigned",
+   "reporter": "Anuradhi Wickramasinghe",
+   "prio": "3: Standard",
+   "created": "2027-01-01T14:01:45.028-0600",
+   "resolved": "",
+   "due": "",
+   "labels": [
+    "subscription"
+   ],
+   "theme": "",
+   "triage": "",
+   "parentKey": "PLANS-26186",
+   "parentName": "[7] Subscription Consolidated part3 - QA End-to-End Verification of Parts 1 to 3 on Every Impacted Portal",
+   "lpEpic": false,
+   "lpSprint": false,
+   "linkedLP": false,
+   "initKey": "WT-383",
+   "init": "Subscription (Solomon Parity)",
+   "inits": [
+    "Subscription"
+   ]
   },
   {
    "key": "PLANS-26509",
@@ -22776,15 +22806,7 @@
   }
  ],
  "closed_days": 90,
- "nopod": [
-  {
-   "key": "PLANS-26516",
-   "name": "Provider Portal - Unable to Upgrade Subscription Plan Due to \"This Plan Cannot Be Sold Here\" Error",
-   "status": "Backlog",
-   "who": "Unassigned",
-   "reporter": "Anuradhi Wickramasinghe"
-  }
- ],
+ "nopod": [],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
