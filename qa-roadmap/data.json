@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:34:54+00:00",
+ "generated_at": "2027-01-01T20:48:40+00:00",
  "today": "2027-01-01",
  "features": [
   {
@@ -22806,7 +22806,15 @@
   }
  ],
  "closed_days": 90,
- "nopod": [],
+ "nopod": [
+  {
+   "key": "PLANS-26519",
+   "name": "CSP \\ Plan transactions table shows unknown source when for subscription plan",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  }
+ ],
  "weeks": [
   {
    "label": "Dec 28–Jan 3",
