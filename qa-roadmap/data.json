@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T23:48:34+00:00",
- "today": "2027-01-01",
+ "generated_at": "2027-01-02T10:44:29+00:00",
+ "today": "2027-01-02",
  "features": [
   {
    "key": "WT-815",
@@ -22807,6 +22807,13 @@
  ],
  "closed_days": 90,
  "nopod": [
+  {
+   "key": "PLANS-26523",
+   "name": "CSP \\ Refund creates a collectible debt and Night Shift re-charges the refunded period",
+   "status": "Backlog",
+   "who": "Unassigned",
+   "reporter": "Luis Moreno Soberón"
+  },
   {
    "key": "PLANS-26521",
    "name": "CSP \\ Renew plan flow proposes wrong start date and blocks confirm button on Monthly plan",
